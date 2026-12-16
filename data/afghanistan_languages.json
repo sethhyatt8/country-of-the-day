@@ -1,0 +1,26 @@
+{
+  "country": "Afghanistan",
+  "official_languages": ["Pashto", "Dari"],
+  "official_languages_source": "Wikipedia, Afghanistan (cites CIA World Factbook)",
+  "samples": [
+    {
+      "language": "Pashto",
+      "script": "Arabic-based Pashto script, right to left",
+      "country_name": "افغانستان",
+      "country_name_source": "Pashto Wikipedia article title, https://ps.wikipedia.org/wiki/Afghanistan",
+      "welcome": "په خیر راغلې",
+      "welcome_transliteration": "pë xeyr rağle",
+      "welcome_source": "English Wiktionary, 'welcome' translations, Pashto: https://en.wiktionary.org/wiki/welcome"
+    },
+    {
+      "language": "Dari (Persian)",
+      "script": "Arabic-based Persian script, right to left",
+      "country_name": "افغانستان",
+      "country_name_source": "Persian Wikipedia article title, https://fa.wikipedia.org/wiki/Afghanistan",
+      "welcome": "خوش آمدید",
+      "welcome_transliteration": "xoš âmadid (literary, polite)",
+      "welcome_source": "English Wiktionary, 'welcome' translations, Persian: https://en.wiktionary.org/wiki/welcome"
+    }
+  ],
+  "note": "The country name is written the same way in both languages. The welcome phrases show the difference better. Render with a font that shapes Arabic script correctly (e.g. Segoe UI, Tahoma, or Noto Naskh Arabic / Noto Sans Arabic if installed); check the PNG so letters join correctly and are not reversed."
+}

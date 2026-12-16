@@ -1,0 +1,13 @@
+{
+  "description": "Natural Earth I 1:10m with shaded relief, water, and drainages (cross-blended hypsometric tints), cropped to Afghanistan plus ~1.2 degree padding",
+  "source": "https://www.naturalearthdata.com/downloads/",
+  "license": "Public domain (Natural Earth)",
+  "crs": "EPSG:4326 (lon/lat, equirectangular pixels)",
+  "width": 1008,
+  "height": 689,
+  "west": 59.283333333381194,
+  "north": 39.68333333332328,
+  "pixel_size_deg": 0.01666666666667,
+  "east": 76.08333333338456,
+  "south": 28.199999999987654
+}
