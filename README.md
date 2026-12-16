@@ -1,106 +1,64 @@
-# Country of the Day
+# Country of the Day — one-sheet maps
 
-A one-sheet map of a country each day, going through the world's countries alphabetically. After the full list, there will be one sheet for every country.
-
-**Open the interactive sheet:** https://sethhyatt8.github.io/country-of-the-day/
-
-## Sheets
-
-| # | Country | Interactive | Picture | PDF |
-|---|---|---|---|---|
-| 001 | Afghanistan | [country-afghanistan.html](country-afghanistan.html) | [country-afghanistan.png](country-afghanistan.png) | [country-afghanistan.pdf](country-afghanistan.pdf) |
-
-## Using the interactive sheet
-
-- Click a city name on the map or in the Major Cities table to open an unlabeled satellite close-up (MapTap-style practice), with a wider-area view, zoom and pan. Large cities also show a city photo.
-- Click the road-sign photo or any beautiful-place photo to enlarge it, with its caption and credit.
-- Direct links: `#city=Kabul` or `#photo=beauty-0` on the sheet URL.
-
-Keep the `data/` folder next to the HTML files; the close-ups and full-size photos load from it.
+A printable one-page sheet for each country, in alphabetical order. Sheet #001 is Afghanistan (revision 3: satellite map in the style of MapTap.gg, 200 km city views with a pin, zoomable map, clear country border, site pop-ups with photos, language script samples, a road-sign photo and beautiful-place photos).
 
 ## Files
 
-- `index.html` — the same page as `country-afghanistan.html`, so the site's home address shows the sheet.
-- `build_country_sheet.py` — the generator (Python standard library only).
+| File | What it is |
+|---|---|
+| [country-afghanistan.html](country-afghanistan.html) | The sheet plus, below it, a photo gallery. Works offline, but keep the `data/` folder next to it: the city close-ups and full-size photos are loaded from `data/cities/` and `data/photos/`. Prints on one landscape US Letter page (the gallery and pop-up views are screen-only). |
+| [country-afghanistan.png](country-afghanistan.png) | A picture of the printed sheet (2112 × 1632), for sharing or archiving. |
+| [country-afghanistan.pdf](country-afghanistan.pdf) | The same sheet as a one-page landscape PDF. |
+| [build_country_sheet.py](build_country_sheet.py) | The generator. Python standard library only — no packages to install. |
+| [v1/](v1/) | The first prototype (grey relief version), kept for comparison. |
+| [v2/](v2/) | Revision 2 (satellite sheet with 10/30 km city close-ups and site descriptions in the list), kept for comparison. |
+| [data/](data/) | Source data for this country (see `data/DATA-README.txt`). |
 
-## Credits and licenses
+## What is on the sheet
 
-- **Satellite imagery:** EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2025), licensed CC BY 4.0.
-- **Borders, places, rivers, lakes:** Natural Earth (public domain).
-- **Flags:** Wikimedia Commons.
-- **Facts** (population, exports, languages): World Bank, trade statistics and Wikipedia, as listed in the sources line on the sheet.
-- **Photos:** all from Wikimedia Commons under free licenses:
+- Title and both flags: the current (de facto) flag large, the previous flag smaller beside it. Rule for new countries: if a headline fact such as the flag changed recently, show the current one as main and the previous one smaller.
+- A natural-colour satellite map (Sentinel-2 by EOX, the same kind of imagery MapTap.gg uses): warm tan deserts, green valleys, white snow, dark-navy lakes. The country border is a thick bright white line with a dark halo and a thin yellow centre, and the land outside the country is dimmed, so the outline stands out at a glance. Province borders are thin white lines with a dark edge, so the ground stays visible — no grey wash.
+- Cities, rivers and important sites all use one bold cobalt blue (`#0057FF`) with dark labels and a light halo, so nothing is grey-on-grey.
+- Right column: at-a-glance facts, main exports, major cities, important sites. The Important sites list shows only the numbered names (no descriptions) — in the HTML, click a name or its numbered diamond for the photo and description.
+- Bottom strip: official languages with a script sample (country name and “welcome”, right-to-left where needed), a real road-sign photo, and four beautiful-place thumbnails. Every photo carries its credit (author, licence, “via Wikimedia Commons”).
+- Sources line at the bottom, including the required satellite credit: “EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2025)”.
 
-```
-Photos for the Afghanistan Country of the Day sheet. All from Wikimedia Commons, free licenses. Show the credit line with each photo.
+## Click features (HTML only)
 
-beauty_band_e_amir_dam.jpg [beauty]
-  Band-e Amir National Park: blue lake held by a natural dam, red cliffs. Photo: Sgt. Ken Scar, Public domain, via Wikimedia Commons
-  https://creativecommons.org/publicdomain/mark/1.0/
-  https://commons.wikimedia.org/wiki/File:Band-e-Amir_National_Park_in_Bamyan_is_a_jewel_in_the_desert_120627-A-ZU930-009.jpg
+- The main country map zooms and pans in the HTML: mouse wheel, pinch on a phone, drag, and the on-map + / − / Reset buttons. One-finger up/down scrolling still scrolls the page on a phone; use two fingers on the map to zoom. The zoom controls are hidden when printing and in the PNG (the PNG render uses the `#sheetpng` link).
+- A “Satellite terrain” checkbox sits at the top-left of the main map (HTML only). It's ticked at first; untick it for a cleaner flat look — pale warm sand inside the country and muted parchment outside, with the border, provinces, cities, rivers, lakes and numbered sites still on top — and tick it again to bring the satellite back. It stays usable on a phone (large tick box and label). The printed PNG/PDF always keep the satellite look, and the checkbox itself never prints.
+- Click a city name on the map or in the Major Cities table: a pop-up opens with the city photo BIG on the left (Kabul, Kandahar, Herat and Mazar-i-Sharif have one; click it to enlarge) and a smaller satellite view on the side. The satellite opens on the 200 km view with a small red pin on the city's real spot; buttons switch to 50 km, ~30 km and ~10 km, and the pin stays on the city when you zoom (wheel, pinch or +/−), pan (drag) or switch views. Click the satellite itself to make it fill the pop-up, and click again to go back. Cities with no photo (Jalalabad, Kunduz, Lashkar Gah) show the satellite view large instead. All satellite views are unlabeled and borderless, MapTap-style; near a border they may show neighbouring countries.
+- Click a site name in the Important sites list, or its numbered diamond on the map: a pop-up shows a big photo of that site, its description from the facts file, and its credit with a link to its Wikimedia Commons page. Click that photo to enlarge it.
+- Click the road-sign photo or any beautiful-place thumbnail to enlarge it, with its caption and credit.
+- Below the printed sheet, a gallery shows all the beautiful-place photos, click to enlarge.
+- Deep links work too: `country-afghanistan.html#city=Kabul`, `#site=5` or `#photo=beauty-0`. On a phone the city and site pop-ups stack, photo on top and satellite or text below.
+- The PNG and PDF are static, so they do not need (and do not have) these features.
 
-beauty_band_e_amir_march.jpg [beauty]
-  Band-e Amir lakes in March: desert, snow and clear water. Photo: Afghanistan Matters from Brunssum, Netherlands, CC BY 2.0, via Wikimedia Commons
-  https://creativecommons.org/licenses/by/2.0
-  https://commons.wikimedia.org/wiki/File:Lake_in_Band-e_Amir_National_Park,_March_2008.jpg
+## Making the next country
 
-beauty_bamiyan_buddha_niche.jpg [beauty]
-  Bamiyan: the empty niche of the great Buddha (Featured Picture on Wikimedia Commons). Photo: Sgt. Ken Scar, Public domain, via Wikimedia Commons
-  https://creativecommons.org/publicdomain/mark/1.0/
-  https://commons.wikimedia.org/wiki/File:Flickr_-_DVIDSHUB_-_Giant_standing_Buddhas_of_Bamiyan_still_cast_shadows_(Image_2_of_8).jpg
+1. **Gather the data** into `data/`, following the Afghanistan set as a template:
+   - `<country>_country_boundary.geojson` and `<country>_admin1_provinces.geojson` (first-level divisions, if the country has them) plus a view file with the neighbouring countries (`<country>_admin0_countries_view.geojson`) — all from Natural Earth.
+   - `rivers_view.geojson`, `lakes_view.geojson`, `populated_places_view.geojson` for the same map view.
+   - The satellite surface: `<country>_sentinel2_satellite_z7.jpg` plus `<country>_sentinel2_satellite_z7_georef.json` (west/east/north/south edges, equirectangular lon/lat — EOX Sentinel-2 cloudless, CC BY 4.0; keep its attribution text in the georef file so the sources line prints it). A `_z8` file or a Natural Earth shaded-relief PNG also works as a fallback, but the satellite is what gives the MapTap look.
+   - Flag PNGs, and a `<country>_facts.json` in the same shape as `data/afghanistan_facts.json`: capital, population, area, languages, highest point, main exports with a year and source, major cities with coordinates, and a handful of important sites with coordinates and a one-line description. If the flag (or another headline fact) changed recently, list the current flag first in `flag.files` and the previous one second — the first is printed large, the second small. Every figure needs a source — if a figure can't be sourced, leave it out rather than guessing.
+   - Language samples (optional): `<country>_languages.json` like `data/afghanistan_languages.json` — for each official language, the country name and “welcome” in its own script, each with a source. Check the rendered PNG that letters join correctly and run right-to-left.
+   - City satellite views (optional): in `data/cities/`, named with the city name lower-cased and spaces as hyphens (`mazar-i-sharif_...`). The main ones are `<city>_wide_200km.jpg` (about 200 km wide and tall, 1200×1200) and `<city>_mid_50km.jpg` (about 50 km), each with a `.json` beside it giving `center_lat`/`center_lon`, `approx_width_km`, and the city pixel as `city_fraction_x`/`city_fraction_y` (the city exactly at the image centre, 0.5/0.5). The 200 km view opens first, and the pin is drawn at that fraction, so the fraction must be right. Older `<city>_area_z11.jpg` (about 30 km) and `<city>_close_z14.jpg` (about 10 km) files still appear as extra zoom-in buttons when present. All views unlabeled with no borders (Sentinel-2 cloudless from EOX works well). Cities with no view files at all simply aren't clickable.
+   - Site photos (optional): one photo per important site, listed in `<country>_site_photos.json` in the same order as the sites in the facts file. Each entry's `photo` gives `file` and `thumb` in `data/photos/`, plus `caption`, `credit_line`, `author`, `license` and `commons_page`. The site's words come from the `blurb` in the facts file. Sites without a photo still open a text-only pop-up.
+   - Photos (optional): in `data/photos/`, free-licensed photos only, each with a smaller `*_thumb.jpg`, registered in `data/photos/CREDITS.json` (and `CREDITS.txt`): `group` is `beauty`, `sign`, or `city:<City Name>`; give `file`, `thumb`, `caption`, `author`, `license` and `credit_line`. The first four `beauty` photos go on the printed sheet, all of them go in the HTML gallery; the first `city:<City Name>` photo appears in that city's click view.
+2. **Generate the sheet** (adjust the slug; the generator finds files by the country name in the facts file):
+   ```
+   C:\Users\sethh\AppData\Local\Programs\Python\Python312\python.exe build_country_sheet.py --facts data\albania_facts.json --data-dir data --out country-albania.html --sheet-no 002 --date-label "17 December 2026"
+   ```
+   Small label nudges for crowded regions, neighbour/river label positions, flag captions and the map viewport live in the `LABEL_TWEAKS` / `CITY_TWEAKS` / `FLAG_CAPTIONS` / `VIEWPORTS` tables at the top of the generator, keyed by country slug — add an entry only if the new sheet needs one.
+3. **Render the PNG and PDF** with headless Chrome, then look at the PNG before calling it done:
+   ```
+   "C:\Program Files\Google\Chrome\Application\chrome.exe" --headless=new --disable-gpu --no-sandbox --hide-scrollbars --user-data-dir=.render-tmp\profile --force-device-scale-factor=2 --window-size=1056,816 --screenshot=<scratch>\country-albania.png file:///C:/Users/sethh/muse-work/country-maps/country-albania.html#sheetpng
+   "C:\Program Files\Google\Chrome\Application\chrome.exe" --headless=new --disable-gpu --no-sandbox --user-data-dir=.render-tmp\profile-pdf --print-to-pdf=<scratch>\country-albania.pdf --no-pdf-header-footer file:///C:/Users/sethh/muse-work/country-maps/country-albania.html#sheetpng
+   ```
+   Notes: Chrome on this laptop finishes writing the screenshot/PDF a few seconds after it prints “bytes written”, so wait, then copy the file in and check it exists and is non-empty. The PDF must come out landscape (792 × 612 pt) and one page — the generator's `@page { size: 11in 8.5in; }` does that; check the PDF's MediaBox if in doubt. The printed sheet is exactly one page: the gallery and pop-ups are hidden when printing.
 
-beauty_minaret_of_jam.jpg [beauty]
-  Minaret of Jam in its mountain valley. Photo: Paul Dober, CC BY 3.0, via Wikimedia Commons
-  https://creativecommons.org/licenses/by/3.0
-  https://commons.wikimedia.org/wiki/File:Impressing_from_any_angle,_Minaret_of_Jam_-_panoramio.jpg
+## Design notes
 
-beauty_wakhan_horses.jpg [beauty]
-  Wakhan corridor: horses grazing below the mountains near Sahrad-e-Broghil. Photo: Benoît Vicart, CC0, via Wikimedia Commons
-  http://creativecommons.org/publicdomain/zero/1.0/deed.en
-  https://commons.wikimedia.org/wiki/File:2_chevaux_wakhan_Sahrad-e-Broghil.jpg
-
-beauty_wakhan_mountains.jpg [beauty]
-  Mountains of the Wakhan corridor. Photo: Hans Birger Nilsen, CC BY-SA 2.0, via Wikimedia Commons
-  https://creativecommons.org/licenses/by-sa/2.0
-  https://commons.wikimedia.org/wiki/File:Mountains_of_the_Wakhan_Corridor_(4)_(32370639815).jpg
-
-city_kabul.jpg [city:Kabul]
-  Kabul cityscape, 2009 (Microrayon). Photo: Olgamielnikiewicz, CC BY-SA 4.0, via Wikimedia Commons
-  https://creativecommons.org/licenses/by-sa/4.0
-  https://commons.wikimedia.org/wiki/File:Stolica_Afganistanu_Kabul_w_2009_roku.jpg
-
-city_kabul_alt.jpg [city:Kabul]
-  Kabul seen from a hill, 2016. Photo: BellalKhan, CC BY-SA 4.0, via Wikimedia Commons
-  https://creativecommons.org/licenses/by-sa/4.0
-  https://commons.wikimedia.org/wiki/File:Kabul_City_von_einem_H%C3%BCgel_aus.jpg
-
-city_kandahar.jpg [city:Kandahar]
-  Kandahar from the air, 2013. Photo: Karla Marshall, Public domain, via Wikimedia Commons
-  https://creativecommons.org/publicdomain/mark/1.0/
-  https://commons.wikimedia.org/wiki/File:Aerial_view_of_a_section_of_Kandahar_in_2013.jpg
-
-city_herat.jpg [city:Herat]
-  Herat old city seen from the Citadel, 2011. Photo: S.K. Vemmer (U.S. Department of State), Public domain, via Wikimedia Commons
-  https://creativecommons.org/publicdomain/mark/1.0/
-  https://commons.wikimedia.org/wiki/File:Herat_in_June_2011.jpg
-
-city_herat_alt.jpg [city:Herat]
-  Herat near the Friday Mosque, 2009. Photo: Employee of the U.S. State Department, Public domain, via Wikimedia Commons
-  https://creativecommons.org/publicdomain/mark/1.0/
-  https://commons.wikimedia.org/wiki/File:View_of_Herat_near_the_Friday_Mosque-2009.jpg
-
-city_mazar_i_sharif.jpg [city:Mazar-i-Sharif]
-  Mazar-i-Sharif: the Blue Mosque (shrine of Hazrat Ali), 2012. Photo: Sgt. Kimberly Lamb (U.S. Armed Forces), Public domain, via Wikimedia Commons
-  https://creativecommons.org/publicdomain/mark/1.0/
-  https://commons.wikimedia.org/wiki/File:Blue_Mosque_in_the_northern_Afghan_city_in_2012.jpg
-
-city_mazar_i_sharif_alt.jpg [city:Mazar-i-Sharif]
-  Mazar-i-Sharif: Hazrat Ali shrine, 2020. Photo: Shokria81, CC BY-SA 4.0, via Wikimedia Commons
-  https://creativecommons.org/licenses/by-sa/4.0
-  https://commons.wikimedia.org/wiki/File:Hazrat_Ali_Shrine_in_Mazar-e_Sharif,_Afghanistan.jpg
-
-street_sign_zaranj.jpg [sign]
-  Road sign at Zaranj, near the Iranian border, in Pashto/Dari script and English, 2011. Photo: Sgt. Shawn Coolman (U.S. Armed Forces), Public domain, via Wikimedia Commons
-  https://creativecommons.org/publicdomain/mark/1.0/
-  https://commons.wikimedia.org/wiki/File:Road_sign_in_Zaranj.jpg
-```
+- Landscape US Letter, warm atlas style around a satellite surface. Kabul is a cobalt star, other major cities are cobalt dots, important sites are numbered cobalt diamonds keyed to the right-hand list, and the highest point is a dark triangle.
+- City populations come from Natural Earth and are labelled approximate (mixed years) — the generator marks them with `~` on purpose.
+- Print first, screen second: if a future country's extras can't fit the one printed page, keep the printed sheet clean and put the overflow in the HTML gallery, and note the choice here.

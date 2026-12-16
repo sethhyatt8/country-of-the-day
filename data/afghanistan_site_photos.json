@@ -1,0 +1,127 @@
+{
+  "note": "One photo per important site, in the order of important_sites in afghanistan_facts.json. Sites 1-4 reuse photos already in data/photos/ (same credit records). Sites 5-6 are new files site_citadel_of_herat.jpg and site_gardens_of_babur.jpg, both Wikimedia Commons, free licenses. Site descriptions come from the blurb field in afghanistan_facts.json.",
+  "sites": [
+    {
+      "site_no": 1,
+      "site_name": "Minaret of Jam",
+      "photo": {
+        "id": "beauty_minaret_of_jam",
+        "group": "beauty",
+        "caption": "Minaret of Jam in its mountain valley",
+        "file": "beauty_minaret_of_jam.jpg",
+        "thumb": "beauty_minaret_of_jam_thumb.jpg",
+        "commons_title": "File:Impressing from any angle, Minaret of Jam - panoramio.jpg",
+        "commons_page": "https://commons.wikimedia.org/wiki/File:Impressing_from_any_angle,_Minaret_of_Jam_-_panoramio.jpg",
+        "author": "Paul Dober",
+        "license": "CC BY 3.0",
+        "license_url": "https://creativecommons.org/licenses/by/3.0",
+        "date": "25 April 2012 (original upload date)",
+        "commons_description": "Impressing from any angle, Minaret of Jam",
+        "width": 1088,
+        "height": 1726,
+        "credit_line": "Minaret of Jam in its mountain valley. Photo: Paul Dober, CC BY 3.0, via Wikimedia Commons"
+      }
+    },
+    {
+      "site_no": 2,
+      "site_name": "Buddhas of Bamiyan (Bamiyan Valley)",
+      "photo": {
+        "id": "beauty_bamiyan_buddha_niche",
+        "group": "beauty",
+        "caption": "Bamiyan: the empty niche of the great Buddha",
+        "file": "beauty_bamiyan_buddha_niche.jpg",
+        "thumb": "beauty_bamiyan_buddha_niche_thumb.jpg",
+        "commons_title": "File:Flickr - DVIDSHUB - Giant standing Buddhas of Bamiyan still cast shadows (Image 2 of 8).jpg",
+        "commons_page": "https://commons.wikimedia.org/wiki/File:Flickr_-_DVIDSHUB_-_Giant_standing_Buddhas_of_Bamiyan_still_cast_shadows_(Image_2_of_8).jpg",
+        "author": "Sgt. Ken Scar",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "date": "Taken on 17 June 2012",
+        "commons_description": "Two women walk past the huge cavity where one of the ancient Buddhas of Bamiyan, known to locals as the \"Father Buddha,\" used to stand, June 17, 2012. The monumental statues were built in A.D. 507 and 554 and were the largest statues of standing Buddha on Earth until the Taliban dynamited them in 20",
+        "width": 2400,
+        "height": 1594,
+        "credit_line": "Bamiyan: the empty niche of the great Buddha. Photo: Sgt. Ken Scar, Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "site_no": 3,
+      "site_name": "Band-e Amir National Park",
+      "photo": {
+        "id": "beauty_band_e_amir_dam",
+        "group": "beauty",
+        "caption": "Band-e Amir National Park: blue lake held by a natural dam, red cliffs",
+        "file": "beauty_band_e_amir_dam.jpg",
+        "thumb": "beauty_band_e_amir_dam_thumb.jpg",
+        "commons_title": "File:Band-e-Amir National Park in Bamyan is a jewel in the desert 120627-A-ZU930-009.jpg",
+        "commons_page": "https://commons.wikimedia.org/wiki/File:Band-e-Amir_National_Park_in_Bamyan_is_a_jewel_in_the_desert_120627-A-ZU930-009.jpg",
+        "author": "Sgt. Ken Scar",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "date": "Taken on 27 June 2012",
+        "commons_description": "The crystal blue waters of the lakes, created by the natural dam, in Band-e-Amir National Park, stand in stark contrast to the red cliff walls and desert surroundings, June 27, 2012. Band-e-Amir is one of only two national parks in Afghanistan.\nUnit: 7th Mobile Public Affairs Detachment\nDVIDS Tags: ",
+        "width": 2400,
+        "height": 1594,
+        "credit_line": "Band-e Amir National Park: blue lake held by a natural dam, red cliffs. Photo: Sgt. Ken Scar, Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "site_no": 4,
+      "site_name": "Blue Mosque (Mausoleum of Imam Ali)",
+      "photo": {
+        "id": "city_mazar_i_sharif_alt",
+        "group": "city:Mazar-i-Sharif",
+        "caption": "Mazar-i-Sharif: the Blue Mosque (Hazrat Ali shrine), 2020",
+        "file": "city_mazar_i_sharif_alt.jpg",
+        "thumb": "city_mazar_i_sharif_alt_thumb.jpg",
+        "commons_title": "File:Hazrat Ali Shrine in Mazar-e Sharif, Afghanistan.jpg",
+        "commons_page": "https://commons.wikimedia.org/wiki/File:Hazrat_Ali_Shrine_in_Mazar-e_Sharif,_Afghanistan.jpg",
+        "author": "Shokria81",
+        "license": "CC BY-SA 4.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+        "date": "2020-02-23",
+        "commons_description": "Hazrat Ali Shrine in Mazar-e Sharif, Afghanistan",
+        "width": 2400,
+        "height": 1800,
+        "credit_line": "Mazar-i-Sharif: the Blue Mosque (Hazrat Ali shrine), 2020. Photo: Shokria81, CC BY-SA 4.0, via Wikimedia Commons"
+      }
+    },
+    {
+      "site_no": 5,
+      "site_name": "Citadel of Herat",
+      "photo": {
+        "file": "site_citadel_of_herat.jpg",
+        "thumb": "site_citadel_of_herat_thumb.jpg",
+        "commons_title": "File:Citadel of Alexander in Herat.jpg",
+        "commons_page": "https://commons.wikimedia.org/wiki/File:Citadel_of_Alexander_in_Herat.jpg",
+        "author": "Artacoana",
+        "license": "Public domain",
+        "license_url": "https://creativecommons.org/publicdomain/mark/1.0/",
+        "date": "",
+        "commons_description": "Herat Citadel, locally called \"Qal’a-e Ekhtyāruddin\" (Persian: قلعۀ اختیارالدین), an ancient site from the time of Alexander the Great (4th century BC).",
+        "width": 1800,
+        "height": 1200,
+        "caption": "Citadel of Herat (Qala Ikhtiaruddin)",
+        "credit_line": "Citadel of Herat (Qala Ikhtiaruddin). Photo: Artacoana, Public domain, via Wikimedia Commons"
+      }
+    },
+    {
+      "site_no": 6,
+      "site_name": "Gardens of Babur",
+      "photo": {
+        "file": "site_gardens_of_babur.jpg",
+        "thumb": "site_gardens_of_babur_thumb.jpg",
+        "commons_title": "File:Babur Gardens.jpg",
+        "commons_page": "https://commons.wikimedia.org/wiki/File:Babur_Gardens.jpg",
+        "author": "Jim Kelly",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "date": "Taken on 19 October 2009, 05:17",
+        "commons_description": "Babur Gardens",
+        "width": 1504,
+        "height": 999,
+        "caption": "Gardens of Babur (Bagh-e Babur), Kabul, 2009",
+        "credit_line": "Gardens of Babur (Bagh-e Babur), Kabul, 2009. Photo: Jim Kelly, CC BY 2.0, via Wikimedia Commons"
+      }
+    }
+  ]
+}

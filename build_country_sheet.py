@@ -13,6 +13,14 @@ Expects in --data-dir (prefix = country slug, e.g. 'afghanistan'):
   flag PNGs named in the facts file (flag.files, .png sibling of each file).
 Optional, used when present:
   <slug>_languages.json          official-language script samples
+  <slug>_site_photos.json        one photo per important site (order matches
+                                  facts important_sites; photo.file/thumb,
+                                  caption, credit_line, author, license,
+                                  commons_page)
+  cities/<city>_wide_200km.jpg + .json  unlabeled satellite, ~200 km wide,
+                                  1200x1200, city exactly at image centre
+                                  (city_fraction_x/y in the .json); opens first
+  cities/<city>_mid_50km.jpg + .json    same, ~50 km wide
   cities/<city>_close_z14.jpg    unlabeled satellite close-up (~10 km)
   cities/<city>_area_z11.jpg     unlabeled satellite area view (~30 km)
   photos/CREDITS.json            credited photos: groups 'beauty',
@@ -90,7 +98,7 @@ def main():
     ap.add_argument('--facts', required=True)
     ap.add_argument('--data-dir', default='data')
     ap.add_argument('--out', required=True)
-    ap.add_argument('--date-label', default='16 December 2026')
+    ap.add_argument('--date-label', default='17 December 2026')
     ap.add_argument('--sheet-no', default='001')
     args = ap.parse_args()
 
@@ -162,16 +170,50 @@ def main():
         if g.startswith('city:') and g[5:] in city_names and g[5:] not in city_photo:
             city_photo[g[5:]] = photo_rec(r)
 
-    # --- per-city click data (optional close-ups)
+    # --- per-city click data (optional satellite views; wide 200 km opens first)
     city_views = {}
     for c in cities:
         cs = city_slug(c['name'])
-        close = dp(f'cities/{cs}_close_z14.jpg'); area = dp(f'cities/{cs}_area_z11.jpg')
-        if os.path.exists(close):
+        def view_rec(stem):
+            p = dp(f'cities/{stem}.jpg'); meta_p = dp(f'cities/{stem}.json')
+            if not os.path.exists(p): return None
+            meta = load_json_opt(meta_p) or {}
+            return {'src': rel(p),
+                    'fx': meta.get('city_fraction_x', 0.5), 'fy': meta.get('city_fraction_y', 0.5),
+                    'km': meta.get('approx_width_km')}
+        wide = view_rec(f'{cs}_wide_200km'); mid = view_rec(f'{cs}_mid_50km')
+        close_p = dp(f'cities/{cs}_close_z14.jpg'); area_p = dp(f'cities/{cs}_area_z11.jpg')
+        close = {'src': rel(close_p), 'fx': 0.5, 'fy': 0.5, 'km': 10} if os.path.exists(close_p) else None
+        area = {'src': rel(area_p), 'fx': 0.5, 'fy': 0.5, 'km': 30} if os.path.exists(area_p) else None
+        first = wide or mid or area or close
+        if first:
             city_views[c['name']] = {
-                'close': rel(close), 'area': rel(area) if os.path.exists(area) else rel(close),
+                'wide': wide, 'mid': mid, 'area': area, 'close': close,
+                'default': 'wide' if wide else ('mid' if mid else ('area' if area else 'close')),
                 'photo': city_photo.get(c['name']), 'province': c.get('province', '').split(' (')[0],
-                'pop': fmt_pop(c['pop_max']), 'capital': c.get('role') == 'Capital'}
+                'pop': fmt_pop(c['pop_max']), 'capital': c.get('role') == 'Capital',
+                'lat': c['lat'], 'lon': c['lon']}
+
+    # --- per-site click data (optional photos; order matches important_sites)
+    site_doc = load_json_opt(dp(f'{slug}_site_photos.json')) or {}
+    site_js = {}
+    for i, s in enumerate(facts_doc['important_sites']['sites'], 1):
+        rec = None
+        for cand in site_doc.get('sites', []):
+            if cand.get('site_no') == i or cand.get('site_name') == s['name']:
+                rec = cand.get('photo'); break
+        if rec is None and len(site_doc.get('sites', [])) >= i:
+            rec = site_doc['sites'][i - 1].get('photo')
+        photo = None
+        if rec and os.path.exists(dp(f"photos/{rec['file']}")):
+            photo = {'src': rel(dp(f"photos/{rec['file']}")),
+                     'thumb': rel(dp(f"photos/{rec.get('thumb', rec['file'])}")),
+                     'caption': rec.get('caption', s['name']),
+                     'credit': rec.get('credit_line', ''),
+                     'short_credit': f"Photo: {rec.get('author','')}, {rec.get('license','')}, via Wikimedia Commons",
+                     'commons': rec.get('commons_page', '')}
+        site_js[str(i)] = {'no': i, 'name': s['name'], 'kind': s['kind'], 'province': s['province'],
+                           'blurb': s['blurb'], 'photo': photo}
 
     # --- languages (optional)
     lang_doc = load_json_opt(dp(f'{slug}_languages.json'))
@@ -196,12 +238,22 @@ def main():
     surf_uri = data_uri(dp(surface))
     rx, ry = X(gwest), Y(gnorth); rw, rh = X(geast)-rx, Y(gsouth)-ry
     svg.append(f'<defs><clipPath id="afgClip"><path d="{afg_clip}"/></clipPath><image id="surfImg" href="{surf_uri}" x="{rx:.1f}" y="{ry:.1f}" width="{rw:.1f}" height="{rh:.1f}" preserveAspectRatio="none"/></defs>')
+    # satellite terrain (HTML can hide this group via the "Satellite terrain" checkbox; print/PNG keep it)
+    svg.append('<g id="terrainLayer">')
     svg.append(f'<rect width="{MW}" height="{MH}" fill="#C8B28A"/>')
     # satellite over the whole view (neighbours too, MapTap-style), a touch muted outside the country
     svg.append('<use href="#surfImg" style="filter:saturate(1.12) contrast(1.04)"/>')
     svg.append('<g clip-path="url(#afgClip)"><use href="#surfImg" style="filter:saturate(1.22) contrast(1.06) brightness(1.03)"/></g>')
     svg.append(f'<rect width="{MW}" height="{MH}" fill="#3A2E1C" opacity="0.14"/>')
     svg.append(f'<g clip-path="url(#afgClip)"><rect width="{MW}" height="{MH}" fill="#fff" opacity="0.05"/></g>')
+    # dim the land outside the country so the border reads at a glance
+    svg.append(f'<path d="M0,0H{MW}V{MH}H0Z{afg_clip}" fill="#14100A" fill-rule="evenodd" opacity="0.30"/>')
+    svg.append('</g>')
+    # flat alternative: pale warm sand inside the country, muted parchment outside; borders/rivers/cities/sites draw on top either way
+    svg.append('<g id="flatLayer" style="display:none">')
+    svg.append(f'<rect width="{MW}" height="{MH}" fill="#D9CFB0"/>')
+    svg.append(f'<path d="{afg_clip}" fill="#F2E3B3"/>')
+    svg.append('</g>')
     # neighbour outlines only (no grey fill)
     for f in neighbors['features']:
         if f['properties'].get('is_target'): continue
@@ -222,8 +274,10 @@ def main():
         p = geom_path(f['geometry'])
         svg.append(f'<path d="{p}" fill="rgba(255,255,255,0.02)" stroke="rgba(10,25,40,.50)" stroke-width="1.5"/>')
         svg.append(f'<path d="{p}" fill="none" stroke="rgba(255,255,255,.78)" stroke-width="0.65"/>')
-    svg.append(f'<path d="{afg_clip}" fill="none" stroke="rgba(255,255,255,.85)" stroke-width="3.6"/>')
-    svg.append(f'<path d="{afg_clip}" fill="none" stroke="#0B2239" stroke-width="1.9"/>')
+    # country border: dark halo, bright white core, thin dark edge inside
+    svg.append(f'<path d="{afg_clip}" fill="none" stroke="rgba(8,20,35,.92)" stroke-width="7.2" stroke-linejoin="round"/>')
+    svg.append(f'<path d="{afg_clip}" fill="none" stroke="#FFFFFF" stroke-width="4.4" stroke-linejoin="round"/>')
+    svg.append(f'<path d="{afg_clip}" fill="none" stroke="#FFD23F" stroke-width="1.6" stroke-linejoin="round"/>')
     for name, lon, lat, rot in RIVER_LABELS.get(slug, []):
         svg.append(f'<text x="{X(lon):.0f}" y="{Y(lat):.0f}" transform="rotate({rot} {X(lon):.0f} {Y(lat):.0f})" class="river">{name}</text>')
     for name, (lon, lat) in NEIGHBOUR_LABELS.get(slug, {}).items():
@@ -243,7 +297,7 @@ def main():
         x, y = X(c['lon']), Y(c['lat']); capital = c['role'] == 'Capital'
         dx, dy, anchor = CITY_TWEAKS.get(c['name'], (8, -6, 'start'))
         attr = clickable % html.escape(c['name'], quote=True) if c['name'] in city_views else ''
-        svg.append(f'<g{attr}><title>{html.escape(c["name"])} \u2014 click for an unlabeled satellite close-up</title>')
+        svg.append(f'<g{attr}><title>{html.escape(c["name"])} \u2014 click for satellite views and photo</title>')
         if capital:
             svg.append(f'<path d="M{x:.0f},{y-7:.0f} L{x+2:.0f},{y-2:.0f} L{x+7:.0f},{y:.0f} L{x+2:.0f},{y+2:.0f} L{x:.0f},{y+7:.0f} L{x-2:.0f},{y+2:.0f} L{x-7:.0f},{y:.0f} L{x-2:.0f},{y-2:.0f} Z" fill="{ACCENT}" stroke="#fff" stroke-width="1.1"/>')
             svg.append(f'<text x="{x+dx:.0f}" y="{y+dy:.0f}" text-anchor="{anchor}" class="city capital">{html.escape(c["name"])}</text>')
@@ -253,7 +307,7 @@ def main():
         svg.append('</g>')
     for i, s in enumerate(facts_doc['important_sites']['sites'], 1):
         x, y = X(s['lon']), Y(s['lat'])
-        svg.append(f'<g><rect x="{x-6:.0f}" y="{y-6:.0f}" width="12" height="12" transform="rotate(45 {x:.0f} {y:.0f})" fill="{ACCENT}" stroke="#fff" stroke-width="1.1"/><text x="{x:.0f}" y="{y+3.5:.0f}" text-anchor="middle" class="sitenum">{i}</text></g>')
+        svg.append(f'<g class="sitehit" data-site="{i}" style="cursor:pointer"><title>{i}. {html.escape(s["name"])} \u2014 click for photo and description</title><rect x="{x-6:.0f}" y="{y-6:.0f}" width="12" height="12" transform="rotate(45 {x:.0f} {y:.0f})" fill="{ACCENT}" stroke="#fff" stroke-width="1.1"/><text x="{x:.0f}" y="{y+3.5:.0f}" text-anchor="middle" class="sitenum">{i}</text></g>')
     km_deg = 100 / (111.32 * math.cos(math.radians(34.5)))
     sx = X(west + km_deg) - X(west); bx, by = 18, MH - 20
     svg.append(f'<g class="scaleg"><rect x="{bx-6}" y="{by-16}" width="{sx+12:.0f}" height="26" fill="rgba(255,252,240,.88)" stroke="rgba(11,34,57,.35)"/><rect x="{bx}" y="{by}" width="{sx/2:.0f}" height="5" fill="#0B2239"/><rect x="{bx+sx/2:.0f}" y="{by}" width="{sx/2:.0f}" height="5" fill="#fff" stroke="#0B2239" stroke-width="0.7"/><text x="{bx}" y="{by-5}">0</text><text x="{bx+sx/2:.0f}" y="{by-5}" text-anchor="middle">50</text><text x="{bx+sx:.0f}" y="{by-5}" text-anchor="middle">100 km</text></g>')
@@ -266,20 +320,15 @@ def main():
         n = html.escape(c['name'])
         star = ' \u2605' if c['role'] == 'Capital' else ''
         if c['name'] in city_views:
-            return f'<a class="citylink" data-city="{html.escape(c["name"], quote=True)}" title="Click: unlabeled satellite close-up of {n}">{n}{star}</a>'
+            return f'<a class="citylink" data-city="{html.escape(c["name"], quote=True)}" title="Click: satellite views and photo of {n}">{n}{star}</a>'
         return f'{n}{star}'
     cities_rows = ''.join(
         f'<tr><td>{city_link(c)}</td><td>{html.escape(c["province"].split(" (")[0])}</td><td class="r">~{fmt_pop(c["pop_max"])}</td></tr>' for c in cities)
     exports_rows = ''.join(
         f'<tr><td>{html.escape(e["name"])}</td><td class="r">${html.escape(e["value_usd"])}</td></tr>' for e in facts_doc['main_exports']['items'])
     dests = ' \u00b7 '.join(f'{html.escape(d["name"])} ${html.escape(d["value_usd"])}' for d in facts_doc['main_exports']['top_destinations'])
-    def short_blurb(b):
-        first = b.split(';')[0].split('. ')[0].rstrip('.') + '.'
-        if len(first) > 88:
-            first = first[:88].rsplit(' ', 1)[0].rstrip(',') + '\u2026'
-        return first
     site_items = ''.join(
-        f'<li><b>{i}. {html.escape(s["name"])}</b> <span class="kind">{html.escape(s["kind"].split(" (")[0])} \u2014 {html.escape(s["province"])}</span> \u00b7 {html.escape(short_blurb(s["blurb"]))}</li>'
+        f'<li><a class="sitelink" data-site="{i}" title="Click for photo and description">{i}. {html.escape(s["name"])}</a></li>'
         for i, s in enumerate(facts_doc['important_sites']['sites'], 1))
 
     # flags: first file in facts flag.files is the main (current) flag, the rest smaller
@@ -318,13 +367,17 @@ def main():
             f'<figcaption><b>{html.escape(b["caption"])}</b><span>{html.escape(b["short_credit"])}</span></figcaption></figure>'
             for i, b in enumerate(beauty))
         gallery_html = (f'<section class="extras"><h2>Beautiful {html.escape(country)} \u2014 click any photo to enlarge</h2>'
-                        f'<p class="extras-note">Free-licensed photos from Wikimedia Commons. Clicking a city on the map above also opens its unlabeled satellite close-up, and for Kabul, Kandahar, Herat and Mazar-i-Sharif a city photo too.</p>'
+                        f'<p class="extras-note">Free-licensed photos from Wikimedia Commons. Clicking a city on the map above opens its 200 km satellite view (pin on the city) beside a big city photo where one exists; clicking a numbered site in the list or on the map opens that site\u2019s photo and description. The country map itself zooms with the wheel, pinch or the +/\u2212 buttons.</p>'
                         f'<div class="gallery">{cards}</div></section>')
 
     # data for the interactive views
     photo_js = {}
     for i, b in enumerate(beauty): photo_js[f'beauty-{i}'] = b
     if sign: photo_js['sign'] = sign
+    for name, v in city_views.items():
+        if v.get('photo'): photo_js[f'cityphoto-{name}'] = v['photo']
+    for no, s in site_js.items():
+        if s.get('photo'): photo_js[f'site-{no}'] = s['photo']
     city_js = {name: v for name, v in city_views.items()}
 
     doc = f"""<!DOCTYPE html>
@@ -346,7 +399,17 @@ h1 {{ font-family: Georgia, "Times New Roman", serif; font-size:34px; letter-spa
 .flags figcaption.alt {{ max-width:56px; }}
 main {{ display:flex; gap:12px; margin-top:8px; }}
 .mapwrap {{ flex:0 0 740px; position:relative; }}
-.mapwrap svg {{ width:740px; height:425px; display:block; border:1px solid #0B2239; }}
+.mapviewport {{ width:740px; height:425px; overflow:hidden; position:relative; border:1px solid #0B2239; background:#C8B28A; touch-action:pan-y; cursor:grab; }}
+.mapviewport:active {{ cursor:grabbing; }}
+.mapinner {{ width:740px; height:425px; transform-origin:0 0; will-change:transform; }}
+.mapwrap svg {{ width:740px; height:425px; display:block; }}
+.mapctl {{ position:absolute; right:8px; top:44px; display:flex; flex-direction:column; gap:4px; z-index:5; }}
+.mapctl button {{ width:30px; height:30px; padding:0; font-size:17px; line-height:1; border-radius:6px; border:1px solid #0B2239; background:rgba(255,252,240,.94); color:#0B2239; box-shadow:0 1px 3px rgba(0,0,0,.3); }}
+.mapctl button.reset {{ font-size:10px; width:30px; }}
+.maphint {{ position:absolute; left:8px; top:8px; z-index:5; font-size:8px; font-weight:700; color:#0B2239; background:rgba(255,252,240,.88); border:1px solid rgba(11,34,57,.35); border-radius:999px; padding:3px 8px; pointer-events:none; }}
+.terrainctl {{ position:absolute; left:8px; top:34px; z-index:6; display:flex; align-items:center; gap:7px; min-height:36px; font-size:11.5px; font-weight:700; color:#0B2239; background:rgba(255,252,240,.95); border:1px solid #0B2239; border-radius:999px; padding:6px 12px 6px 9px; box-shadow:0 1px 3px rgba(0,0,0,.3); cursor:pointer; user-select:none; -webkit-user-select:none; }}
+.terrainctl input {{ width:19px; height:19px; margin:0; flex:0 0 auto; accent-color:{ACCENT}; cursor:pointer; }}
+@media (max-width:760px) {{ .terrainctl {{ top:32px; min-height:44px; font-size:12.5px; padding:8px 14px 8px 10px; }} .terrainctl input {{ width:22px; height:22px; }} }}
 .mapnote {{ font-size:7px; color:#5F6E74; margin-top:3px; line-height:1.3; }}
 aside {{ flex:1; display:flex; flex-direction:column; gap:5px; min-width:0; }}
 .card {{ background:#FFFCF0; border:1px solid #D8CCAA; border-top:3px solid #17616B; padding:4px 7px 5px; }}
@@ -358,8 +421,8 @@ h2 {{ font-size:8.5px; letter-spacing:.15em; text-transform:uppercase; color:#17
 table {{ width:100%; border-collapse:collapse; font-size:9px; }}
 td {{ padding:0.9px 0; border-bottom:1px dotted #D8CCAA; }} td.r {{ text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }}
 p.small, .dests {{ font-size:8.3px; color:#3D4F57; line-height:1.35; }}
-ol.sites {{ font-size:7.0px; line-height:1.15; list-style:none; }} ol.sites li {{ margin-bottom:1.4px; }}
-.kind {{ color:#66767E; }}
+ol.sites {{ font-size:8.6px; line-height:1.3; list-style:none; font-weight:700; color:#0B2239; }} ol.sites li {{ margin-bottom:2px; }}
+.sitelink {{ color:#0047B8; text-decoration:underline dotted; text-underline-offset:2px; cursor:pointer; }}
 .citylink {{ color:#0047B8; font-weight:700; text-decoration:underline dotted; text-underline-offset:2px; cursor:pointer; }}
 .strip {{ display:flex; gap:10px; margin-top:7px; height:110px; }} .strip .card {{ overflow:hidden; }}
 .strip-card {{ flex:1; min-width:0; }}
@@ -400,21 +463,33 @@ footer {{ border-top:1px solid #D8CCAA; margin-top:5px; padding-top:5px; font-si
 button {{ font:inherit; font-size:11px; font-weight:700; padding:6px 12px; border-radius:999px; border:1px solid #fff; background:transparent; color:#fff; cursor:pointer; }}
 button.on {{ background:{ACCENT}; border-color:{ACCENT}; }}
 .modal-body {{ display:flex; gap:14px; max-width:1180px; width:100%; margin:0 auto; flex:1; min-height:0; }}
-.zoomview {{ flex:1; overflow:hidden; background:#000; position:relative; cursor:grab; min-height:300px; }}
+.citymain {{ flex:1; min-width:0; display:flex; flex-direction:column; color:#E8EEF2; }}
+.citymain img.bigphoto {{ width:100%; flex:1; min-height:0; object-fit:cover; display:block; background:#000; cursor:zoom-in; }}
+.citymain p {{ font-size:11px; line-height:1.45; margin-top:6px; }} .citymain .tiny {{ color:#9FB2BF; font-size:9px; }}
+.satside {{ flex:0 0 340px; display:flex; flex-direction:column; min-width:0; }}
+.satside.nophoto {{ flex:1 1 auto; width:100%; }}
+.zoomview {{ flex:1; overflow:hidden; background:#000; position:relative; cursor:grab; min-height:260px; touch-action:none; }}
 .zoomview:active {{ cursor:grabbing; }}
-.zoomview img {{ position:absolute; left:50%; top:50%; max-width:none; user-select:none; -webkit-user-drag:none; }}
-.zoombar {{ display:flex; gap:6px; margin-top:8px; align-items:center; color:#C7D6E2; font-size:11px; }}
-.cityphoto {{ flex:0 0 330px; color:#E8EEF2; }} .cityphoto img {{ width:100%; max-height:52vh; object-fit:cover; display:block; }}
-.cityphoto p {{ font-size:11px; line-height:1.45; margin-top:6px; }} .cityphoto .tiny {{ color:#9FB2BF; font-size:9px; }}
+.satstage {{ position:absolute; left:0; top:0; transform-origin:0 0; will-change:transform; }}
+.satstage img {{ display:block; max-width:none; user-select:none; -webkit-user-drag:none; }}
+.citypin {{ position:absolute; width:22px; height:22px; margin:-20px 0 0 -11px; pointer-events:none; filter:drop-shadow(0 1px 2px rgba(0,0,0,.7)); z-index:3; }}
+.zoombar {{ display:flex; gap:6px; margin-top:8px; align-items:center; color:#C7D6E2; font-size:11px; flex-wrap:wrap; }}
+.sitebody {{ display:flex; gap:16px; max-width:1180px; width:100%; margin:0 auto; flex:1; min-height:0; }}
+.sitebody img.sitephoto {{ flex:1; min-width:0; width:100%; object-fit:cover; display:block; background:#000; cursor:zoom-in; }}
+.sitetext {{ flex:0 0 330px; color:#E8EEF2; font-size:13px; line-height:1.55; }}
+.sitetext .kindline {{ color:#C7D6E2; font-size:11px; margin-bottom:8px; }} .sitetext .tiny {{ color:#9FB2BF; font-size:9.5px; margin-top:8px; }} .sitetext a {{ color:#9CC2FF; }}
+@media (max-width:760px) {{ .modal {{ padding:10px; }} .modal-body, .sitebody {{ flex-direction:column; overflow-y:auto; }} .citymain img.bigphoto {{ flex:none; height:46vh; }} .satside {{ flex:none; }} .zoomview {{ min-height:300px; flex:none; height:320px; }} .sitetext {{ flex:none; }} .sitebody img.sitephoto {{ flex:none; height:44vh; width:100%; }} .modal-head h3 {{ font-size:19px; }} }}
 .lightbox-img {{ max-width:1180px; width:100%; margin:0 auto; flex:1; min-height:0; object-fit:contain; background:#000; }}
 .lb-cap {{ max-width:1180px; width:100%; margin:8px auto 0; color:#E8EEF2; font-size:12px; line-height:1.5; }}
 .lb-cap .tiny {{ color:#9FB2BF; }}
-@media print {{ body {{ background:#fff; }} .sheet {{ margin:0; }} .extras, .modal {{ display:none !important; }} .citylink {{ color:#081C30; text-decoration:none; }} }}
+body.sheetonly .mapctl, body.sheetonly .maphint, body.sheetonly .terrainctl {{ display:none !important; }} body.sheetonly .mapinner {{ transform:none !important; }}
+@media print {{ body {{ background:#fff; }} .sheet {{ margin:0; }} .extras, .modal, .mapctl, .maphint, .terrainctl {{ display:none !important; }} .citylink, .sitelink {{ color:#081C30; text-decoration:none; }} .mapinner {{ transform:none !important; }} #terrainLayer {{ display:inline !important; }} #flatLayer {{ display:none !important; }} }}
+body.sheetonly #terrainLayer {{ display:inline !important; }} body.sheetonly #flatLayer {{ display:none !important; }}
 </style></head><body><div class="sheet">
 <header><div><div class="kicker">Country of the Day \u00b7 Sheet #{args.sheet_no} \u00b7 {html.escape(args.date_label)}</div>
 <h1>{country.upper()}</h1><div class="sub">{html.escape(F['region']['value'])} \u00b7 First alphabetically among UN member states \u00b7 Capital \u2605 Kabul</div></div>
 <div class="flags">{flag_html}</div></header>
-<main><div class="mapwrap">{svg_str}<div class="mapnote">Satellite surface (Sentinel-2, EOX) \u2014 natural colour like MapTap: tan deserts, green valleys, snow on high peaks, dark-navy lakes. Provinces are thin white lines so the ground stays visible. Bold cobalt = cities, rivers and numbered sites. In the HTML, click a city for its unlabeled close-up.</div></div>
+<main><div class="mapwrap"><div class="mapviewport" id="mapViewport"><div class="mapinner" id="mapInner">{svg_str}</div><div class="maphint">Scroll / pinch to zoom \u00b7 drag to pan</div><label class="terrainctl" for="terrainToggle"><input type="checkbox" id="terrainToggle" checked>Satellite terrain</label><div class="mapctl"><button id="mapIn" title="Zoom in">+</button><button id="mapOut" title="Zoom out">\u2212</button><button id="mapReset" class="reset" title="Reset view">Reset</button></div></div><div class="mapnote">Satellite surface (Sentinel-2, EOX) \u2014 natural colour like MapTap: tan deserts, green valleys, snow on high peaks, dark-navy lakes. Afghanistan\u2019s border is the bright white line with a dark halo and yellow centre; land outside is dimmed. Provinces are thin white lines. Bold cobalt = cities, rivers and numbered sites. Untick Satellite terrain (top-left of the map, HTML only) for a flat clean look. In the HTML, zoom/pan this map, click a city for its 200 km satellite view and photo, or click a numbered site for its photo.</div></div>
 <aside>
 <section class="card"><h2>At a glance</h2><div class="glance">
 <div><span>Capital</span><b>{html.escape(F['capital']['value'])}</b></div>
@@ -432,36 +507,66 @@ button.on {{ background:{ACCENT}; border-color:{ACCENT}; }}
 <footer><div>Sources: Natural Earth 1:10m (boundaries, provinces, cities, rivers \u2014 public domain); World Bank 2025 (population) &amp; 2024 (area); OEC 2024 (exports); Wikipedia (capital, languages, highest point, site details). Flags &amp; photos: Wikimedia Commons (credit by each photo). Map surface &amp; city close-ups: {html.escape(surface_attr)}. Language samples: Pashto/Persian Wikipedia (country name), Wiktionary (welcome). City populations are approximate Natural Earth estimates.</div><div style="white-space:nowrap;text-align:right">Sheet #{args.sheet_no} \u00b7 {html.escape(args.date_label)}<br>Projection: equirectangular (lon/lat)</div></footer>
 </div>
 {gallery_html}
-<div class="modal" id="cityModal" role="dialog" aria-label="City satellite close-up"><div class="modal-head"><div><h3 id="cmTitle"></h3><p id="cmSub"></p></div><button id="cmClose">\u2715 Close</button></div><div class="modal-body"><div style="flex:1;display:flex;flex-direction:column;min-width:0"><div class="zoomview" id="zoomview"><img id="cmImg" alt="Unlabeled satellite close-up"></div><div class="zoombar"><button data-view="close" class="on" id="btnCloseView">Close-up \u00b7 ~10 km</button><button data-view="area" id="btnAreaView">Wider area \u00b7 ~30 km</button><button id="zoomOut">\u2212</button><button id="zoomIn">+</button><button id="zoomReset">Reset</button><span>Drag to pan \u00b7 scroll to zoom \u00b7 no borders, no labels \u2014 practice recognising it. Satellite: EOX Sentinel-2, CC BY 4.0.</span></div></div><div class="cityphoto" id="cmPhoto"></div></div></div>
-<div class="modal" id="photoModal" role="dialog" aria-label="Photo viewer"><div class="modal-head"><div><h3 id="pmTitle">Photo</h3><p>Click \u2715 or press Esc to return to the sheet</p></div><button id="pmClose">\u2715 Close</button></div><img class="lightbox-img" id="pmImg" alt="Enlarged photo"><div class="lb-cap" id="pmCap"></div></div>
+<div class="modal" id="cityModal" role="dialog" aria-label="City view"><div class="modal-head"><div><h3 id="cmTitle"></h3><p id="cmSub"></p></div><button id="cmClose">\u2715 Close</button></div><div class="modal-body"><div class="citymain" id="cmPhoto"></div><div class="satside" id="cmSatSide"><div class="zoomview" id="zoomview"><div class="satstage" id="satStage"><img id="cmImg" alt="Unlabeled satellite view"><svg class="citypin" id="cmPin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22C12 22 3 13.6 3 8.8C3 3.9 7 1 12 1C17 1 21 3.9 21 8.8C21 13.6 12 22 12 22Z" fill="#E6392E" stroke="#fff" stroke-width="1.6"/><circle cx="12" cy="8.8" r="3.2" fill="#fff"/></svg></div></div><div class="zoombar"><button data-view="wide" id="btnWideView">200 km</button><button data-view="mid" id="btnMidView">50 km</button><button data-view="area" id="btnAreaView">~30 km</button><button data-view="close" id="btnCloseView">~10 km</button><button id="zoomOut">\u2212</button><button id="zoomIn">+</button><button id="zoomReset">Reset</button></div><p style="color:#C7D6E2;font-size:11px;margin-top:6px;line-height:1.45">Red pin = the city\u2019s real spot. It stays put when you zoom, pan or switch views. Click the satellite to enlarge it in place; drag to pan, scroll or pinch to zoom. No borders, no labels. Satellite: EOX Sentinel-2, CC BY 4.0.</p></div></div></div>
+<div class="modal" id="siteModal" role="dialog" aria-label="Site view"><div class="modal-head"><div><h3 id="smTitle"></h3><p id="smSub"></p></div><button id="smClose">\u2715 Close</button></div><div class="sitebody"><img class="sitephoto" id="smImg" alt="Site photo"><div class="sitetext"><p class="kindline" id="smKind"></p><p id="smBlurb"></p><p class="tiny" id="smCredit"></p><p class="tiny" id="smCommons"></p><p class="tiny">Click the photo to enlarge it.</p></div></div></div>
+<div class="modal" id="photoModal" role="dialog" aria-label="Photo viewer"><div class="modal-head"><div><h3 id="pmTitle">Photo</h3><p>Click \u2715 or press Esc to return</p></div><button id="pmClose">\u2715 Close</button></div><img class="lightbox-img" id="pmImg" alt="Enlarged photo"><div class="lb-cap" id="pmCap"></div></div>
 <script>
 const CITIES = {json.dumps(city_js)};
+const SITES = {json.dumps(site_js)};
 const PHOTOS = {json.dumps(photo_js)};
-const modal = document.getElementById('cityModal'), pm = document.getElementById('photoModal');
-const img = document.getElementById('cmImg'), zv = document.getElementById('zoomview');
-let cur = null, view = 'close', scale = 1, tx = 0, ty = 0, drag = null;
-function apply() {{ img.style.transform = `translate(calc(-50% + ${{tx}}px), calc(-50% + ${{ty}}px)) scale(${{scale}})`; }}
-function fit() {{ const r = zv.getBoundingClientRect(); const iw = img.naturalWidth || 1200, ih = img.naturalHeight || 800; scale = Math.max(r.width/iw, r.height/ih); tx = 0; ty = 0; apply(); }}
-function setView(v) {{ view = v; document.getElementById('btnCloseView').classList.toggle('on', v==='close'); document.getElementById('btnAreaView').classList.toggle('on', v==='area'); img.src = cur[v]; img.onload = fit; if (img.complete && img.naturalWidth) fit(); }}
-function openCity(name) {{ cur = CITIES[name]; if (!cur) return; document.getElementById('cmTitle').textContent = name; document.getElementById('cmSub').textContent = (cur.capital ? 'Capital \u00b7 ' : '') + cur.province + ' province \u00b7 pop. ~' + cur.pop + ' (Natural Earth estimate)'; const ph = document.getElementById('cmPhoto'); if (cur.photo) {{ ph.innerHTML = '<img src="' + cur.photo.src + '" alt=""><p><b>' + cur.photo.caption + '</b></p><p class="tiny">' + cur.photo.short_credit + '</p>'; ph.style.display='block'; }} else {{ ph.innerHTML=''; ph.style.display='none'; }} modal.classList.add('open'); setView('close'); }}
-function openPhoto(key) {{ const p = PHOTOS[key]; if (!p) return; document.getElementById('pmImg').src = p.src; document.getElementById('pmTitle').textContent = p.caption.split(':')[0]; document.getElementById('pmCap').innerHTML = '<b></b><span class="tiny"></span>'; document.getElementById('pmCap').firstChild.textContent = p.caption + ' '; document.getElementById('pmCap').lastChild.textContent = p.short_credit; pm.classList.add('open'); }}
+const modal = document.getElementById('cityModal'), pm = document.getElementById('photoModal'), sm = document.getElementById('siteModal');
+const img = document.getElementById('cmImg'), zv = document.getElementById('zoomview'), stage = document.getElementById('satStage'), pin = document.getElementById('cmPin');
+let cur = null, curName = '', view = 'wide', scale = 1, tx = 0, ty = 0, satBig = false;
+const VIEWBTNS = [['wide','btnWideView'],['mid','btnMidView'],['area','btnAreaView'],['close','btnCloseView']];
+function apply() {{ stage.style.transform = `translate(${{tx}}px,${{ty}}px) scale(${{scale}})`; }}
+function fit() {{ const r = zv.getBoundingClientRect(); const iw = img.naturalWidth || 1200, ih = img.naturalHeight || 1200; const rec = cur && cur[view]; const fx = rec ? rec.fx : 0.5, fy = rec ? rec.fy : 0.5; stage.style.width = iw + 'px'; stage.style.height = ih + 'px'; img.style.width = iw + 'px'; img.style.height = ih + 'px'; pin.style.left = (fx * iw) + 'px'; pin.style.top = (fy * ih) + 'px'; scale = Math.max(r.width / iw, r.height / ih); tx = r.width / 2 - fx * iw * scale; ty = r.height / 2 - fy * ih * scale; apply(); }}
+function setView(v) {{ if (!cur || !cur[v]) return; view = v; VIEWBTNS.forEach(([k, id]) => {{ const b = document.getElementById(id); b.classList.toggle('on', k === v); b.style.display = cur[k] ? '' : 'none'; }}); img.src = cur[v].src; img.onload = fit; if (img.complete && img.naturalWidth) fit(); }}
+function openCity(name) {{ cur = CITIES[name]; curName = name; satBig = false; document.getElementById('cmSatSide').style.flex = ''; if (!cur) return; document.getElementById('cmTitle').textContent = name; document.getElementById('cmSub').textContent = (cur.capital ? 'Capital \u00b7 ' : '') + cur.province + ' province \u00b7 pop. ~' + cur.pop + ' (Natural Earth estimate) \u00b7 ' + cur.lat.toFixed(3) + ', ' + cur.lon.toFixed(3); const ph = document.getElementById('cmPhoto'), side = document.getElementById('cmSatSide'); if (cur.photo) {{ ph.innerHTML = ''; const im = document.createElement('img'); im.className = 'bigphoto'; im.src = cur.photo.src; im.alt = cur.photo.caption; im.title = 'Click to enlarge'; im.addEventListener('click', () => openPhoto('cityphoto-' + curName)); ph.appendChild(im); const cap = document.createElement('p'); cap.innerHTML = '<b></b>'; cap.firstChild.textContent = cur.photo.caption; ph.appendChild(cap); const cr = document.createElement('p'); cr.className = 'tiny'; cr.textContent = cur.photo.short_credit + ' \u00b7 Click the photo to enlarge it.'; ph.appendChild(cr); ph.style.display = 'flex'; side.classList.remove('nophoto'); }} else {{ ph.innerHTML = ''; ph.style.display = 'none'; side.classList.add('nophoto'); }} modal.classList.add('open'); requestAnimationFrame(() => setView(cur.default || 'wide')); }}
+function openSite(no) {{ const s = SITES[String(no)]; if (!s) return; document.getElementById('smTitle').textContent = s.no + '. ' + s.name; document.getElementById('smSub').textContent = s.province + ' province'; document.getElementById('smKind').textContent = s.kind; document.getElementById('smBlurb').textContent = s.blurb; const im = document.getElementById('smImg'); const cr = document.getElementById('smCredit'), cp = document.getElementById('smCommons'); if (s.photo) {{ im.src = s.photo.src; im.alt = s.photo.caption; im.style.display = 'block'; im.onclick = () => openPhoto('site-' + s.no); cr.textContent = s.photo.credit || s.photo.short_credit; cp.innerHTML = s.photo.commons ? 'Source: <a href="' + s.photo.commons + '" target="_blank" rel="noopener">Wikimedia Commons page</a>' : ''; }} else {{ im.style.display = 'none'; im.onclick = null; cr.textContent = ''; cp.textContent = ''; }} sm.classList.add('open'); }}
+function openPhoto(key) {{ const p = PHOTOS[key]; if (!p) return; document.getElementById('pmImg').src = p.src; document.getElementById('pmTitle').textContent = (p.caption || 'Photo').split(':')[0]; document.getElementById('pmCap').innerHTML = '<b></b> <span class="tiny"></span>'; document.getElementById('pmCap').firstChild.textContent = p.caption + ' '; document.getElementById('pmCap').lastChild.textContent = p.credit || p.short_credit || ''; pm.classList.add('open'); }}
 document.querySelectorAll('[data-city]').forEach(el => el.addEventListener('click', () => openCity(el.getAttribute('data-city'))));
 document.querySelectorAll('[data-photo]').forEach(el => el.addEventListener('click', () => openPhoto(el.getAttribute('data-photo'))));
-document.getElementById('btnCloseView').onclick = () => setView('close');
-document.getElementById('btnAreaView').onclick = () => setView('area');
-document.getElementById('zoomIn').onclick = () => {{ scale *= 1.3; apply(); }};
-document.getElementById('zoomOut').onclick = () => {{ scale /= 1.3; apply(); }};
+document.querySelectorAll('[data-site]').forEach(el => el.addEventListener('click', e => {{ e.stopPropagation(); openSite(el.getAttribute('data-site')); }}));
+VIEWBTNS.forEach(([k, id]) => document.getElementById(id).onclick = () => setView(k));
+document.getElementById('zoomIn').onclick = () => zoomSat(1.3);
+document.getElementById('zoomOut').onclick = () => zoomSat(1 / 1.3);
 document.getElementById('zoomReset').onclick = fit;
+function zoomSat(f, cx, cy) {{ const r = zv.getBoundingClientRect(); const px = cx == null ? r.width / 2 : cx, py = cy == null ? r.height / 2 : cy; const ns = Math.min(12, Math.max(0.05, scale * f)); tx = px - (px - tx) * (ns / scale); ty = py - (py - ty) * (ns / scale); scale = ns; apply(); }}
 document.getElementById('cmClose').onclick = () => modal.classList.remove('open');
 document.getElementById('pmClose').onclick = () => pm.classList.remove('open');
-zv.addEventListener('pointerdown', e => {{ drag = [e.clientX - tx, e.clientY - ty]; zv.setPointerCapture(e.pointerId); }});
-zv.addEventListener('pointermove', e => {{ if (drag) {{ tx = e.clientX - drag[0]; ty = e.clientY - drag[1]; apply(); }} }});
-zv.addEventListener('pointerup', () => drag = null);
-zv.addEventListener('wheel', e => {{ e.preventDefault(); scale *= (e.deltaY < 0 ? 1.12 : 0.89); apply(); }}, {{passive:false}});
-document.addEventListener('keydown', e => {{ if (e.key === 'Escape') {{ modal.classList.remove('open'); pm.classList.remove('open'); }} }});
+document.getElementById('smClose').onclick = () => sm.classList.remove('open');
+/* satellite pan + pinch (pin lives inside the stage, so it tracks the city) */
+const satPointers = new Map(); let satDrag = null, satPinch = null, satMoved = 0, satDownAt = 0;
+zv.addEventListener('pointerdown', e => {{ try {{ zv.setPointerCapture(e.pointerId); }} catch (_) {{}} satPointers.set(e.pointerId, [e.clientX, e.clientY]); satMoved = 0; satDownAt = Date.now(); if (satPointers.size === 1) satDrag = [e.clientX - tx, e.clientY - ty]; if (satPointers.size === 2) {{ const p = [...satPointers.values()]; satPinch = {{ d: Math.hypot(p[0][0]-p[1][0], p[0][1]-p[1][1]), cx: (p[0][0]+p[1][0])/2, cy: (p[0][1]+p[1][1])/2 }}; satDrag = null; }} }});
+zv.addEventListener('pointermove', e => {{ if (!satPointers.has(e.pointerId)) return; satPointers.set(e.pointerId, [e.clientX, e.clientY]); if (satPointers.size === 2 && satPinch) {{ const p = [...satPointers.values()]; const d = Math.hypot(p[0][0]-p[1][0], p[0][1]-p[1][1]); const r = zv.getBoundingClientRect(); zoomSat(d / satPinch.d, (p[0][0]+p[1][0])/2 - r.left, (p[0][1]+p[1][1])/2 - r.top); satPinch.d = d; satMoved = 99; }} else if (satDrag) {{ const nx = e.clientX - satDrag[0], ny = e.clientY - satDrag[1]; satMoved += Math.abs(nx - tx) + Math.abs(ny - ty); tx = nx; ty = ny; apply(); }} }});
+function satEnd(e) {{ satPointers.delete(e.pointerId); if (satPointers.size < 2) satPinch = null; if (satPointers.size === 1) {{ const p = [...satPointers.values()][0]; satDrag = [p[0] - tx, p[1] - ty]; }} if (satPointers.size === 0) {{ satDrag = null; if (satMoved < 6 && Date.now() - satDownAt < 400) toggleSatBig(); }} }}
+zv.addEventListener('pointerup', satEnd); zv.addEventListener('pointercancel', satEnd);
+function toggleSatBig() {{ const side = document.getElementById('cmSatSide'), ph = document.getElementById('cmPhoto'); satBig = !satBig; if (cur && cur.photo) ph.style.display = satBig ? 'none' : 'flex'; side.style.flex = satBig ? '1 1 auto' : ''; requestAnimationFrame(fit); }}
+zv.addEventListener('wheel', e => {{ e.preventDefault(); const r = zv.getBoundingClientRect(); zoomSat(e.deltaY < 0 ? 1.12 : 0.89, e.clientX - r.left, e.clientY - r.top); }}, {{passive:false}});
+/* main map zoom/pan: wheel + pinch zoom, drag pans; one-finger vertical scroll still scrolls the page (touch-action: pan-y) */
+const vp = document.getElementById('mapViewport'), inner = document.getElementById('mapInner');
+let ms = 1, mtx = 0, mty = 0;
+function mapApply() {{ inner.style.transform = `translate(${{mtx}}px,${{mty}}px) scale(${{ms}})`; }}
+function mapZoom(f, cx, cy) {{ const r = vp.getBoundingClientRect(); const px = cx == null ? r.width / 2 : cx, py = cy == null ? r.height / 2 : cy; const ns = Math.min(8, Math.max(1, ms * f)); if (ns === ms) return; mtx = px - (px - mtx) * (ns / ms); mty = py - (py - mty) * (ns / ms); ms = ns; if (ms === 1) {{ mtx = 0; mty = 0; }} mapApply(); }}
+function mapReset() {{ ms = 1; mtx = 0; mty = 0; mapApply(); }}
+document.getElementById('mapIn').onclick = e => {{ e.stopPropagation(); mapZoom(1.35); }};
+document.getElementById('mapOut').onclick = e => {{ e.stopPropagation(); mapZoom(1 / 1.35); }};
+document.getElementById('mapReset').onclick = e => {{ e.stopPropagation(); mapReset(); }};
+const terrainToggle = document.getElementById('terrainToggle');
+function applyTerrain() {{ const on = !terrainToggle || terrainToggle.checked; const tl = document.getElementById('terrainLayer'), fl = document.getElementById('flatLayer'); if (tl) tl.style.display = on ? '' : 'none'; if (fl) fl.style.display = on ? 'none' : ''; }}
+if (terrainToggle) {{ terrainToggle.addEventListener('change', applyTerrain); terrainToggle.addEventListener('click', e => e.stopPropagation()); applyTerrain(); }}
+vp.addEventListener('wheel', e => {{ e.preventDefault(); const r = vp.getBoundingClientRect(); mapZoom(e.deltaY < 0 ? 1.15 : 0.87, e.clientX - r.left, e.clientY - r.top); }}, {{passive:false}});
+const mapPointers = new Map(); let mapDrag = null, mapPinch = null, mapMoved = 0;
+vp.addEventListener('pointerdown', e => {{ if (e.target.closest && e.target.closest('.mapctl,.terrainctl')) return; const onHit = e.target.closest && e.target.closest('.cityhit,.sitehit,[data-city],[data-site]'); if (!onHit) {{ try {{ vp.setPointerCapture(e.pointerId); }} catch (_) {{}} }} mapPointers.set(e.pointerId, [e.clientX, e.clientY]); mapMoved = 0; if (mapPointers.size === 1) mapDrag = [e.clientX - mtx, e.clientY - mty]; if (mapPointers.size === 2) {{ const p = [...mapPointers.values()]; mapPinch = {{ d: Math.hypot(p[0][0]-p[1][0], p[0][1]-p[1][1]) }}; mapDrag = null; }} }});
+vp.addEventListener('pointermove', e => {{ if (!mapPointers.has(e.pointerId)) return; const prevPt = mapPointers.get(e.pointerId); mapMoved += Math.abs(e.clientX - prevPt[0]) + Math.abs(e.clientY - prevPt[1]); mapPointers.set(e.pointerId, [e.clientX, e.clientY]); if (mapPointers.size === 2 && mapPinch) {{ const p = [...mapPointers.values()]; const d = Math.hypot(p[0][0]-p[1][0], p[0][1]-p[1][1]); const r = vp.getBoundingClientRect(); mapZoom(d / mapPinch.d, (p[0][0]+p[1][0])/2 - r.left, (p[0][1]+p[1][1])/2 - r.top); mapPinch.d = d; mapMoved = 99; }} else if (mapDrag && ms > 1) {{ mtx = e.clientX - mapDrag[0]; mty = e.clientY - mapDrag[1]; mapApply(); }} }});
+function mapEnd(e) {{ /* swallow the click that follows a drag/pinch so a pan never opens a city/site; only for pointers the map tracked (not the +/- buttons) */ const wasDrag = mapPointers.has(e.pointerId) && mapMoved > 6; if (wasDrag) {{ const stop = ev => {{ ev.stopPropagation(); ev.preventDefault(); }}; vp.addEventListener('click', stop, {{ capture: true, once: true }}); setTimeout(() => vp.removeEventListener('click', stop, true), 350); }} mapPointers.delete(e.pointerId); if (mapPointers.size < 2) mapPinch = null; if (mapPointers.size === 1) {{ const p = [...mapPointers.values()][0]; mapDrag = [p[0] - mtx, p[1] - mty]; }} if (mapPointers.size === 0) {{ mapDrag = null; mapMoved = 0; }} }}
+vp.addEventListener('pointerup', mapEnd); vp.addEventListener('pointercancel', mapEnd);
+document.addEventListener('keydown', e => {{ if (e.key === 'Escape') {{ if (pm.classList.contains('open')) pm.classList.remove('open'); else {{ modal.classList.remove('open'); pm.classList.remove('open'); sm.classList.remove('open'); }} }} }});
 window.addEventListener('resize', () => {{ if (modal.classList.contains('open')) fit(); }});
+if (location.hash === '#sheetpng') document.body.classList.add('sheetonly');
 if (location.hash.startsWith('#city=')) openCity(decodeURIComponent(location.hash.slice(6)));
-if (location.hash.startsWith('#photo=')) openPhoto(location.hash.slice(7));
+else if (location.hash.startsWith('#site=')) openSite(location.hash.slice(6));
+else if (location.hash.startsWith('#photo=')) openPhoto(location.hash.slice(7));
 </script>
 </body></html>"""
     with open(args.out, 'w', encoding='utf-8') as f: f.write(doc)
