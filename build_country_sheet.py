@@ -17,7 +17,7 @@ Optional, used when present:
                                   facts important_sites; photo.file/thumb,
                                   caption, credit_line, author, license,
                                   commons_page)
-  cities/<city>_wide_200km.jpg + .json  unlabeled satellite, ~200 km wide,
+  cities/<city>_wide_160km.jpg + .json  unlabeled satellite, ~160 km wide,
                                   1200x1200, city exactly at image centre
                                   (city_fraction_x/y in the .json); opens first
   cities/<city>_mid_50km.jpg + .json    same, ~50 km wide
@@ -170,7 +170,7 @@ def main():
         if g.startswith('city:') and g[5:] in city_names and g[5:] not in city_photo:
             city_photo[g[5:]] = photo_rec(r)
 
-    # --- per-city click data (optional satellite views; wide 200 km opens first)
+    # --- per-city click data (optional satellite views; wide 160 km opens first)
     city_views = {}
     for c in cities:
         cs = city_slug(c['name'])
@@ -181,7 +181,7 @@ def main():
             return {'src': rel(p),
                     'fx': meta.get('city_fraction_x', 0.5), 'fy': meta.get('city_fraction_y', 0.5),
                     'km': meta.get('approx_width_km')}
-        wide = view_rec(f'{cs}_wide_200km'); mid = view_rec(f'{cs}_mid_50km')
+        wide = view_rec(f'{cs}_wide_160km'); mid = view_rec(f'{cs}_mid_50km')
         close_p = dp(f'cities/{cs}_close_z14.jpg'); area_p = dp(f'cities/{cs}_area_z11.jpg')
         close = {'src': rel(close_p), 'fx': 0.5, 'fy': 0.5, 'km': 10} if os.path.exists(close_p) else None
         area = {'src': rel(area_p), 'fx': 0.5, 'fy': 0.5, 'km': 30} if os.path.exists(area_p) else None
@@ -367,7 +367,7 @@ def main():
             f'<figcaption><b>{html.escape(b["caption"])}</b><span>{html.escape(b["short_credit"])}</span></figcaption></figure>'
             for i, b in enumerate(beauty))
         gallery_html = (f'<section class="extras"><h2>Beautiful {html.escape(country)} \u2014 click any photo to enlarge</h2>'
-                        f'<p class="extras-note">Free-licensed photos from Wikimedia Commons. Clicking a city on the map above opens its 200 km satellite view (pin on the city) beside a big city photo where one exists; clicking a numbered site in the list or on the map opens that site\u2019s photo and description. The country map itself zooms with the wheel, pinch or the +/\u2212 buttons.</p>'
+                        f'<p class="extras-note">Free-licensed photos from Wikimedia Commons. Clicking a city on the map above opens its 160 km satellite view (pin on the city) beside a big city photo where one exists; clicking a numbered site in the list or on the map opens that site\u2019s photo and description. The country map itself zooms with the wheel, pinch or the +/\u2212 buttons.</p>'
                         f'<div class="gallery">{cards}</div></section>')
 
     # data for the interactive views
@@ -489,7 +489,7 @@ body.sheetonly #terrainLayer {{ display:inline !important; }} body.sheetonly #fl
 <header><div><div class="kicker">Country of the Day \u00b7 Sheet #{args.sheet_no} \u00b7 {html.escape(args.date_label)}</div>
 <h1>{country.upper()}</h1><div class="sub">{html.escape(F['region']['value'])} \u00b7 First alphabetically among UN member states \u00b7 Capital \u2605 Kabul</div></div>
 <div class="flags">{flag_html}</div></header>
-<main><div class="mapwrap"><div class="mapviewport" id="mapViewport"><div class="mapinner" id="mapInner">{svg_str}</div><div class="maphint">Scroll / pinch to zoom \u00b7 drag to pan</div><label class="terrainctl" for="terrainToggle"><input type="checkbox" id="terrainToggle" checked>Satellite terrain</label><div class="mapctl"><button id="mapIn" title="Zoom in">+</button><button id="mapOut" title="Zoom out">\u2212</button><button id="mapReset" class="reset" title="Reset view">Reset</button></div></div><div class="mapnote">Satellite surface (Sentinel-2, EOX) \u2014 natural colour like MapTap: tan deserts, green valleys, snow on high peaks, dark-navy lakes. Afghanistan\u2019s border is the bright white line with a dark halo and yellow centre; land outside is dimmed. Provinces are thin white lines. Bold cobalt = cities, rivers and numbered sites. Untick Satellite terrain (top-left of the map, HTML only) for a flat clean look. In the HTML, zoom/pan this map, click a city for its 200 km satellite view and photo, or click a numbered site for its photo.</div></div>
+<main><div class="mapwrap"><div class="mapviewport" id="mapViewport"><div class="mapinner" id="mapInner">{svg_str}</div><div class="maphint">Scroll / pinch to zoom \u00b7 drag to pan</div><label class="terrainctl" for="terrainToggle"><input type="checkbox" id="terrainToggle" checked>Satellite terrain</label><div class="mapctl"><button id="mapIn" title="Zoom in">+</button><button id="mapOut" title="Zoom out">\u2212</button><button id="mapReset" class="reset" title="Reset view">Reset</button></div></div><div class="mapnote">Satellite surface (Sentinel-2, EOX) \u2014 natural colour like MapTap: tan deserts, green valleys, snow on high peaks, dark-navy lakes. Afghanistan\u2019s border is the bright white line with a dark halo and yellow centre; land outside is dimmed. Provinces are thin white lines. Bold cobalt = cities, rivers and numbered sites. Untick Satellite terrain (top-left of the map, HTML only) for a flat clean look. In the HTML, zoom/pan this map, click a city for its 160 km satellite view and photo, or click a numbered site for its photo.</div></div>
 <aside>
 <section class="card"><h2>At a glance</h2><div class="glance">
 <div><span>Capital</span><b>{html.escape(F['capital']['value'])}</b></div>
@@ -507,7 +507,7 @@ body.sheetonly #terrainLayer {{ display:inline !important; }} body.sheetonly #fl
 <footer><div>Sources: Natural Earth 1:10m (boundaries, provinces, cities, rivers \u2014 public domain); World Bank 2025 (population) &amp; 2024 (area); OEC 2024 (exports); Wikipedia (capital, languages, highest point, site details). Flags &amp; photos: Wikimedia Commons (credit by each photo). Map surface &amp; city close-ups: {html.escape(surface_attr)}. Language samples: Pashto/Persian Wikipedia (country name), Wiktionary (welcome). City populations are approximate Natural Earth estimates.</div><div style="white-space:nowrap;text-align:right">Sheet #{args.sheet_no} \u00b7 {html.escape(args.date_label)}<br>Projection: equirectangular (lon/lat)</div></footer>
 </div>
 {gallery_html}
-<div class="modal" id="cityModal" role="dialog" aria-label="City view"><div class="modal-head"><div><h3 id="cmTitle"></h3><p id="cmSub"></p></div><button id="cmClose">\u2715 Close</button></div><div class="modal-body"><div class="citymain" id="cmPhoto"></div><div class="satside" id="cmSatSide"><div class="zoomview" id="zoomview"><div class="satstage" id="satStage"><img id="cmImg" alt="Unlabeled satellite view"><svg class="citypin" id="cmPin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22C12 22 3 13.6 3 8.8C3 3.9 7 1 12 1C17 1 21 3.9 21 8.8C21 13.6 12 22 12 22Z" fill="#E6392E" stroke="#fff" stroke-width="1.6"/><circle cx="12" cy="8.8" r="3.2" fill="#fff"/></svg></div></div><div class="zoombar"><button data-view="wide" id="btnWideView">200 km</button><button data-view="mid" id="btnMidView">50 km</button><button data-view="area" id="btnAreaView">~30 km</button><button data-view="close" id="btnCloseView">~10 km</button><button id="zoomOut">\u2212</button><button id="zoomIn">+</button><button id="zoomReset">Reset</button></div><p style="color:#C7D6E2;font-size:11px;margin-top:6px;line-height:1.45">Red pin = the city\u2019s real spot. It stays put when you zoom, pan or switch views. Click the satellite to enlarge it in place; drag to pan, scroll or pinch to zoom. No borders, no labels. Satellite: EOX Sentinel-2, CC BY 4.0.</p></div></div></div>
+<div class="modal" id="cityModal" role="dialog" aria-label="City view"><div class="modal-head"><div><h3 id="cmTitle"></h3><p id="cmSub"></p></div><button id="cmClose">\u2715 Close</button></div><div class="modal-body"><div class="citymain" id="cmPhoto"></div><div class="satside" id="cmSatSide"><div class="zoomview" id="zoomview"><div class="satstage" id="satStage"><img id="cmImg" alt="Unlabeled satellite view"><svg class="citypin" id="cmPin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22C12 22 3 13.6 3 8.8C3 3.9 7 1 12 1C17 1 21 3.9 21 8.8C21 13.6 12 22 12 22Z" fill="#E6392E" stroke="#fff" stroke-width="1.6"/><circle cx="12" cy="8.8" r="3.2" fill="#fff"/></svg></div></div><div class="zoombar"><button data-view="wide" id="btnWideView">160 km</button><button data-view="mid" id="btnMidView">50 km</button><button data-view="area" id="btnAreaView">~30 km</button><button data-view="close" id="btnCloseView">~10 km</button><button id="zoomOut">\u2212</button><button id="zoomIn">+</button><button id="zoomReset">Reset</button></div><p style="color:#C7D6E2;font-size:11px;margin-top:6px;line-height:1.45">Red pin = the city\u2019s real spot. It stays put when you zoom, pan or switch views. Click the satellite to enlarge it in place; drag to pan, scroll or pinch to zoom. No borders, no labels. Satellite: EOX Sentinel-2, CC BY 4.0.</p></div></div></div>
 <div class="modal" id="siteModal" role="dialog" aria-label="Site view"><div class="modal-head"><div><h3 id="smTitle"></h3><p id="smSub"></p></div><button id="smClose">\u2715 Close</button></div><div class="sitebody"><img class="sitephoto" id="smImg" alt="Site photo"><div class="sitetext"><p class="kindline" id="smKind"></p><p id="smBlurb"></p><p class="tiny" id="smCredit"></p><p class="tiny" id="smCommons"></p><p class="tiny">Click the photo to enlarge it.</p></div></div></div>
 <div class="modal" id="photoModal" role="dialog" aria-label="Photo viewer"><div class="modal-head"><div><h3 id="pmTitle">Photo</h3><p>Click \u2715 or press Esc to return</p></div><button id="pmClose">\u2715 Close</button></div><img class="lightbox-img" id="pmImg" alt="Enlarged photo"><div class="lb-cap" id="pmCap"></div></div>
 <script>
