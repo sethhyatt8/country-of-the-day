@@ -12,6 +12,9 @@ Expects in --data-dir (prefix = country slug, e.g. 'afghanistan'):
   falls back to _z8, then <slug>_shaded_relief_hires.png),
   flag PNGs named in the facts file (flag.files, .png sibling of each file).
 Optional, used when present:
+  rivers_supplement.geojson      important rivers missing from the 1:10m
+                                  set; merged into the river layer and
+                                  labelled on their own lines like the rest
   <slug>_languages.json          official-language script samples
   <slug>_site_photos.json        one photo per important site (order matches
                                   facts important_sites; photo.file/thumb,
@@ -30,7 +33,12 @@ See README.md.
 import argparse, base64, html, json, math, os, sys
 
 EOX_ATTR = "EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2025)"
-ACCENT = "#0057FF"  # one bold cobalt for cities, rivers and sites: pops on warm terrain
+ACCENT = "#0066CC"  # UI accent (also the river blue)
+# Deliberately unrelated colours so the four kinds read apart at a glance:
+RIVER_BLUE = "#0066CC"    # rivers only: blue lines + blue italic labels (water)
+CITY_INK = "#0B2239"      # cities only: near-black navy dots/star + bold labels
+SITE_ORANGE = "#E4572E"   # numbered sites only: orange diamonds, white numbers
+PROVINCE_BROWN = "#8A5A24"  # provinces only: warm brown dashed borders + labels
 
 def load_json(p):
     with open(p, encoding='utf-8') as f: return json.load(f)
@@ -59,20 +67,21 @@ def city_slug(name):
 LABEL_TWEAKS = {
  'afghanistan': {
   'Kapisa': (26,-14,'start',True), 'Panjshir': (22,-20,'start',True),
-  'Laghman': (30,4,'start',True), 'Kabul': (16,16,'start',True),
+  'Laghman': (30,4,'start',True), 'Kabul': (30,30,'start',True),
   'Logar': (6,20,'start',True), 'Parwan': (-8,-12,'middle',False),
   'Wardak': (-16,4,'middle',False), 'Kunar': (12,-6,'start',False),
   'Nuristan': (8,-8,'middle',False), 'Nangarhar': (10,16,'middle',False),
   'Khost': (14,10,'start',False), 'Paktya': (-18,14,'middle',False),
-  'Takhar': (0,4,'middle',False), 'Kunduz': (0,-8,'middle',False),
-  'Hirat': (0,6,'middle',False), 'Balkh': (-28,20,'middle',False),
-  'Kandahar': (-40,30,'middle',False), 'Hilmand': (-6,-16,'middle',False),
+  'Takhar': (0,4,'middle',False), 'Kunduz': (-42,22,'middle',False),
+  'Hirat': (-24,24,'middle',False), 'Balkh': (-28,20,'middle',False),
+  'Kandahar': (-52,38,'middle',False), 'Hilmand': (-6,-16,'middle',False),
   'Badakhshan': (-18,-4,'middle',False), 'Bamyan': (-32,16,'middle',False),
+  'Baghlan': (-36,28,'middle',False),
  }
 }
 CITY_TWEAKS = {  # name -> (dx, dy, anchor)
  'Kabul': (9,-7,'start'), 'Kandahar': (9,4,'start'), 'Herat': (9,-6,'start'),
- 'Mazar-i-Sharif': (9,-7,'start'), 'Jalalabad': (9,12,'start'),
+ 'Mazar-i-Sharif': (9,-7,'start'), 'Jalalabad': (10,-9,'start'),
  'Kunduz': (9,-7,'start'), 'Lashkar Gah': (-9,4,'end'),
 }
 SITE_TWEAKS = { # (dx, dy)
@@ -83,8 +92,27 @@ SITE_TWEAKS = { # (dx, dy)
 FLAG_CAPTIONS = {  # slug -> list of (main_caption, alt_caption)
  'afghanistan': ('Flag in de facto use since 2021 (Islamic Emirate)', 'Republic flag, 2013\u20132021'),
 }
-RIVER_LABELS = {  # slug -> [(name, lon, lat, rotation)]
- 'afghanistan': [('Amu Darya', 67.6, 37.15, -8), ('Panj', 72.6, 37.0, -12), ('Helmand', 64.9, 31.15, 18), ('Hari Rud', 63.6, 35.55, -18)],
+# River labels are placed automatically on the river geometry (see
+# river_label() below): the label point and angle come from the line
+# itself, so a label cannot drift off its river and it moves with the
+# line when the HTML map is zoomed/panned. Only display names and an
+# optional position along the river (fraction of arc length, 0=head,
+# 1=mouth) are listed here. Rivers whose line never enters the country
+# are not labelled.
+RIVER_DISPLAY = {  # river feature name -> printed name
+ 'Harirud': 'Hari Rud', 'Kabul': 'Kabul River',
+ 'Arghandab': 'Arghandab', 'Kunduz': 'Kunduz River',
+}
+RIVER_LABEL_FRAC = {  # slug -> {feature name: fraction along the river}
+ 'afghanistan': {'Amu Darya': 0.30, 'Panj': 0.70, 'Helmand': 0.45,
+                 'Harirud': 0.30, 'Kabul': 0.88, 'Arghandab': 0.78,
+                 'Kunduz': 0.45},
+}
+# Rivers too short / minor to label at country scale.
+RIVER_NO_LABEL = {'Pamir'}
+# optional MapTap quiz embed per country (screen only, below the sheet): slug -> (heading, drill code)
+MAPTAP_DRILLS = {
+ 'afghanistan': ('Map quiz \u00b7 Afghanistan Major Cities', 'CGPVGS82'),
 }
 NEIGHBOUR_LABELS = {  # slug -> {name: (lon, lat)}
  'afghanistan': {'Iran': (61.6, 30.55), 'Turkmenistan': (63.2, 38.15), 'Uzbekistan': (66.8, 38.5), 'Tajikistan': (70.0, 38.85), 'China': (74.9, 37.9), 'Pakistan': (69.8, 29.9)},
@@ -111,6 +139,10 @@ def main():
     provinces = load_json(dp(f'{slug}_admin1_provinces.geojson'))
     neighbors = load_json(dp(f'{slug}_admin0_countries_view.geojson'))
     rivers = load_json(dp('rivers_view.geojson'))
+    _supp = load_json_opt(dp('rivers_supplement.geojson'))
+    if _supp:  # important rivers missing from the 1:10m set (e.g. Kabul)
+        rivers = {'type': 'FeatureCollection',
+                  'features': rivers['features'] + _supp['features']}
     lakes = load_json(dp('lakes_view.geojson'))
 
     # --- map surface: Sentinel-2 satellite if supplied, else shaded relief
@@ -146,6 +178,83 @@ def main():
             a = (max(xs)-min(xs)) * (max(ys)-min(ys))
             if best is None or a > best[0]: best = (a, sum(xs)/len(xs), sum(ys)/len(ys))
         return best[1], best[2]
+
+    # --- river labels placed on the geometry itself
+    _bnd = boundary['features'][0]['geometry']
+    _rings = _bnd['coordinates'] if _bnd['type'] == 'MultiPolygon' else [_bnd['coordinates']]
+    def _in_country(lon, lat):
+        # ray-casting against the outer ring(s) of the country polygon
+        for poly in _rings:
+            ring = poly[0]; inside = False; j = len(ring) - 1
+            for i in range(len(ring)):
+                xi, yi = ring[i]; xj, yj = ring[j]
+                if ((yi > lat) != (yj > lat)) and (lon < (xj - xi) * (lat - yi) / (yj - yi) + xi):
+                    inside = not inside
+                j = i
+            if inside: return True
+        # border rivers (Amu Darya, Panj) run on the line itself: accept
+        # points within ~0.3 degrees of the boundary as on the country
+        for poly in _rings:
+            ring = poly[0]
+            for i in range(len(ring)):
+                ax, ay = ring[i - 1]; bx, by = ring[i]
+                dx, dy = bx - ax, by - ay; L = dx * dx + dy * dy
+                t = 0.0 if not L else max(0.0, min(1.0, ((lon - ax) * dx + (lat - ay) * dy) / L))
+                if math.hypot(lon - (ax + t * dx), lat - (ay + t * dy)) < 0.30: return True
+        return False
+    def _river_lines(geom):
+        raw = geom['coordinates'] if geom['type'] == 'MultiLineString' else [geom['coordinates']] if geom['type'] == 'LineString' else []
+        # join contiguous segments (e.g. the Helmand's three pieces)
+        lines = []
+        for line in raw:
+            if lines and math.hypot(line[0][0]-lines[-1][-1][0], line[0][1]-lines[-1][-1][1]) < 0.05:
+                lines[-1] = lines[-1] + line[1:]
+            else: lines.append(list(line))
+        return lines
+    def river_label(feat, frac):
+        lines = _river_lines(feat['geometry'])
+        if not lines: return None
+        line = max(lines, key=lambda ln: sum(math.hypot(ln[i][0]-ln[i-1][0], ln[i][1]-ln[i-1][1]) for i in range(1, len(ln))))
+        segs = [math.hypot(line[i][0]-line[i-1][0], line[i][1]-line[i-1][1]) for i in range(1, len(line))]
+        total = sum(segs)
+        if total < 0.8: return None  # too short to label at this scale
+        def point_at(f):
+            want = total * f; acc = 0.0
+            for i, s in enumerate(segs, 1):
+                if acc + s >= want and s:
+                    t = (want - acc) / s
+                    return (line[i-1][0] + (line[i][0]-line[i-1][0]) * t,
+                            line[i-1][1] + (line[i][1]-line[i-1][1]) * t)
+                acc += s
+            return line[-1]
+        lon, lat = point_at(frac)
+        if not _in_country(lon, lat):
+            # nudge along the river to the nearest point inside the country
+            cand = [(point_at(f / 40.0), f) for f in range(41)]
+            inside = [(p, f) for p, f in cand if _in_country(p[0], p[1])]
+            if not inside: return None
+            (lon, lat), _f = min(inside, key=lambda pf: abs(pf[1] / 40.0 - frac))
+            frac = _f / 40.0
+        back = point_at(max(0.0, frac - 0.06)); fwd = point_at(min(1.0, frac + 0.06))
+        ang = math.degrees(math.atan2(Y(fwd[1]) - Y(back[1]), X(fwd[0]) - X(back[0])))
+        while ang > 90: ang -= 180
+        while ang < -90: ang += 180
+        return X(lon), Y(lat), ang
+    river_labels = []
+    for f in rivers['features']:
+        nm = f['properties'].get('name')
+        if not nm or nm in RIVER_NO_LABEL: continue
+        got = river_label(f, RIVER_LABEL_FRAC.get(slug, {}).get(nm, 0.5))
+        if got:
+            disp = f['properties'].get('display') or RIVER_DISPLAY.get(nm, nm)
+            lx, ly, rot = got
+            # keep the whole rotated label inside the map (e.g. Helmand in v5
+            # ran off the bottom edge): clamp by its rotated half-extents
+            hw = len(disp) * 8.5 * 0.34 + 4; hh = 7.0
+            c, s = abs(math.cos(math.radians(rot))), abs(math.sin(math.radians(rot)))
+            ex, ey = hw * c + hh * s, hw * s + hh * c
+            lx = min(max(lx, ex + 3), MW - ex - 3); ly = min(max(ly, ey + 3), MH - ey - 3)
+            river_labels.append((disp, (lx, ly, rot)))
 
     tweaks = LABEL_TWEAKS.get(slug, {})
     cities = facts_doc['major_cities']['cities']
@@ -262,36 +371,66 @@ def main():
     # lakes: very dark navy, as in the satellite imagery
     for f in lakes['features']:
         svg.append(f'<path d="{geom_path(f["geometry"])}" fill="#0A2450" stroke="rgba(255,255,255,.5)" stroke-width="0.4"/>')
-    # rivers in the one bold accent, with a light halo so they read on any terrain
+    # provinces first (rivers draw over them, so a river never looks broken
+    # where a province line crosses it): warm brown DASHED lines, never blue,
+    # with a pale halo so they read on any terrain
+    for f in provinces['features']:
+        p = geom_path(f['geometry'])
+        svg.append(f'<path d="{p}" fill="none" stroke="rgba(255,252,240,.60)" stroke-width="2.3" stroke-dasharray="6 3.2"/>')
+        svg.append(f'<path d="{p}" fill="none" stroke="{PROVINCE_BROWN}" stroke-width="1.15" stroke-dasharray="6 3.2"/>')
+    # rivers: blue only (water), with a light halo so they read on any terrain
     for f in rivers['features']:
         if f['geometry']['type'] not in ('LineString','MultiLineString'): continue
         wdt = 1.7 if (f['properties'].get('scalerank') or 9) <= 5 else 1.0
         p = lines_path(f['geometry'])
-        svg.append(f'<path d="{p}" fill="none" stroke="rgba(255,255,255,.65)" stroke-width="{wdt+1.3:.1f}" stroke-linecap="round"/>')
-        svg.append(f'<path d="{p}" fill="none" stroke="{ACCENT}" stroke-width="{wdt}" opacity="0.95" stroke-linecap="round"/>')
-    # provinces: bright thin lines, no fill, so the surface never turns grey
-    for f in provinces['features']:
-        p = geom_path(f['geometry'])
-        svg.append(f'<path d="{p}" fill="rgba(255,255,255,0.02)" stroke="rgba(10,25,40,.50)" stroke-width="1.5"/>')
-        svg.append(f'<path d="{p}" fill="none" stroke="rgba(255,255,255,.78)" stroke-width="0.65"/>')
+        svg.append(f'<path d="{p}" fill="none" stroke="rgba(255,255,255,.65)" stroke-width="{wdt+1.3:.1f}" stroke-linecap="round" stroke-linejoin="round"/>')
+        svg.append(f'<path d="{p}" fill="none" stroke="{RIVER_BLUE}" stroke-width="{wdt}" opacity="0.95" stroke-linecap="round" stroke-linejoin="round"/>')
     # country border: dark halo, bright white core, thin dark edge inside
     svg.append(f'<path d="{afg_clip}" fill="none" stroke="rgba(8,20,35,.92)" stroke-width="7.2" stroke-linejoin="round"/>')
     svg.append(f'<path d="{afg_clip}" fill="none" stroke="#FFFFFF" stroke-width="4.4" stroke-linejoin="round"/>')
     svg.append(f'<path d="{afg_clip}" fill="none" stroke="#FFD23F" stroke-width="1.6" stroke-linejoin="round"/>')
-    for name, lon, lat, rot in RIVER_LABELS.get(slug, []):
-        svg.append(f'<text x="{X(lon):.0f}" y="{Y(lat):.0f}" transform="rotate({rot} {X(lon):.0f} {Y(lat):.0f})" class="river">{name}</text>')
+    for name, (lx, ly, rot) in river_labels:
+        svg.append(f'<text x="{lx:.0f}" y="{ly:.0f}" transform="rotate({rot:.0f} {lx:.0f} {ly:.0f})" text-anchor="middle" dominant-baseline="central" class="river">{html.escape(name)}</text>')
     for name, (lon, lat) in NEIGHBOUR_LABELS.get(slug, {}).items():
         svg.append(f'<text x="{X(lon):.0f}" y="{Y(lat):.0f}" class="neighbour">{name.upper()}</text>')
+    # city label positions, so a same-name province label can be pushed clear
+    _city_lbl = {}
+    for c in cities:
+        _dx, _dy, _a = CITY_TWEAKS.get(c['name'], (8, -6, 'start'))
+        _city_lbl[c['name'].lower()] = (X(c['lon']) + _dx, Y(c['lat']) + _dy)
     for f in provinces['features']:
         name = f['properties']['name']; cx, cy = centroid(f); x, y = X(cx), Y(cy)
         dx, dy, anchor, leader = tweaks.get(name, (0, 0, 'middle', False))
-        disp = 'Herat' if name == 'Hirat' else name
+        disp = 'Herat' if name == 'Hirat' else ('Helmand' if name == 'Hilmand' else name)
+        lx, ly = x + dx, y + dy
+        # keep a same-name province label clearly apart from its city label
+        _cl = _city_lbl.get(disp.lower())
+        if _cl and math.hypot(lx - _cl[0], ly - _cl[1]) < 42:
+            vx, vy = lx - _cl[0], ly - _cl[1]
+            if math.hypot(vx, vy) < 4: vx, vy = -1.0, 1.0
+            n = math.hypot(vx, vy); lx, ly = _cl[0] + vx / n * 46, _cl[1] + vy / n * 46
+            if leader: dx, dy = lx - x, ly - y
         if leader:
-            svg.append(f'<line x1="{x:.0f}" y1="{y:.0f}" x2="{x+dx:.0f}" y2="{y+dy:.0f}" stroke="rgba(255,255,255,.8)" stroke-width="1.4"/><line x1="{x:.0f}" y1="{y:.0f}" x2="{x+dx:.0f}" y2="{y+dy:.0f}" stroke="#0B2239" stroke-width="0.6"/>')
-        svg.append(f'<text x="{x+dx:.0f}" y="{y+dy:.0f}" text-anchor="{anchor}" class="province">{html.escape(disp)}</text>')
+            svg.append(f'<line x1="{x:.0f}" y1="{y:.0f}" x2="{lx:.0f}" y2="{ly:.0f}" stroke="rgba(255,255,255,.8)" stroke-width="1.4"/><line x1="{x:.0f}" y1="{y:.0f}" x2="{lx:.0f}" y2="{ly:.0f}" stroke="{PROVINCE_BROWN}" stroke-width="0.6"/>')
+        svg.append(f'<text x="{lx:.0f}" y="{ly:.0f}" text-anchor="{anchor}" class="province">{html.escape(disp.upper())}</text>')
     hp = F['highest_point']; hx, hy = X(hp['lon']), Y(hp['lat'])
     svg.append(f'<path d="M{hx:.0f},{hy-6:.0f} L{hx+5:.0f},{hy+3:.0f} L{hx-5:.0f},{hy+3:.0f} Z" fill="#0B2239" stroke="#fff" stroke-width="0.9"/>')
     svg.append(f'<text x="{hx-8:.0f}" y="{hy-9:.0f}" text-anchor="end" class="peak">{html.escape(hp["name"])} \u00b7 {hp["elevation_m"]:,} m</text>')
+    # numbered sites BEFORE cities, nudged clear of any city they sit on
+    # (in v5 sites 4/5/6 sat within ~1px of Mazar/Herat/Kabul and their
+    # diamonds hid the city dots). Generic rule for any country: apply any
+    # SITE_TWEAKS offset, then push a diamond to 21px from a city it covers.
+    _city_xy = [(X(c['lon']), Y(c['lat'])) for c in cities]
+    for i, s in enumerate(facts_doc['important_sites']['sites'], 1):
+        x, y = X(s['lon']), Y(s['lat'])
+        _tdx, _tdy = SITE_TWEAKS.get(s['name'], (0, 0)); x, y = x + _tdx, y + _tdy
+        for _cx, _cy in _city_xy:
+            _d = math.hypot(x - _cx, y - _cy)
+            if _d < 21:
+                _vx, _vy = (x - _cx, y - _cy) if _d > 3 else (_tdx or 1.0, _tdy or 1.0)
+                _n = math.hypot(_vx, _vy) or 1.0
+                x, y = _cx + _vx / _n * 21, _cy + _vy / _n * 21
+        svg.append(f'<g class="sitehit" data-site="{i}" style="cursor:pointer"><title>{i}. {html.escape(s["name"])} \u2014 click for photo and description</title><rect x="{x-6.5:.0f}" y="{y-6.5:.0f}" width="13" height="13" transform="rotate(45 {x:.0f} {y:.0f})" fill="{SITE_ORANGE}" stroke="#fff" stroke-width="1.3"/><text x="{x:.0f}" y="{y+3.5:.0f}" text-anchor="middle" class="sitenum">{i}</text></g>')
     clickable = ' class="cityhit" data-city="%s" style="cursor:pointer"' if city_views else ''
     for c in cities:
         x, y = X(c['lon']), Y(c['lat']); capital = c['role'] == 'Capital'
@@ -299,15 +438,14 @@ def main():
         attr = clickable % html.escape(c['name'], quote=True) if c['name'] in city_views else ''
         svg.append(f'<g{attr}><title>{html.escape(c["name"])} \u2014 click for satellite views and photo</title>')
         if capital:
-            svg.append(f'<path d="M{x:.0f},{y-7:.0f} L{x+2:.0f},{y-2:.0f} L{x+7:.0f},{y:.0f} L{x+2:.0f},{y+2:.0f} L{x:.0f},{y+7:.0f} L{x-2:.0f},{y+2:.0f} L{x-7:.0f},{y:.0f} L{x-2:.0f},{y-2:.0f} Z" fill="{ACCENT}" stroke="#fff" stroke-width="1.1"/>')
+            svg.append(f'<path d="M{x:.0f},{y-10:.0f} L{x+3:.0f},{y-3:.0f} L{x+10:.0f},{y:.0f} L{x+3:.0f},{y+3:.0f} L{x:.0f},{y+10:.0f} L{x-3:.0f},{y+3:.0f} L{x-10:.0f},{y:.0f} L{x-3:.0f},{y-3:.0f} Z" fill="#fff" opacity="0.9"/>')
+            svg.append(f'<path d="M{x:.0f},{y-8:.0f} L{x+2.4:.0f},{y-2.4:.0f} L{x+8:.0f},{y:.0f} L{x+2.4:.0f},{y+2.4:.0f} L{x:.0f},{y+8:.0f} L{x-2.4:.0f},{y+2.4:.0f} L{x-8:.0f},{y:.0f} L{x-2.4:.0f},{y-2.4:.0f} Z" fill="{CITY_INK}" stroke="#fff" stroke-width="1.0"/>')
             svg.append(f'<text x="{x+dx:.0f}" y="{y+dy:.0f}" text-anchor="{anchor}" class="city capital">{html.escape(c["name"])}</text>')
         else:
-            svg.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="3.6" fill="{ACCENT}" stroke="#fff" stroke-width="1.3"/>')
+            svg.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="6.2" fill="#fff" opacity="0.88"/>')
+            svg.append(f'<circle cx="{x:.0f}" cy="{y:.0f}" r="4.4" fill="{CITY_INK}" stroke="#fff" stroke-width="1.4"/>')
             svg.append(f'<text x="{x+dx:.0f}" y="{y+dy:.0f}" text-anchor="{anchor}" class="city">{html.escape(c["name"])}</text>')
         svg.append('</g>')
-    for i, s in enumerate(facts_doc['important_sites']['sites'], 1):
-        x, y = X(s['lon']), Y(s['lat'])
-        svg.append(f'<g class="sitehit" data-site="{i}" style="cursor:pointer"><title>{i}. {html.escape(s["name"])} \u2014 click for photo and description</title><rect x="{x-6:.0f}" y="{y-6:.0f}" width="12" height="12" transform="rotate(45 {x:.0f} {y:.0f})" fill="{ACCENT}" stroke="#fff" stroke-width="1.1"/><text x="{x:.0f}" y="{y+3.5:.0f}" text-anchor="middle" class="sitenum">{i}</text></g>')
     km_deg = 100 / (111.32 * math.cos(math.radians(34.5)))
     sx = X(west + km_deg) - X(west); bx, by = 18, MH - 20
     svg.append(f'<g class="scaleg"><rect x="{bx-6}" y="{by-16}" width="{sx+12:.0f}" height="26" fill="rgba(255,252,240,.88)" stroke="rgba(11,34,57,.35)"/><rect x="{bx}" y="{by}" width="{sx/2:.0f}" height="5" fill="#0B2239"/><rect x="{bx+sx/2:.0f}" y="{by}" width="{sx/2:.0f}" height="5" fill="#fff" stroke="#0B2239" stroke-width="0.7"/><text x="{bx}" y="{by-5}">0</text><text x="{bx+sx/2:.0f}" y="{by-5}" text-anchor="middle">50</text><text x="{bx+sx:.0f}" y="{by-5}" text-anchor="middle">100 km</text></g>')
@@ -370,6 +508,13 @@ def main():
                         f'<p class="extras-note">Free-licensed photos from Wikimedia Commons. Clicking a city on the map above opens its 160 km satellite view (pin on the city) beside a big city photo where one exists; clicking a numbered site in the list or on the map opens that site\u2019s photo and description. The country map itself zooms with the wheel, pinch or the +/\u2212 buttons.</p>'
                         f'<div class="gallery">{cards}</div></section>')
 
+    # optional MapTap quiz, screen only, after the gallery
+    quiz_html = ''
+    if slug in MAPTAP_DRILLS:
+        q_head, q_code = MAPTAP_DRILLS[slug]
+        quiz_html = (f'<section class="extras quiz"><h2>{html.escape(q_head)}</h2>'
+                     f'<iframe src="https://maptap.gg/embed/d/{html.escape(q_code, quote=True)}" width="100%" height="520" style="border:0" title="Afghanistan Major Cities" loading="lazy" allowfullscreen></iframe></section>')
+
     # data for the interactive views
     photo_js = {}
     for i, b in enumerate(beauty): photo_js[f'beauty-{i}'] = b
@@ -422,8 +567,8 @@ table {{ width:100%; border-collapse:collapse; font-size:9px; }}
 td {{ padding:0.9px 0; border-bottom:1px dotted #D8CCAA; }} td.r {{ text-align:right; font-variant-numeric:tabular-nums; white-space:nowrap; }}
 p.small, .dests {{ font-size:8.3px; color:#3D4F57; line-height:1.35; }}
 ol.sites {{ font-size:8.6px; line-height:1.3; list-style:none; font-weight:700; color:#0B2239; }} ol.sites li {{ margin-bottom:2px; }}
-.sitelink {{ color:#0047B8; text-decoration:underline dotted; text-underline-offset:2px; cursor:pointer; }}
-.citylink {{ color:#0047B8; font-weight:700; text-decoration:underline dotted; text-underline-offset:2px; cursor:pointer; }}
+.sitelink {{ color:#C2410C; text-decoration:underline dotted; text-underline-offset:2px; cursor:pointer; }}
+.citylink {{ color:#0B2239; font-weight:700; text-decoration:underline dotted; text-underline-offset:2px; cursor:pointer; }}
 .strip {{ display:flex; gap:10px; margin-top:7px; height:110px; }} .strip .card {{ overflow:hidden; }}
 .strip-card {{ flex:1; min-width:0; }}
 .langrow {{ display:flex; align-items:baseline; gap:8px; padding:2.5px 0; border-bottom:1px dotted #D8CCAA; }}
@@ -440,10 +585,10 @@ ol.sites {{ font-size:8.6px; line-height:1.3; list-style:none; font-weight:700; 
 .photo-link {{ cursor:zoom-in; display:block; }}
 .legend {{ display:flex; gap:12px; flex-wrap:wrap; font-size:8px; color:#3D4F57; margin-top:6px; }}
 footer {{ border-top:1px solid #D8CCAA; margin-top:5px; padding-top:5px; font-size:6.7px; color:#66767E; line-height:1.45; display:flex; justify-content:space-between; gap:24px; }}
-.province {{ font-size:7.6px; fill:#0E2436; font-weight:700; letter-spacing:.02em; paint-order:stroke; stroke:rgba(255,252,240,.92); stroke-width:3px; }}
-.city {{ font-size:9.5px; fill:#081C30; font-weight:800; paint-order:stroke; stroke:rgba(255,252,240,.95); stroke-width:3.2px; }}
-.city.capital {{ font-size:12.5px; }}
-.river {{ font-size:7.5px; fill:#004E9E; font-weight:700; font-style:italic; paint-order:stroke; stroke:rgba(255,252,240,.92); stroke-width:2.6px; }}
+.province {{ font-size:6.8px; fill:#7A4E21; font-weight:600; letter-spacing:.14em; paint-order:stroke; stroke:rgba(255,252,240,.85); stroke-width:2.4px; }}
+.city {{ font-size:10px; fill:#081C30; font-weight:800; paint-order:stroke; stroke:rgba(255,252,240,.97); stroke-width:3.6px; }}
+.city.capital {{ font-size:13px; }}
+.river {{ font-size:9px; fill:#005EB8; font-weight:800; font-style:italic; letter-spacing:.02em; paint-order:stroke; stroke:rgba(255,255,255,.96); stroke-width:3.6px; stroke-linejoin:round; }}
 .neighbour {{ font-size:9px; fill:#FFFFFF; font-weight:800; letter-spacing:.14em; text-anchor:middle; paint-order:stroke; stroke:rgba(10,25,40,.75); stroke-width:3.4px; }}
 .peak {{ font-size:8px; fill:#081C30; font-weight:800; paint-order:stroke; stroke:rgba(255,252,240,.95); stroke-width:2.8px; }}
 .sitenum {{ font-size:8px; fill:#fff; font-weight:800; }}
@@ -489,7 +634,7 @@ body.sheetonly #terrainLayer {{ display:inline !important; }} body.sheetonly #fl
 <header><div><div class="kicker">Country of the Day \u00b7 Sheet #{args.sheet_no} \u00b7 {html.escape(args.date_label)}</div>
 <h1>{country.upper()}</h1><div class="sub">{html.escape(F['region']['value'])} \u00b7 First alphabetically among UN member states \u00b7 Capital \u2605 Kabul</div></div>
 <div class="flags">{flag_html}</div></header>
-<main><div class="mapwrap"><div class="mapviewport" id="mapViewport"><div class="mapinner" id="mapInner">{svg_str}</div><div class="maphint">Scroll / pinch to zoom \u00b7 drag to pan</div><label class="terrainctl" for="terrainToggle"><input type="checkbox" id="terrainToggle" checked>Satellite terrain</label><div class="mapctl"><button id="mapIn" title="Zoom in">+</button><button id="mapOut" title="Zoom out">\u2212</button><button id="mapReset" class="reset" title="Reset view">Reset</button></div></div><div class="mapnote">Satellite surface (Sentinel-2, EOX) \u2014 natural colour like MapTap: tan deserts, green valleys, snow on high peaks, dark-navy lakes. Afghanistan\u2019s border is the bright white line with a dark halo and yellow centre; land outside is dimmed. Provinces are thin white lines. Bold cobalt = cities, rivers and numbered sites. Untick Satellite terrain (top-left of the map, HTML only) for a flat clean look. In the HTML, zoom/pan this map, click a city for its 160 km satellite view and photo, or click a numbered site for its photo.</div></div>
+<main><div class="mapwrap"><div class="mapviewport" id="mapViewport"><div class="mapinner" id="mapInner">{svg_str}</div><div class="maphint">Scroll / pinch to zoom \u00b7 drag to pan</div><label class="terrainctl" for="terrainToggle"><input type="checkbox" id="terrainToggle" checked>Satellite terrain</label><div class="mapctl"><button id="mapIn" title="Zoom in">+</button><button id="mapOut" title="Zoom out">\u2212</button><button id="mapReset" class="reset" title="Reset view">Reset</button></div></div><div class="mapnote">Satellite surface (Sentinel-2, EOX) \u2014 natural colour like MapTap: tan deserts, green valleys, snow on high peaks, dark-navy lakes. Afghanistan\u2019s border is the bright white line with a dark halo and yellow centre; land outside is dimmed. Provinces are dashed warm-brown lines with small brown capital names. Cities are dark dots (star for Kabul) with bold dark names, rivers are blue with blue italic names on the lines, and numbered sites are orange diamonds. Untick Satellite terrain (top-left of the map, HTML only) for a flat clean look. In the HTML, zoom/pan this map, click a city for its 160 km satellite view and photo, or click a numbered site for its photo.</div></div>
 <aside>
 <section class="card"><h2>At a glance</h2><div class="glance">
 <div><span>Capital</span><b>{html.escape(F['capital']['value'])}</b></div>
@@ -499,14 +644,14 @@ body.sheetonly #terrainLayer {{ display:inline !important; }} body.sheetonly #fl
 <div><span>Provinces</span><b>{F['provinces']['label']}</b></div>
 <div><span>Highest point</span><b>{html.escape(hp['name'])} \u00b7 {hp['elevation_m']:,} m</b></div></div></section>
 <section class="card orange"><h2>Main exports \u00b7 2024 (OEC)</h2><table>{exports_rows}</table><p class="dests" style="margin-top:4px"><b>Top buyers:</b> {dests}</p></section>
-<section class="card"><h2>Major cities</h2><table>{cities_rows}</table><p class="small">\u2605 capital. Populations are Natural Earth estimates (~, mixed years). <span class="screen-hint">Blue dotted names are clickable in HTML.</span></p></section>
+<section class="card"><h2>Major cities</h2><table>{cities_rows}</table><p class="small">\u2605 capital. Populations are Natural Earth estimates (~, mixed years). <span class="screen-hint">Dotted names are clickable in HTML.</span></p></section>
 <section class="card red"><h2>Important sites</h2><ol class="sites">{site_items}</ol></section>
 </aside></main>
 <div class="strip">{lang_html}{sign_html}{beauty_html}</div>
-<div class="legend"><span><b style="color:{ACCENT}">\u2605</b> National capital</span><span><b style="color:{ACCENT}">\u25cf</b> Provincial capital / major city</span><span><b style="color:{ACCENT}">\u25c6</b> Numbered site</span><span>\u25b2 Highest point</span><span>\u2014 Province boundary (thin white)</span><span style="color:#004E9E"><b>\u301c</b> River (cobalt)</span></div>
-<footer><div>Sources: Natural Earth 1:10m (boundaries, provinces, cities, rivers \u2014 public domain); World Bank 2025 (population) &amp; 2024 (area); OEC 2024 (exports); Wikipedia (capital, languages, highest point, site details). Flags &amp; photos: Wikimedia Commons (credit by each photo). Map surface &amp; city close-ups: {html.escape(surface_attr)}. Language samples: Pashto/Persian Wikipedia (country name), Wiktionary (welcome). City populations are approximate Natural Earth estimates.</div><div style="white-space:nowrap;text-align:right">Sheet #{args.sheet_no} \u00b7 {html.escape(args.date_label)}<br>Projection: equirectangular (lon/lat)</div></footer>
+<div class="legend"><span><b style="color:{CITY_INK}">\u2605</b> National capital (dark star)</span><span><b style="color:{CITY_INK}">\u25cf</b> City (dark dot, bold name)</span><span><b style="color:{SITE_ORANGE}">\u25c6</b> Numbered site (orange diamond)</span><span>\u25b2 Highest point</span><span style="color:{PROVINCE_BROWN}"><b>- -</b> Province boundary (brown dashed, small brown capitals)</span><span style="color:{RIVER_BLUE}"><b>\u301c</b> River (blue, italic name)</span></div>
+<footer><div>Sources: Natural Earth 1:10m (boundaries, provinces, cities, rivers \u2014 public domain); supplementary Kabul, Arghandab and Kunduz river courses in data/rivers_supplement.geojson traced from Wikipedia river geography; World Bank 2025 (population) &amp; 2024 (area); OEC 2024 (exports); Wikipedia (capital, languages, highest point, site details). Flags &amp; photos: Wikimedia Commons (credit by each photo). Map surface &amp; city close-ups: {html.escape(surface_attr)}. Language samples: Pashto/Persian Wikipedia (country name), Wiktionary (welcome). City populations are approximate Natural Earth estimates.</div><div style="white-space:nowrap;text-align:right">Sheet #{args.sheet_no} \u00b7 {html.escape(args.date_label)}<br>Projection: equirectangular (lon/lat)</div></footer>
 </div>
-{gallery_html}
+{gallery_html}{quiz_html}
 <div class="modal" id="cityModal" role="dialog" aria-label="City view"><div class="modal-head"><div><h3 id="cmTitle"></h3><p id="cmSub"></p></div><button id="cmClose">\u2715 Close</button></div><div class="modal-body"><div class="citymain" id="cmPhoto"></div><div class="satside" id="cmSatSide"><div class="zoomview" id="zoomview"><div class="satstage" id="satStage"><img id="cmImg" alt="Unlabeled satellite view"><svg class="citypin" id="cmPin" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22C12 22 3 13.6 3 8.8C3 3.9 7 1 12 1C17 1 21 3.9 21 8.8C21 13.6 12 22 12 22Z" fill="#E6392E" stroke="#fff" stroke-width="1.6"/><circle cx="12" cy="8.8" r="3.2" fill="#fff"/></svg></div></div><div class="zoombar"><button data-view="wide" id="btnWideView">160 km</button><button data-view="mid" id="btnMidView">50 km</button><button data-view="area" id="btnAreaView">~30 km</button><button data-view="close" id="btnCloseView">~10 km</button><button id="zoomOut">\u2212</button><button id="zoomIn">+</button><button id="zoomReset">Reset</button></div><p style="color:#C7D6E2;font-size:11px;margin-top:6px;line-height:1.45">Red pin = the city\u2019s real spot. It stays put when you zoom, pan or switch views. Click the satellite to enlarge it in place; drag to pan, scroll or pinch to zoom. No borders, no labels. Satellite: EOX Sentinel-2, CC BY 4.0.</p></div></div></div>
 <div class="modal" id="siteModal" role="dialog" aria-label="Site view"><div class="modal-head"><div><h3 id="smTitle"></h3><p id="smSub"></p></div><button id="smClose">\u2715 Close</button></div><div class="sitebody"><img class="sitephoto" id="smImg" alt="Site photo"><div class="sitetext"><p class="kindline" id="smKind"></p><p id="smBlurb"></p><p class="tiny" id="smCredit"></p><p class="tiny" id="smCommons"></p><p class="tiny">Click the photo to enlarge it.</p></div></div></div>
 <div class="modal" id="photoModal" role="dialog" aria-label="Photo viewer"><div class="modal-head"><div><h3 id="pmTitle">Photo</h3><p>Click \u2715 or press Esc to return</p></div><button id="pmClose">\u2715 Close</button></div><img class="lightbox-img" id="pmImg" alt="Enlarged photo"><div class="lb-cap" id="pmCap"></div></div>
