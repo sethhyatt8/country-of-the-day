@@ -1,0 +1,22 @@
+{
+ "country": "Albania",
+ "official_languages": [
+  "Albanian"
+ ],
+ "official_languages_source": "https://en.wikipedia.org/wiki/Albania",
+ "strip_note": "Albanian, written in the Latin alphabet (with ë and ç). Greek, Aromanian and Macedonian are recognised minority languages.",
+ "sources": "Wikipedia and Wiktionary",
+ "samples": [
+  {
+   "language": "Albanian",
+   "script": "Latin script, left to right",
+   "dir": "ltr",
+   "lang": "sq",
+   "country_name": "Shqipëria",
+   "welcome": "Mirë se vini",
+   "welcome_transliteration": "Mirë se vini",
+   "country_name_source": "https://en.wikipedia.org/wiki/Albania",
+   "welcome_source": "https://en.wiktionary.org/wiki/mir%C3%AB_se_vini"
+  }
+ ]
+}

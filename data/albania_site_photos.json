@@ -1,0 +1,131 @@
+{
+ "note": "Wikimedia Commons",
+ "sites": [
+  {
+   "site_no": 1,
+   "site_name": "Butrint",
+   "photo": {
+    "commons_title": "File:Amphitheatre of Butrint 2009.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Amphitheatre_of_Butrint_2009.jpg",
+    "author": "Geoff Wong",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "date": "2009-07-14 12:52:50",
+    "commons_description": "Butrint theatre at archeological site in Albania, near the Albanian city Saranda; Not an Amphitheatre!",
+    "width": 1280,
+    "height": 857,
+    "id": "site_butrint",
+    "group": "site",
+    "caption": "Butrint: the ancient theatre",
+    "file": "site_butrint.jpg",
+    "thumb": "site_butrint_thumb.jpg",
+    "credit_line": "Butrint: the ancient theatre. Photo: Geoff Wong, CC BY 2.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 2,
+   "site_name": "Berat",
+   "photo": {
+    "commons_title": "File:The old city of Berat.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:The_old_city_of_Berat.jpg",
+    "author": "Ivan Koev",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2016-07-19 17:49:57",
+    "commons_description": "Old city of Berat",
+    "width": 1280,
+    "height": 961,
+    "id": "site_berat",
+    "group": "site",
+    "caption": "Berat old town",
+    "file": "site_berat.jpg",
+    "thumb": "site_berat_thumb.jpg",
+    "credit_line": "Berat old town. Photo: Ivan Koev, CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 3,
+   "site_name": "Gjirokastër",
+   "photo": {
+    "commons_title": "File:Gjirokastёr - roofs.JPG",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Gjirokast%D1%91r_-_roofs.JPG",
+    "author": "Pudelek",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2014-08-16 12:51:31",
+    "commons_description": "Gjirokastёr, Albania",
+    "width": 1280,
+    "height": 853,
+    "id": "site_gjirokaster",
+    "group": "site",
+    "caption": "Gjirokastër: stone-roofed houses of the old town",
+    "file": "site_gjirokaster.jpg",
+    "thumb": "site_gjirokaster_thumb.jpg",
+    "credit_line": "Gjirokastër: stone-roofed houses of the old town. Photo: Pudelek, CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 4,
+   "site_name": "Krujë Castle",
+   "photo": {
+    "commons_title": "File:Kruja Castle 11.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Kruja_Castle_11.jpg",
+    "author": "Arianit",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2024-05-05 12:46:28",
+    "commons_description": "Cruja Castle",
+    "width": 1280,
+    "height": 720,
+    "id": "site_kruje",
+    "group": "site",
+    "caption": "Krujë Castle on its hill",
+    "file": "site_kruje.jpg",
+    "thumb": "site_kruje_thumb.jpg",
+    "credit_line": "Krujë Castle on its hill. Photo: Arianit, CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 5,
+   "site_name": "Apollonia",
+   "photo": {
+    "commons_title": "File:Apollonia, Albania (by Pudelek) - Monument of Agonothetes.JPG",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Apollonia,_Albania_(by_Pudelek)_-_Monument_of_Agonothetes.JPG",
+    "author": "Pudelek",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2014-08-11 16:47:00",
+    "commons_description": "Apollonia (Illyria) Archaeological Park, Monument of Agonothetes, Albania",
+    "width": 1280,
+    "height": 853,
+    "id": "site_apollonia",
+    "group": "site",
+    "caption": "Apollonia: the Monument of Agonothetes",
+    "file": "site_apollonia.jpg",
+    "thumb": "site_apollonia_thumb.jpg",
+    "credit_line": "Apollonia: the Monument of Agonothetes. Photo: Pudelek, CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 6,
+   "site_name": "Theth",
+   "photo": {
+    "commons_title": "File:2024-10-14 Theth National Park 03.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:2024-10-14_Theth_National_Park_03.jpg",
+    "author": "Alexkom000",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "date": "Taken on 14 October 2024, 12:01:16",
+    "commons_description": "Theth National Park",
+    "width": 1280,
+    "height": 853,
+    "id": "site_theth",
+    "group": "site",
+    "caption": "Theth and the peaks of the Albanian Alps",
+    "file": "site_theth.jpg",
+    "thumb": "site_theth_thumb.jpg",
+    "credit_line": "Theth and the peaks of the Albanian Alps. Photo: Alexkom000, CC BY 4.0, via Wikimedia Commons"
+   }
+  }
+ ]
+}

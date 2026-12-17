@@ -1,0 +1,423 @@
+{
+  "country": "Albania",
+  "slug": "albania",
+  "iso_a2": "AL",
+  "iso_a3": "ALB",
+  "prepared": "2026-12-17",
+  "facts": {
+    "capital": {
+      "value": "Tirana",
+      "source": "Wikipedia, Albania",
+      "source_url": "https://en.wikipedia.org/wiki/Albania"
+    },
+    "population": {
+      "value": 2349622,
+      "year": 2025,
+      "source": "World Bank SP.POP.TOTL",
+      "source_url": "https://api.worldbank.org/v2/country/ALB/indicator/SP.POP.TOTL?format=json"
+    },
+    "area_km2": {
+      "value": 28748,
+      "label": "28,748 km²",
+      "source": "Wikipedia, Albania (infobox); World Bank AG.SRF.TOTL.K2 gives 28,750 km² (2024)",
+      "source_url": "https://en.wikipedia.org/wiki/Albania"
+    },
+    "provinces": {
+      "count": 12,
+      "label": "12 counties (qarqe)",
+      "source": "Wikipedia, Counties of Albania",
+      "source_url": "https://en.wikipedia.org/wiki/Counties_of_Albania"
+    },
+    "region": {
+      "value": "South-eastern Europe (Balkans)",
+      "source": "Wikipedia, Albania",
+      "source_url": "https://en.wikipedia.org/wiki/Albania"
+    },
+    "highest_point": {
+      "name": "Korab",
+      "elevation_m": 2764,
+      "lat": 41.79111111,
+      "lon": 20.54777778,
+      "note": "On the border with North Macedonia; highest peak of both countries.",
+      "source": "Wikipedia, Mount Korab (elevation 2,764 m, peaklist.org)",
+      "source_url": "https://en.wikipedia.org/wiki/Mount_Korab"
+    },
+    "official_languages": {
+      "value": [
+        "Albanian"
+      ],
+      "source": "Wikipedia, Albania",
+      "source_url": "https://en.wikipedia.org/wiki/Albania",
+      "details": {
+        "country": "Albania",
+        "official_languages": [
+          "Albanian"
+        ],
+        "official_languages_source": "https://en.wikipedia.org/wiki/Albania",
+        "strip_note": "Albanian, written in the Latin alphabet (with ë and ç). Greek, Aromanian and Macedonian are recognised minority languages.",
+        "sources": "Wikipedia and Wiktionary",
+        "samples": [
+          {
+            "language": "Albanian",
+            "script": "Latin script, left to right",
+            "dir": "ltr",
+            "lang": "sq",
+            "country_name": "Shqipëria",
+            "welcome": "Mirë se vini",
+            "welcome_transliteration": "Mirë se vini",
+            "country_name_source": "https://en.wikipedia.org/wiki/Albania",
+            "welcome_source": "https://en.wiktionary.org/wiki/mir%C3%AB_se_vini"
+          }
+        ]
+      }
+    }
+  },
+  "main_exports": {
+    "year": 2024,
+    "source": "OEC Albania annual exports 2024 (BACI HS4)",
+    "source_short": "OEC",
+    "source_url": "https://oec.world/en/profile/country/alb",
+    "items": [
+      {
+        "name": "Footwear parts",
+        "value_usd": "278M"
+      },
+      {
+        "name": "Leather footwear",
+        "value_usd": "220M"
+      },
+      {
+        "name": "Men's suits (non-knit)",
+        "value_usd": "181M"
+      },
+      {
+        "name": "Insulated wire",
+        "value_usd": "152M"
+      },
+      {
+        "name": "Electricity",
+        "value_usd": "126M"
+      }
+    ],
+    "top_destinations": [
+      {
+        "name": "Italy",
+        "value_usd": "1.55B"
+      },
+      {
+        "name": "Greece",
+        "value_usd": "305M"
+      },
+      {
+        "name": "Serbia",
+        "value_usd": "291M"
+      }
+    ]
+  },
+  "major_cities": {
+    "source": "Natural Earth 10m populated places (coordinates and pop_max estimates)",
+    "source_url": "https://www.naturalearthdata.com/",
+    "cities": [
+      {
+        "name": "Tirana",
+        "role": "Capital",
+        "province": "Tiranë",
+        "lat": 41.3275407,
+        "lon": 19.818883,
+        "pop_max": 895350
+      },
+      {
+        "name": "Durrës",
+        "role": "County capital",
+        "province": "Durrës",
+        "lat": 41.3177997,
+        "lon": 19.448208,
+        "pop_max": 142432
+      },
+      {
+        "name": "Vlorë",
+        "role": "County capital",
+        "province": "Vlorë",
+        "lat": 40.47736,
+        "lon": 19.4982308,
+        "pop_max": 89546
+      },
+      {
+        "name": "Shkodër",
+        "role": "County capital",
+        "province": "Shkodër",
+        "lat": 42.0684516,
+        "lon": 19.5188496,
+        "pop_max": 155767
+      },
+      {
+        "name": "Elbasan",
+        "role": "County capital",
+        "province": "Elbasan",
+        "lat": 41.1215068,
+        "lon": 20.0838281,
+        "pop_max": 165010
+      },
+      {
+        "name": "Korçë",
+        "role": "County capital",
+        "province": "Korçë",
+        "lat": 40.616676,
+        "lon": 20.7666635,
+        "pop_max": 58259
+      },
+      {
+        "name": "Fier",
+        "role": "County capital",
+        "province": "Fier",
+        "lat": 40.730004,
+        "lon": 19.5730026,
+        "pop_max": 82297
+      },
+      {
+        "name": "Berat",
+        "role": "County capital",
+        "province": "Berat",
+        "lat": 40.709997,
+        "lon": 19.9719996,
+        "pop_max": 46866
+      }
+    ]
+  },
+  "important_sites": {
+    "sites": [
+      {
+        "name": "Butrint",
+        "kind": "Ancient city, UNESCO World Heritage",
+        "province": "Vlorë County",
+        "lat": 39.74555556,
+        "lon": 20.02055556,
+        "blurb": "An ancient Greek and later Roman city on a hill above the Vivari Channel, south of Sarandë. Its ruins include a Greek theatre and are part of Butrint National Park.",
+        "source": "Wikipedia, Butrint",
+        "source_url": "https://en.wikipedia.org/wiki/Butrint"
+      },
+      {
+        "name": "Berat",
+        "kind": "Historic town, UNESCO World Heritage",
+        "province": "Berat County",
+        "lat": 40.70222222,
+        "lon": 19.95833333,
+        "blurb": "A hillside town on the Osum River known for its white Ottoman houses, often called the “city of a thousand windows”. A castle quarter stands above the town.",
+        "source": "Wikipedia, Berat",
+        "source_url": "https://en.wikipedia.org/wiki/Berat"
+      },
+      {
+        "name": "Gjirokastër",
+        "kind": "Historic town, UNESCO World Heritage",
+        "province": "Gjirokastër County",
+        "lat": 40.06666667,
+        "lon": 20.13333333,
+        "blurb": "A stone town in a valley between the Gjerë mountains and the Drino River. Its old town, with stone-roofed houses, is a UNESCO World Heritage Site, and a fortress overlooks it.",
+        "source": "Wikipedia, Gjirokastër",
+        "source_url": "https://en.wikipedia.org/wiki/Gjirokastër"
+      },
+      {
+        "name": "Krujë Castle",
+        "kind": "Hilltop fortress",
+        "province": "Durrës County",
+        "lat": 41.50694444,
+        "lon": 19.79388889,
+        "blurb": "The fortress above Krujë was the centre of Skanderbeg’s resistance to the Ottoman Empire. It holds the National Skanderbeg Museum and an ethnographic museum.",
+        "source": "Wikipedia, Fortress of Krujë",
+        "source_url": "https://en.wikipedia.org/wiki/Fortress_of_Krujë"
+      },
+      {
+        "name": "Apollonia",
+        "kind": "Ancient Greek and Roman city",
+        "province": "Fier County",
+        "lat": 40.72194444,
+        "lon": 19.4725,
+        "blurb": "Founded around 600 BC by Greek colonists from Corinth and Corcyra near the Vjosë River. Its ruins, near Pojan, include the Monument of Agonothetes.",
+        "source": "Wikipedia, Apollonia (Illyria)",
+        "source_url": "https://en.wikipedia.org/wiki/Apollonia_(Illyria)"
+      },
+      {
+        "name": "Theth",
+        "kind": "Mountain village and national park",
+        "province": "Shkodër County",
+        "lat": 42.4,
+        "lon": 19.76666667,
+        "blurb": "A village in the Albanian Alps at the centre of Theth National Park. Its small church stands among high peaks.",
+        "source": "Wikipedia, Theth",
+        "source_url": "https://en.wikipedia.org/wiki/Theth"
+      }
+    ]
+  },
+  "flag": {
+    "files": {
+      "current": {
+        "file": "albania_flag.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Albania.svg",
+        "note": "Public domain on Wikimedia Commons"
+      }
+    }
+  },
+  "sheet": {
+    "subtitle": "Second alphabetically among UN member states",
+    "admin_plural": "Counties (qarqe)",
+    "admin_singular": "County",
+    "sources": "Natural Earth 1:10m (boundaries, counties, cities, Drin and Buna) · rivers Vjosë, Seman, Devoll, Osum, Shkumbin and Mat © OpenStreetMap contributors (ODbL) · Sentinel-2 cloudless 2024 by EOX (modified Copernicus Sentinel data 2024), CC BY 4.0 · World Bank 2025 (population) · OEC 2024 (exports) · Wikipedia (area, counties, language, Korab, sites) · Wikimedia Commons (flag and photos).",
+    "river_display": {
+      "Bojana": "Buna"
+    },
+    "neighbour_labels": {
+      "Montenegro": [
+        19.25,
+        42.62
+      ],
+      "Kosovo": [
+        20.75,
+        42.7
+      ],
+      "North Macedonia": [
+        21.35,
+        41.62
+      ],
+      "Greece": [
+        21.0,
+        39.78
+      ]
+    },
+    "river_min_label_px": 30,
+    "label_tweaks": {
+      "Shkodër": [
+        -22,
+        -3,
+        "middle",
+        false
+      ],
+      "Kukës": [
+        14,
+        -2,
+        "middle",
+        false
+      ],
+      "Lezhë": [
+        -6,
+        14,
+        "middle",
+        false
+      ],
+      "Durrës": [
+        4,
+        0,
+        "middle",
+        false
+      ],
+      "Tiranë": [
+        -4,
+        8,
+        "middle",
+        false
+      ],
+      "Elbasan": [
+        12,
+        -16,
+        "middle",
+        false
+      ],
+      "Fier": [
+        -6,
+        -14,
+        "middle",
+        false
+      ],
+      "Berat": [
+        -2,
+        12,
+        "middle",
+        false
+      ],
+      "Vlorë": [
+        -12,
+        16,
+        "middle",
+        false
+      ],
+      "Gjirokastër": [
+        8,
+        4,
+        "middle",
+        false
+      ],
+      "Korçë": [
+        2,
+        10,
+        "middle",
+        false
+      ],
+      "Dibër": [
+        4,
+        6,
+        "middle",
+        false
+      ]
+    },
+    "city_tweaks": {
+      "Shkodër": [
+        -9,
+        -9,
+        "end"
+      ],
+      "Durrës": [
+        9,
+        4,
+        "start"
+      ],
+      "Tirana": [
+        12,
+        5,
+        "start"
+      ],
+      "Elbasan": [
+        9,
+        -7,
+        "start"
+      ],
+      "Fier": [
+        8,
+        -9,
+        "start"
+      ],
+      "Berat": [
+        9,
+        -8,
+        "start"
+      ],
+      "Vlorë": [
+        9,
+        5,
+        "start"
+      ],
+      "Korçë": [
+        9,
+        -7,
+        "start"
+      ]
+    },
+    "peak_label_tweak": [
+      0,
+      24,
+      "end"
+    ],
+    "site_tweaks": {
+      "Krujë Castle": [
+        3,
+        16
+      ]
+    },
+    "river_label_frac": {
+      "Mat": 0.75
+    }
+  },
+  "geography": [
+    "https://www.naturalearthdata.com/",
+    "https://cloudless.eox.at/",
+    "https://www.openstreetmap.org/copyright"
+  ]
+}
