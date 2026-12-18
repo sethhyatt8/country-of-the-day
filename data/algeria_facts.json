@@ -1,0 +1,355 @@
+{
+  "country": "Algeria",
+  "slug": "algeria",
+  "iso_a2": "DZ",
+  "iso_a3": "DZA",
+  "prepared": "2026-12-17, ahead-of-time staging for sheet #003 (19 December 2026). Nothing here is estimated or invented; every figure has a source.",
+  "facts": {
+    "capital": {
+      "value": "Algiers",
+      "source": "Wikipedia, Algeria",
+      "source_url": "https://en.wikipedia.org/wiki/Algeria"
+    },
+    "population": {
+      "value": 47435312,
+      "year": 2025,
+      "source": "World Bank, Population, total (SP.POP.TOTL), Algeria, 2025",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=DZ"
+    },
+    "area_km2": {
+      "value": 2381740,
+      "year": 2024,
+      "label": "2,381,740 km²",
+      "source": "World Bank, Surface area (sq. km) (AG.SRF.TOTL.K2), Algeria, 2024",
+      "source_url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=DZ"
+    },
+    "official_languages": {
+      "value": [
+        "Arabic",
+        "Amazigh (Berber)"
+      ],
+      "source": "Wikipedia, Algeria infobox (official languages: Arabic, Standard Algerian Amazigh)",
+      "source_url": "https://en.wikipedia.org/wiki/Algeria"
+    },
+    "provinces": {
+      "count": 69,
+      "label": "69 provinces (wilayas)",
+      "source": "Wikipedia, Algeria and Provinces of Algeria: 69 wilayas since Law 26-06 of 4 April 2026 (58 before November 2025); boundaries from OpenStreetMap admin_level=4 (69 relations)",
+      "source_url": "https://en.wikipedia.org/wiki/Provinces_of_Algeria"
+    },
+    "highest_point": {
+      "name": "Mount Tahat",
+      "elevation_m": 3003,
+      "lat": 23.28888889,
+      "lon": 5.53361111,
+      "note": "In the Hoggar Mountains.",
+      "source": "Wikipedia, Mount Tahat",
+      "source_url": "https://en.wikipedia.org/wiki/Mount_Tahat"
+    },
+    "region": {
+      "value": "Northern Africa",
+      "source": "Natural Earth admin-0 (SUBREGION Northern Africa)",
+      "source_url": "https://www.naturalearthdata.com/"
+    }
+  },
+  "main_exports": {
+    "year": 2024,
+    "items": [
+      {
+        "name": "Petroleum gas",
+        "value_usd": "21.7B"
+      },
+      {
+        "name": "Crude petroleum",
+        "value_usd": "13.2B"
+      },
+      {
+        "name": "Refined petroleum",
+        "value_usd": "8.6B"
+      },
+      {
+        "name": "Nitrogenous fertilizers",
+        "value_usd": "1B"
+      },
+      {
+        "name": "Hydrogen and rare gases",
+        "value_usd": "557M"
+      }
+    ],
+    "top_destinations": [
+      {
+        "name": "Italy",
+        "value_usd": "11.8B"
+      },
+      {
+        "name": "France",
+        "value_usd": "6.9B"
+      },
+      {
+        "name": "Spain",
+        "value_usd": "6B"
+      }
+    ],
+    "source": "Observatory of Economic Complexity (OEC), Algeria profile, 2024 data (HS6 REV. 2017, BACI)",
+    "source_url": "https://oec.world/en/profile/country/dza",
+    "source_short": "OEC"
+  },
+  "major_cities": {
+    "note": "Coordinates and populations from Natural Earth 1:10m populated places (approximate).",
+    "source": "Natural Earth 1:10m Populated Places",
+    "source_url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+    "cities": [
+      {
+        "name": "Algiers",
+        "role": "Capital",
+        "province": "Algiers",
+        "lat": 36.765,
+        "lon": 3.0486,
+        "pop_max": 3354000
+      },
+      {
+        "name": "Oran",
+        "role": "Provincial capital",
+        "province": "Oran",
+        "lat": 35.7119,
+        "lon": -0.6219,
+        "pop_max": 798000
+      },
+      {
+        "name": "Constantine",
+        "role": "Provincial capital",
+        "province": "Constantine",
+        "lat": 36.36,
+        "lon": 6.5999,
+        "pop_max": 605179
+      },
+      {
+        "name": "Blida",
+        "role": "Provincial capital",
+        "province": "Blida",
+        "lat": 36.4203,
+        "lon": 2.83,
+        "pop_max": 511348
+      },
+      {
+        "name": "Annaba",
+        "role": "Provincial capital",
+        "province": "Annaba",
+        "lat": 36.92,
+        "lon": 7.76,
+        "pop_max": 503524
+      },
+      {
+        "name": "Béjaïa",
+        "role": "Provincial capital",
+        "province": "Béjaïa",
+        "lat": 36.7604,
+        "lon": 5.07,
+        "pop_max": 384937
+      },
+      {
+        "name": "Batna",
+        "role": "Provincial capital",
+        "province": "Batna",
+        "lat": 35.57,
+        "lon": 6.17,
+        "pop_max": 280798
+      },
+      {
+        "name": "Sétif",
+        "role": "Provincial capital",
+        "province": "Sétif",
+        "lat": 36.18,
+        "lon": 5.4,
+        "pop_max": 274744
+      }
+    ]
+  },
+  "important_sites": {
+    "note": "Coordinates from the Wikipedia article for each site (WGS84).",
+    "sites": [
+      {
+        "name": "Al Qal'a of Beni Hammad",
+        "kind": "UNESCO World Heritage Site (1980)",
+        "province": "M'Sila",
+        "lat": 35.81388889,
+        "lon": 4.79333333,
+        "blurb": "Ruined capital of the Hammadid dynasty, founded in 1007 in the Hodna Mountains; abandoned in the 12th century.",
+        "source_url": "https://en.wikipedia.org/wiki/Qal%27at_Bani_Hammad"
+      },
+      {
+        "name": "Djémila",
+        "kind": "UNESCO World Heritage Site (1982)",
+        "province": "Sétif",
+        "lat": 36.31666667,
+        "lon": 5.73333333,
+        "blurb": "Roman town of Cuicul, founded in the 1st century AD, remarkably preserved in a mountain setting.",
+        "source_url": "https://en.wikipedia.org/wiki/Dj%C3%A9mila"
+      },
+      {
+        "name": "Timgad",
+        "kind": "UNESCO World Heritage Site (1982)",
+        "province": "Batna",
+        "lat": 35.48416667,
+        "lon": 6.46861111,
+        "blurb": "Roman military colony founded by Emperor Trajan around AD 100, laid out on a grid plan.",
+        "source_url": "https://en.wikipedia.org/wiki/Timgad"
+      },
+      {
+        "name": "Tipasa",
+        "kind": "UNESCO World Heritage Site (1982)",
+        "province": "Tipaza",
+        "lat": 36.59194444,
+        "lon": 2.44944444,
+        "blurb": "Phoenician trading post and later Roman city on the Mediterranean coast west of Algiers.",
+        "source_url": "https://en.wikipedia.org/wiki/Tipasa"
+      },
+      {
+        "name": "Casbah of Algiers",
+        "kind": "UNESCO World Heritage Site (1992)",
+        "province": "Algiers",
+        "city": "Algiers",
+        "lat": 36.78694444,
+        "lon": 3.06055556,
+        "blurb": "Old citadel quarter of Algiers, a maze of narrow lanes on the hillside above the port.",
+        "source_url": "https://en.wikipedia.org/wiki/Casbah_of_Algiers"
+      },
+      {
+        "name": "M'zab Valley",
+        "kind": "UNESCO World Heritage Site (1982)",
+        "province": "Ghardaïa",
+        "lat": 32.48333333,
+        "lon": 3.68333333,
+        "blurb": "Five fortified villages (ksour) built by the Mozabites from the 11th century, including Ghardaïa.",
+        "source_url": "https://en.wikipedia.org/wiki/M%27zab"
+      }
+    ]
+  },
+  "flag": {
+    "files": {
+      "current": {
+        "file": "algeria_flag.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Algeria.svg"
+      }
+    }
+  },
+  "sheet": {
+    "subtitle": "Third alphabetically among UN member states",
+    "admin_plural": "Wilayas (provinces)",
+    "admin_singular": "Wilaya",
+    "sources": "Natural Earth 1:10m (country boundary, neighbours, cities; public domain); wilaya boundaries © OpenStreetMap contributors (ODbL), 69 wilayas; river courses from OpenStreetMap (ODbL) and Natural Earth; World Bank 2025 (population) & 2024 (area); OEC 2024 (exports); Wikipedia (capital, languages, wilaya count, highest point, site details). Flag & photos: Wikimedia Commons (credit by each photo).",
+    "admin_labels": [
+      "Tindouf",
+      "Adrar",
+      "Timimoun",
+      "In Salah",
+      "Illizi",
+      "Djanet",
+      "Ouargla",
+      "Béchar",
+      "El Oued",
+      "El Bayadh",
+      "Naâma",
+      "Touggourt",
+      "In Guezzam"
+    ],
+    "neighbour_labels": {
+      "Morocco": [
+        -6,
+        32
+      ],
+      "Western Sahara": [
+        -11.6,
+        26.55
+      ],
+      "Mauritania": [
+        -10,
+        21.5
+      ],
+      "Mali": [
+        -2,
+        20
+      ],
+      "Niger": [
+        10,
+        20
+      ],
+      "Libya": [
+        15,
+        29
+      ],
+      "Tunisia": [
+        9.7,
+        34
+      ]
+    },
+    "city_tweaks": {
+      "Algiers": [
+        0,
+        -13,
+        "middle"
+      ],
+      "Blida": [
+        -9,
+        -2,
+        "end"
+      ],
+      "Oran": [
+        -5,
+        -12,
+        "end"
+      ],
+      "Béjaïa": [
+        5,
+        -9,
+        "start"
+      ],
+      "Sétif": [
+        -8,
+        3,
+        "end"
+      ],
+      "Constantine": [
+        9,
+        4,
+        "start"
+      ],
+      "Annaba": [
+        8,
+        -6,
+        "start"
+      ],
+      "Batna": [
+        9,
+        4,
+        "start"
+      ]
+    },
+    "site_leaders": true,
+    "site_tweaks": {
+      "Tipasa": [
+        -34,
+        -17
+      ],
+      "Casbah of Algiers": [
+        1,
+        31
+      ],
+      "Al Qal'a of Beni Hammad": [
+        -7,
+        21
+      ],
+      "Djémila": [
+        1,
+        33
+      ],
+      "Timgad": [
+        13,
+        18
+      ]
+    },
+    "river_label_frac": {
+      "Chelif": 0.84
+    }
+  }
+}

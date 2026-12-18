@@ -1,0 +1,131 @@
+{
+ "note": "One photo per important site, in the order of important_sites in algeria_facts.json. All Wikimedia Commons, free licenses.",
+ "sites": [
+  {
+   "site_no": 1,
+   "site_name": "Al Qal'a of Beni Hammad",
+   "photo": {
+    "id": "site_beni_hammad",
+    "group": "site",
+    "caption": "Al Qal'a of Beni Hammad: ruins of the fortified Hammadid capital",
+    "file": "site_beni_hammad.jpg",
+    "thumb": "site_beni_hammad_thumb.jpg",
+    "commons_title": "File:28-2 Kalâa de Beni Hammad (3).jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:28-2_Kal%C3%A2a_de_Beni_Hammad_(3).jpg",
+    "author": "R hakka",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2019-04-06 11:52:24",
+    "commons_description": "Cultural heritage monuments in Algeria",
+    "width": 1920,
+    "height": 1272,
+    "credit_line": "Al Qal'a of Beni Hammad: ruins of the fortified Hammadid capital. Photo: R hakka, CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 2,
+   "site_name": "Djémila",
+   "photo": {
+    "id": "site_djemila",
+    "group": "site",
+    "caption": "Djémila: Roman ruins of Cuicul in the mountains of Sétif province",
+    "file": "site_djemila.jpg",
+    "thumb": "site_djemila_thumb.jpg",
+    "commons_title": "File:Roman Ruins of Djemila in Sétif, Algeria.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Roman_Ruins_of_Djemila_in_S%C3%A9tif,_Algeria.jpg",
+    "author": "Alioueche Mokhtar",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2015-11-13 14:58:02",
+    "commons_description": "Roman ruins, territories, and monuments of the ancient Cuicul in Djemila, located in the province of Sétif in Algeria",
+    "width": 1920,
+    "height": 1275,
+    "credit_line": "Djémila: Roman ruins of Cuicul in the mountains of Sétif province. Photo: Alioueche Mokhtar, CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 3,
+   "site_name": "Timgad",
+   "photo": {
+    "id": "site_timgad",
+    "group": "site",
+    "caption": "Timgad: the Roman colony founded by Trajan",
+    "file": "site_timgad.jpg",
+    "thumb": "site_timgad_thumb.jpg",
+    "commons_title": "File:Timgad (15685889550).jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Timgad_(15685889550).jpg",
+    "author": "Dan Sloan",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "date": "2014-11-08 11:31",
+    "commons_description": "Timgad",
+    "width": 1920,
+    "height": 1276,
+    "credit_line": "Timgad: the Roman colony founded by Trajan. Photo: Dan Sloan, CC BY-SA 2.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 4,
+   "site_name": "Tipasa",
+   "photo": {
+    "id": "site_tipasa",
+    "group": "site",
+    "caption": "Tipasa: Roman ruins on the Mediterranean coast",
+    "file": "site_tipasa.jpg",
+    "thumb": "site_tipasa_thumb.jpg",
+    "commons_title": "File:View of Tipasa 01.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:View_of_Tipasa_01.jpg",
+    "author": "Bernard Gagnon",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "date": "2025-10-05",
+    "commons_description": "View of Roman site of Tipasa, Algeria",
+    "width": 1920,
+    "height": 1280,
+    "credit_line": "Tipasa: Roman ruins on the Mediterranean coast. Photo: Bernard Gagnon, CC BY 4.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 5,
+   "site_name": "Casbah of Algiers",
+   "photo": {
+    "id": "site_casbah",
+    "group": "site",
+    "caption": "Casbah of Algiers: a lane in the old citadel quarter",
+    "file": "site_casbah.jpg",
+    "thumb": "site_casbah_thumb.jpg",
+    "commons_title": "File:AlgerCasbah.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:AlgerCasbah.jpg",
+    "author": "toufik Lerari",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "date": "2009-04-13 10:24:39",
+    "commons_description": "Ruelle de la Casbah D'Alger.",
+    "width": 1920,
+    "height": 2661,
+    "credit_line": "Casbah of Algiers: a lane in the old citadel quarter. Photo: toufik Lerari, CC BY-SA 2.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 6,
+   "site_name": "M'zab Valley",
+   "photo": {
+    "id": "site_mzab",
+    "group": "site",
+    "caption": "M'zab Valley: the ksar of Ghardaïa above the dry bed of Wadi Mzab",
+    "file": "site_mzab.jpg",
+    "thumb": "site_mzab_thumb.jpg",
+    "commons_title": "File:Panoramic view of Ksar Ghardaïa, Algeria 2006.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Panoramic_view_of_Ksar_Gharda%C3%AFa,_Algeria_2006.jpg",
+    "author": "Addounya (original uploader at en.wikipedia)",
+    "license": "Public domain",
+    "license_url": "",
+    "date": "January 2006 (original upload date)",
+    "commons_description": "Panoramic view of Ghardaïa (Tagherdayt) with the dry bed of Wadi Mzab on the right side.",
+    "width": 1920,
+    "height": 872,
+    "credit_line": "M'zab Valley: the ksar of Ghardaïa above the dry bed of Wadi Mzab. Photo: Addounya (original uploader at en.wikipedia), Public domain, via Wikimedia Commons"
+   }
+  }
+ ]
+}

@@ -1,0 +1,34 @@
+{
+  "country": "Algeria",
+  "official_languages": [
+    "Arabic",
+    "Amazigh (Berber)"
+  ],
+  "official_languages_source": "Wikipedia, Algeria",
+  "strip_note": "Country name and “welcome” in each official language — sources in footer.",
+  "sources": "Arabic and Kabyle Wikipedia (country name, Tifinagh), Wiktionary and Omniglot (welcome)",
+  "samples": [
+    {
+      "language": "Arabic",
+      "script": "Arabic script, right to left",
+      "dir": "rtl",
+      "lang": "ar",
+      "country_name": "الجزائر",
+      "country_name_source": "Arabic Wikipedia article title, https://ar.wikipedia.org/wiki/الجزائر",
+      "welcome": "أهلا وسهلا",
+      "welcome_transliteration": "ahlan wa-sahlan",
+      "welcome_source": "English Wiktionary, 'welcome' translations, Arabic: https://en.wiktionary.org/wiki/welcome"
+    },
+    {
+      "language": "Amazigh (Berber)",
+      "script": "Tifinagh, left to right; Kabyle Latin form: Lezzayer",
+      "dir": "ltr",
+      "lang": "ber",
+      "country_name": "ⴷⵣⴰⵢⵔ",
+      "country_name_source": "Kabyle Wikipedia, Lezzayer (gives the Tifinagh form ⴷⵣⴰⵢⵔ): https://kab.wikipedia.org/wiki/Lezzayer",
+      "welcome": "ⴰⵏⵚⵓⴼ ⵢⵉⵙⵡⴻⵏ",
+      "welcome_transliteration": "Ansuf yiswen (Kabyle)",
+      "welcome_source": "Omniglot, Useful phrases in Kabyle: https://www.omniglot.com/language/phrases/kabyle.htm"
+    }
+  ]
+}
