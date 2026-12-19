@@ -1,0 +1,337 @@
+{
+  "country": "Andorra",
+  "slug": "andorra",
+  "iso_a2": "AD",
+  "iso_a3": "AND",
+  "prepared": "2026-12-17, ahead-of-time staging for sheet #004 (20 December 2026). Nothing here is estimated or invented; every figure has a source.",
+  "facts": {
+    "capital": {
+      "value": "Andorra la Vella",
+      "source": "Wikipedia, Andorra",
+      "source_url": "https://en.wikipedia.org/wiki/Andorra"
+    },
+    "population": {
+      "value": 82904,
+      "year": 2025,
+      "source": "World Bank, Population, total (SP.POP.TOTL), Andorra, 2025",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=AD"
+    },
+    "area_km2": {
+      "value": 468,
+      "year": 2024,
+      "label": "468 km²",
+      "source": "World Bank, Surface area (sq. km) (AG.SRF.TOTL.K2), Andorra, 2024",
+      "source_url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=AD"
+    },
+    "official_languages": {
+      "value": [
+        "Catalan"
+      ],
+      "source": "Wikipedia, Andorra infobox",
+      "source_url": "https://en.wikipedia.org/wiki/Andorra"
+    },
+    "provinces": {
+      "count": 7,
+      "label": "7 parishes (parròquies)",
+      "source": "Wikipedia, Andorra: seven parishes; boundaries from Natural Earth 1:10m admin-1 (7 units)",
+      "source_url": "https://en.wikipedia.org/wiki/Parishes_of_Andorra"
+    },
+    "highest_point": {
+      "name": "Coma Pedrosa",
+      "elevation_m": 2943,
+      "lat": 42.59055556,
+      "lon": 1.44478056,
+      "note": "In the north-west, near Arinsal.",
+      "source": "Wikipedia, Coma Pedrosa",
+      "source_url": "https://en.wikipedia.org/wiki/Coma_Pedrosa"
+    },
+    "region": {
+      "value": "Southern Europe",
+      "source": "Natural Earth admin-0 (SUBREGION Southern Europe)",
+      "source_url": "https://www.naturalearthdata.com/"
+    }
+  },
+  "main_exports": {
+    "year": 2024,
+    "items": [
+      {
+        "name": "Blank audio media",
+        "value_usd": "39.0M"
+      },
+      {
+        "name": "Orthopedic appliances",
+        "value_usd": "16.9M"
+      },
+      {
+        "name": "Cars",
+        "value_usd": "12.8M"
+      },
+      {
+        "name": "Base metal watches",
+        "value_usd": "2.5M"
+      },
+      {
+        "name": "Medical instruments",
+        "value_usd": "2.4M"
+      }
+    ],
+    "top_destinations": [
+      {
+        "name": "Spain",
+        "value_usd": "38.7M"
+      },
+      {
+        "name": "United Kingdom",
+        "value_usd": "12.0M"
+      },
+      {
+        "name": "France",
+        "value_usd": "7.2M"
+      }
+    ],
+    "source": "Observatory of Economic Complexity (OEC), Andorra profile, 2024 data (HS6 REV. 2017, BACI)",
+    "source_url": "https://oec.world/en/profile/country/and",
+    "source_short": "OEC"
+  },
+  "major_cities": {
+    "note": "Parish capitals. Coordinates and populations from Wikidata (population 2023).",
+    "source": "Wikidata",
+    "source_url": "https://www.wikidata.org/",
+    "cities": [
+      {
+        "name": "Andorra la Vella",
+        "role": "Capital",
+        "province": "Andorra la Vella",
+        "lat": 42.5072,
+        "lon": 1.5222,
+        "pop_max": 24042
+      },
+      {
+        "name": "Escaldes-Engordany",
+        "role": "Parish capital",
+        "province": "Escaldes-Engordany",
+        "lat": 42.5089,
+        "lon": 1.5408,
+        "pop_max": 15506
+      },
+      {
+        "name": "Encamp",
+        "role": "Parish capital",
+        "province": "Encamp",
+        "lat": 42.5361,
+        "lon": 1.5828,
+        "pop_max": 12826
+      },
+      {
+        "name": "La Massana",
+        "role": "Parish capital",
+        "province": "La Massana",
+        "lat": 42.5442,
+        "lon": 1.5164,
+        "pop_max": 11591
+      },
+      {
+        "name": "Sant Julià de Lòria",
+        "role": "Parish capital",
+        "province": "Sant Julià de Lòria",
+        "lat": 42.47,
+        "lon": 1.49,
+        "pop_max": 9915
+      },
+      {
+        "name": "Canillo",
+        "role": "Parish capital",
+        "province": "Canillo",
+        "lat": 42.5664,
+        "lon": 1.6009,
+        "pop_max": 5781
+      },
+      {
+        "name": "Ordino",
+        "role": "Parish capital",
+        "province": "Ordino",
+        "lat": 42.555,
+        "lon": 1.5331,
+        "pop_max": 5440
+      }
+    ]
+  },
+  "important_sites": {
+    "note": "Coordinates from the Wikipedia article for each site (WGS84).",
+    "sites": [
+      {
+        "name": "Madriu-Perafita-Claror Valley",
+        "kind": "UNESCO World Heritage Site (2004)",
+        "province": "Andorra",
+        "lat": 42.49472222,
+        "lon": 1.59555556,
+        "blurb": "Glacial valley in the south-east covering about 42 km², a haven for rare wildlife and Andorra's only World Heritage Site.",
+        "source_url": "https://en.wikipedia.org/wiki/Madriu-Perafita-Claror_Valley"
+      },
+      {
+        "name": "Casa de la Vall",
+        "kind": "Historic parliament house",
+        "province": "Andorra la Vella",
+        "lat": 42.50666667,
+        "lon": 1.52055556,
+        "blurb": "Manor house built in the late 16th century, seat of the Andorran parliament from 1702 until 2011.",
+        "source_url": "https://en.wikipedia.org/wiki/Casa_de_la_Vall"
+      },
+      {
+        "name": "Sant Joan de Caselles",
+        "kind": "Romanesque church (11th–12th century)",
+        "province": "Canillo",
+        "lat": 42.57083333,
+        "lon": 1.60777778,
+        "blurb": "Romanesque church in Canillo with a 16th-century altarpiece of exceptional quality.",
+        "source_url": "https://en.wikipedia.org/wiki/Sant_Joan_de_Caselles"
+      },
+      {
+        "name": "Church of Santa Coloma",
+        "kind": "Pre-Romanesque church (8th–9th century)",
+        "province": "Andorra la Vella",
+        "lat": 42.4942,
+        "lon": 1.4976,
+        "blurb": "Andorra's oldest church, with a nave from the 8th or 9th century and a round 12th-century tower.",
+        "source_url": "https://en.wikipedia.org/wiki/Church_of_Santa_Coloma_d%27Andorra"
+      },
+      {
+        "name": "Sanctuary of Meritxell",
+        "kind": "National shrine",
+        "province": "Canillo",
+        "lat": 42.554811,
+        "lon": 1.590862,
+        "blurb": "Shrine of Our Lady of Meritxell, patron saint of Andorra; the old chapel burned in 1972 and a new basilica was designed by Ricardo Bofill.",
+        "source_url": "https://en.wikipedia.org/wiki/Our_Lady_of_Meritxell"
+      },
+      {
+        "name": "Pont de la Margineda",
+        "kind": "Medieval bridge (14th–15th century)",
+        "province": "Andorra la Vella",
+        "lat": 42.48416667,
+        "lon": 1.49194444,
+        "blurb": "Medieval stone bridge over the Gran Valira at Santa Coloma, built in the 14th–15th century.",
+        "source_url": "https://en.wikipedia.org/wiki/Pont_de_la_Margineda"
+      }
+    ]
+  },
+  "flag": {
+    "files": {
+      "current": {
+        "file": "andorra_flag.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Andorra.svg"
+      }
+    }
+  },
+  "sheet": {
+    "subtitle": "Fourth alphabetically among UN member states",
+    "admin_plural": "Parishes",
+    "admin_singular": "Parish",
+    "sources": "Natural Earth 1:10m (country boundary, parishes, neighbours; public domain); river courses from OpenStreetMap (ODbL) and Natural Earth; World Bank 2025 (population) & 2024 (area); OEC 2024 (exports); Wikidata (town coordinates and 2023 populations); Wikipedia (capital, language, parishes, highest point, site details). Flag & photos: Wikimedia Commons (credit by each photo).",
+    "cities_source": "Wikidata, 2023",
+    "neighbour_labels": {
+      "France": [
+        1.73,
+        42.635
+      ],
+      "Spain": [
+        1.37,
+        42.48
+      ]
+    },
+    "city_tweaks": {
+      "Andorra la Vella": [
+        -12,
+        4,
+        "end"
+      ],
+      "Escaldes-Engordany": [
+        10,
+        -6,
+        "start"
+      ],
+      "Sant Julià de Lòria": [
+        10,
+        4,
+        "start"
+      ],
+      "Canillo": [
+        10,
+        11,
+        "start"
+      ],
+      "La Massana": [
+        -10,
+        4,
+        "end"
+      ]
+    },
+    "label_tweaks": {
+      "Andorra la Vella": [
+        27,
+        -8,
+        "middle",
+        false
+      ],
+      "Escaldes-Engordany": [
+        -14,
+        32,
+        "middle",
+        false
+      ],
+      "Sant Julià de Lòria": [
+        39,
+        25,
+        "middle",
+        false
+      ],
+      "Canillo": [
+        -22,
+        -37,
+        "middle",
+        false
+      ],
+      "Ordino": [
+        -29,
+        -7,
+        "middle",
+        false
+      ],
+      "La Massana": [
+        -9,
+        -17,
+        "middle",
+        false
+      ],
+      "Encamp": [
+        19,
+        10,
+        "middle",
+        false
+      ]
+    },
+    "site_leaders": true,
+    "site_tweaks": {
+      "Casa de la Vall": [
+        10,
+        24
+      ],
+      "Sant Joan de Caselles": [
+        -13,
+        -25
+      ],
+      "Church of Santa Coloma": [
+        -23,
+        -6
+      ],
+      "Pont de la Margineda": [
+        -26,
+        6
+      ]
+    },
+    "river_label_frac": {
+      "Valira d'Orient": 0.37,
+      "Valira": 0.4
+    }
+  }
+}

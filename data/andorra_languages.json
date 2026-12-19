@@ -1,0 +1,20 @@
+{
+  "country": "Andorra",
+  "official_languages": ["Catalan"],
+  "official_languages_source": "Wikipedia, Andorra",
+  "strip_note": "Country name and “welcome” in the official language — sources in footer.",
+  "sources": "Catalan Wikipedia (country name), English Wiktionary (welcome)",
+  "samples": [
+    {
+      "language": "Catalan",
+      "script": "Latin script, left to right",
+      "dir": "ltr",
+      "lang": "ca",
+      "country_name": "Andorra",
+      "country_name_source": "Catalan Wikipedia article title, https://ca.wikipedia.org/wiki/Andorra",
+      "welcome": "Benvingut",
+      "welcome_transliteration": "benvingut",
+      "welcome_source": "English Wiktionary, 'welcome' translations, Catalan: https://en.wiktionary.org/wiki/welcome"
+    }
+  ]
+}

@@ -1,0 +1,131 @@
+{
+ "note": "One photo per important site, in the order of important_sites in andorra_facts.json. All Wikimedia Commons, free licenses.",
+ "sites": [
+  {
+   "site_no": 1,
+   "site_name": "Madriu-Perafita-Claror Valley",
+   "photo": {
+    "id": "site_madriu",
+    "group": "site",
+    "caption": "Madriu-Perafita-Claror Valley: glacial valley pastures and peaks in south-east Andorra",
+    "file": "site_madriu.jpg",
+    "thumb": "site_madriu_thumb.jpg",
+    "commons_title": "File:Vall del Madriu 05.JPG",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Vall_del_Madriu_05.JPG",
+    "author": "Isidro Jabato",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2013-06-21 14:36:52",
+    "commons_description": "This is a a photo of a natural area in Andorra with id:",
+    "width": 1920,
+    "height": 879,
+    "credit_line": "Madriu-Perafita-Claror Valley: glacial valley pastures and peaks in south-east Andorra. Photo: Isidro Jabato, CC BY-SA 3.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 2,
+   "site_name": "Casa de la Vall",
+   "photo": {
+    "id": "site_casa_de_la_vall",
+    "group": "site",
+    "caption": "Casa de la Vall in Andorra la Vella, seat of the Andorran parliament from 1702 to 2011",
+    "file": "site_casa_de_la_vall.jpg",
+    "thumb": "site_casa_de_la_vall_thumb.jpg",
+    "commons_title": "File:062 Casa de la Vall (Andorra la Vella), angle sud-est.JPG",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:062_Casa_de_la_Vall_(Andorra_la_Vella),_angle_sud-est.JPG",
+    "author": "Enfo",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2013-09-14 17:40:23",
+    "commons_description": "This is a photo of a heritage property registered in the General Inventory of Cultural Heritage of Andorra",
+    "width": 1600,
+    "height": 1200,
+    "credit_line": "Casa de la Vall in Andorra la Vella, seat of the Andorran parliament from 1702 to 2011. Photo: Enfo, CC BY-SA 3.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 3,
+   "site_name": "Sant Joan de Caselles",
+   "photo": {
+    "id": "site_sant_joan_de_caselles",
+    "group": "site",
+    "caption": "Sant Joan de Caselles, a Romanesque church in Canillo",
+    "file": "site_sant_joan_de_caselles.jpg",
+    "thumb": "site_sant_joan_de_caselles_thumb.jpg",
+    "commons_title": "File:Església de Sant Joan de Caselles - 10.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Esgl%C3%A9sia_de_Sant_Joan_de_Caselles_-_10.jpg",
+    "author": "fer55.",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "date": "2010-03-17",
+    "commons_description": "Església de Sant Joan de Caselles",
+    "width": 1920,
+    "height": 1280,
+    "credit_line": "Sant Joan de Caselles, a Romanesque church in Canillo. Photo: fer55., CC BY-SA 2.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 4,
+   "site_name": "Church of Santa Coloma",
+   "photo": {
+    "id": "site_santa_coloma",
+    "group": "site",
+    "caption": "Santa Coloma d'Andorra, with the round tower of Andorra's oldest church",
+    "file": "site_santa_coloma.jpg",
+    "thumb": "site_santa_coloma_thumb.jpg",
+    "commons_title": "File:Santa Coloma Andorra.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Santa_Coloma_Andorra.jpg",
+    "author": "simonjoan",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2007-11",
+    "commons_description": "Santa Coloma d'Andorra, amb Andorra la Vella al fons",
+    "width": 1600,
+    "height": 1200,
+    "credit_line": "Santa Coloma d'Andorra, with the round tower of Andorra's oldest church. Photo: simonjoan, CC BY-SA 3.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 5,
+   "site_name": "Sanctuary of Meritxell",
+   "photo": {
+    "id": "site_meritxell",
+    "group": "site",
+    "caption": "The old sanctuary of Meritxell, rebuilt after the 1972 fire",
+    "file": "site_meritxell.jpg",
+    "thumb": "site_meritxell_thumb.jpg",
+    "commons_title": "File:Restes del Santuari vell de Meritxell.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Restes_del_Santuari_vell_de_Meritxell.jpg",
+    "author": "Albertsf1995",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2016-08-14",
+    "commons_description": "Restes del Santuari vell de Meritxell",
+    "width": 900,
+    "height": 1600,
+    "credit_line": "The old sanctuary of Meritxell, rebuilt after the 1972 fire. Photo: Albertsf1995, CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 6,
+   "site_name": "Pont de la Margineda",
+   "photo": {
+    "id": "site_margineda",
+    "group": "site",
+    "caption": "Pont de la Margineda, a medieval bridge over the Gran Valira",
+    "file": "site_margineda.jpg",
+    "thumb": "site_margineda_thumb.jpg",
+    "commons_title": "File:Puente de la Margineda, Santa Coloma, Andorra, 2013-12-30, DD 08-10 HDR.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Puente_de_la_Margineda,_Santa_Coloma,_Andorra,_2013-12-30,_DD_08-10_HDR.jpg",
+    "author": "Diego Delso",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2013-12-30 05:56:51",
+    "commons_description": "This is a photo of a heritage property registered in the General Inventory of Cultural Heritage of Andorra",
+    "width": 1920,
+    "height": 2726,
+    "credit_line": "Pont de la Margineda, a medieval bridge over the Gran Valira. Photo: Diego Delso, CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  }
+ ]
+}
