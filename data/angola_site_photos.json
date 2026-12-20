@@ -1,0 +1,131 @@
+{
+ "note": "One photo per important site, in the order of important_sites. All Wikimedia Commons, free licenses.",
+ "sites": [
+  {
+   "site_no": 1,
+   "site_name": "Fortress of São Miguel",
+   "photo": {
+    "id": "site_fort",
+    "group": "site",
+    "caption": "The Fortress of São Miguel (1576) above Luanda Bay",
+    "file": "site_fort.jpg",
+    "thumb": "site_fort_thumb.jpg",
+    "commons_title": "File:Luanda-SMiguelFort2.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Luanda-SMiguelFort2.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "date": "2006-04-10 15:09",
+    "commons_description": "Entrance to São Miguel Fortress in Luanda, Angola",
+    "width": 1600,
+    "height": 1200,
+    "author": "Erik Cleves Kristensen",
+    "credit_line": "The Fortress of São Miguel (1576) above Luanda Bay. Photo: Erik Cleves Kristensen, CC BY 2.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 2,
+   "site_name": "Kalandula Falls",
+   "photo": {
+    "id": "site_kalandula",
+    "group": "site",
+    "caption": "Kalandula Falls on the Lucala River",
+    "file": "site_kalandula.jpg",
+    "thumb": "site_kalandula_thumb.jpg",
+    "commons_title": "File:Kalandula waterfalls of the Lucala-River in Malange, Angola.JPG",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Kalandula_waterfalls_of_the_Lucala-River_in_Malange,_Angola.JPG",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "date": "2009-04",
+    "commons_description": "Kalandula waterfalls of Lucala river, Malanje, Angola",
+    "width": 1920,
+    "height": 1440,
+    "author": "Paulo César Santos",
+    "credit_line": "Kalandula Falls on the Lucala River. Photo: Paulo César Santos, CC0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 3,
+   "site_name": "Mbanza Kongo",
+   "photo": {
+    "id": "site_mbanza",
+    "group": "site",
+    "caption": "A carnival parade in Mbanza Kongo, Zaire Province",
+    "file": "site_mbanza.jpg",
+    "thumb": "site_mbanza_thumb.jpg",
+    "commons_title": "File:Um grupo carnavalesco desfilando em Mbanza Kongo.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Um_grupo_carnavalesco_desfilando_em_Mbanza_Kongo.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2019-03-05 16:32:55",
+    "commons_description": "Zaire",
+    "width": 1920,
+    "height": 1080,
+    "author": "André Semeador",
+    "credit_line": "A carnival parade in Mbanza Kongo, Zaire Province. Photo: André Semeador, CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 4,
+   "site_name": "Quiçama National Park",
+   "photo": {
+    "id": "site_kissama",
+    "group": "site",
+    "caption": "The Cuanza River and bordering savannah in Kissama (Quiçama) National Park",
+    "file": "site_kissama.jpg",
+    "thumb": "site_kissama_thumb.jpg",
+    "commons_title": "File:Kwanza River and bordering savannah.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Kwanza_River_and_bordering_savannah.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "date": "2020-10-27",
+    "commons_description": "Figure 7; Photos of typical habitat of B. ombelanonga sp. nov.: A a view of the Kwanza River and bordering savannah, near the type locality, in Kissama National Park, Luanda Province",
+    "width": 1511,
+    "height": 654,
+    "author": "Nielsen SV et al. (ZooKeys, 2020)",
+    "credit_line": "The Cuanza River and bordering savannah in Kissama (Quiçama) National Park. Photo: Nielsen SV et al. (ZooKeys, 2020), CC BY 4.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 5,
+   "site_name": "Serra da Leba",
+   "photo": {
+    "id": "site_leba",
+    "group": "site",
+    "caption": "The mountains of Serra da Leba between Lubango and Namibe",
+    "file": "site_leba.jpg",
+    "thumb": "site_leba_thumb.jpg",
+    "commons_title": "File:Lubango-Namibe landscape.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Lubango-Namibe_landscape.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "date": "2006-04-14 12:57",
+    "commons_description": "Stunning views when driving from Lubango to Namibe in the South of Angola at Serra da Leba",
+    "width": 1920,
+    "height": 1440,
+    "author": "Erik Cleves Kristensen",
+    "credit_line": "The mountains of Serra da Leba between Lubango and Namibe. Photo: Erik Cleves Kristensen, CC BY 2.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 6,
+   "site_name": "Tundavala Gap",
+   "photo": {
+    "id": "site_tundavala",
+    "group": "site",
+    "caption": "The cliffs of Tundavala Gap near Lubango",
+    "file": "site_tundavala.jpg",
+    "thumb": "site_tundavala_thumb.jpg",
+    "commons_title": "File:Tundavala Gap.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Tundavala_Gap.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "date": "2013-09-28 07:48",
+    "commons_description": "The Tundavala Gap canyon in the Serra da Leba mountains of Angola",
+    "width": 1920,
+    "height": 1440,
+    "author": "tim kubacki",
+    "credit_line": "The cliffs of Tundavala Gap near Lubango. Photo: tim kubacki, CC BY 2.0, via Wikimedia Commons"
+   }
+  }
+ ]
+}
