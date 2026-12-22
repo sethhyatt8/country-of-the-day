@@ -1,0 +1,131 @@
+{
+ "note": "One photo per important site, in the order of important_sites. All Wikimedia Commons, free licenses.",
+ "sites": [
+  {
+   "site_no": 1,
+   "site_name": "Iguazú Falls",
+   "photo": {
+    "id": "site_iguazu",
+    "group": "site",
+    "caption": "Aerial view of the Iguazú Falls",
+    "file": "site_iguazu.jpg",
+    "thumb": "site_iguazu_thumb.jpg",
+    "commons_title": "File:Aerial Foz de Iguaçu 26 Nov 2005.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Aerial_Foz_de_Igua%C3%A7u_26_Nov_2005.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2005-11-24 14:39:48",
+    "commons_description": "Aerial view of Foz de Iguaçu, Brazil-Argentina border.",
+    "width": 1500,
+    "height": 925,
+    "author": "Mariordo (Mario Roberto Durán Ortiz)",
+    "credit_line": "Aerial view of the Iguazú Falls. Photo: Mariordo (Mario Roberto Durán Ortiz), CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 2,
+   "site_name": "Quebrada de Humahuaca",
+   "photo": {
+    "id": "site_humahuaca",
+    "group": "site",
+    "caption": "Quebrada de Humahuaca near Tilcara, Jujuy",
+    "file": "site_humahuaca.jpg",
+    "thumb": "site_humahuaca_thumb.jpg",
+    "commons_title": "File:AR378-Quebrada de Humahuaca.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:AR378-Quebrada_de_Humahuaca.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2018-11-15",
+    "commons_description": "Quebrada de Humahuaca near Tilcara, Argentina",
+    "width": 1920,
+    "height": 1280,
+    "author": "Bernard Gagnon",
+    "credit_line": "Quebrada de Humahuaca near Tilcara, Jujuy. Photo: Bernard Gagnon, CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 3,
+   "site_name": "Aconcagua",
+   "photo": {
+    "id": "site_aconcagua",
+    "group": "site",
+    "caption": "Aconcagua seen from a flight between Buenos Aires and Santiago",
+    "file": "site_aconcagua.jpg",
+    "thumb": "site_aconcagua_thumb.jpg",
+    "commons_title": "File:Aconcagua2016.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Aconcagua2016.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2016-12-03 15:51:29",
+    "commons_description": "Aconcagua seen from a commercial flight between Buenos Aires, Argentina, and Santiago de Chile in December 2016. In the background we also see the mountain Mercedario.",
+    "width": 1920,
+    "height": 1060,
+    "author": "Bjørn Christian Tørrissen",
+    "credit_line": "Aconcagua seen from a flight between Buenos Aires and Santiago. Photo: Bjørn Christian Tørrissen, CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 4,
+   "site_name": "Talampaya National Park",
+   "photo": {
+    "id": "site_talampaya",
+    "group": "site",
+    "caption": "Red sandstone cliffs in Talampaya National Park",
+    "file": "site_talampaya.jpg",
+    "thumb": "site_talampaya_thumb.jpg",
+    "commons_title": "File:Talampaya NP.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Talampaya_NP.jpg",
+    "license": "CC BY-SA 2.5",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "date": "",
+    "commons_description": "Talampaya",
+    "width": 1257,
+    "height": 779,
+    "author": "Gino Lucas T.",
+    "credit_line": "Red sandstone cliffs in Talampaya National Park. Photo: Gino Lucas T., CC BY-SA 2.5, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 5,
+   "site_name": "Valdés Peninsula",
+   "photo": {
+    "id": "site_valdes",
+    "group": "site",
+    "caption": "Puerto Pirámides and Golfo Nuevo, Valdés Peninsula",
+    "file": "site_valdes.jpg",
+    "thumb": "site_valdes_thumb.jpg",
+    "commons_title": "File:Puerto Pirámides y Golfo Nuevo.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Puerto_Pir%C3%A1mides_y_Golfo_Nuevo.jpg",
+    "license": "Public domain",
+    "license_url": "",
+    "date": "2005-07-23",
+    "commons_description": "Vista panorámica de Puerto Piramides - http://www.vistasdelvalle.com.ar",
+    "width": 1920,
+    "height": 1440,
+    "author": "No machine-readable author provided. Raulhoracio assumed",
+    "credit_line": "Puerto Pirámides and Golfo Nuevo, Valdés Peninsula. Photo: No machine-readable author provided. Raulhoracio assumed, Public domain, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 6,
+   "site_name": "Perito Moreno Glacier",
+   "photo": {
+    "id": "site_moreno",
+    "group": "site",
+    "caption": "The terminus of the Perito Moreno Glacier, Los Glaciares National Park",
+    "file": "site_moreno.jpg",
+    "thumb": "site_moreno_thumb.jpg",
+    "commons_title": "File:Perito Moreno Glacier 2023.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Perito_Moreno_Glacier_2023.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2023-01-10 18:08:04",
+    "commons_description": "The terminus of the Perito Moreno Glacier, in the Los Glaciares National Park, Argentina.",
+    "width": 1920,
+    "height": 823,
+    "author": "Fernando",
+    "credit_line": "The terminus of the Perito Moreno Glacier, Los Glaciares National Park. Photo: Fernando, CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  }
+ ]
+}

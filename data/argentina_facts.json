@@ -1,0 +1,405 @@
+{
+ "country": "Argentina",
+ "slug": "argentina",
+ "iso_a2": "AR",
+ "iso_a3": "ARG",
+ "prepared": "2026-12-17, ahead-of-time staging for sheet #007 (23 December 2026). Nothing here is estimated or invented; every figure has a source.",
+ "facts": {
+  "capital": {
+   "value": "Buenos Aires",
+   "source": "Wikipedia, Argentina",
+   "source_url": "https://en.wikipedia.org/wiki/Argentina"
+  },
+  "population": {
+   "value": 45851378,
+   "year": 2025,
+   "source": "World Bank, Population, total (SP.POP.TOTL), Argentina, 2025",
+   "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=AR"
+  },
+  "area_km2": {
+   "value": 2780400,
+   "year": 2024,
+   "label": "2,780,400 km²",
+   "source": "World Bank, Surface area (sq. km) (AG.SRF.TOTL.K2), Argentina, 2024",
+   "source_url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=AR"
+  },
+  "official_languages": {
+   "value": [
+    "Spanish"
+   ],
+   "source": "Wikipedia, Argentina infobox: Spanish is the national language and de facto official language",
+   "source_url": "https://en.wikipedia.org/wiki/Argentina"
+  },
+  "provinces": {
+   "count": 24,
+   "label": "23 provinces + Buenos Aires (autonomous city)",
+   "source": "Wikipedia, Provinces of Argentina; boundaries from Natural Earth 1:10m admin-1 (24 units)",
+   "source_url": "https://en.wikipedia.org/wiki/Provinces_of_Argentina"
+  },
+  "highest_point": {
+   "name": "Aconcagua",
+   "elevation_m": 6967,
+   "lat": -32.65305556,
+   "lon": -70.01166667,
+   "note": "In Mendoza Province; the highest mountain outside Asia.",
+   "source": "Wikipedia, Aconcagua",
+   "source_url": "https://en.wikipedia.org/wiki/Aconcagua"
+  },
+  "region": {
+   "value": "South America",
+   "source": "Natural Earth admin-0 (SUBREGION South America)",
+   "source_url": "https://www.naturalearthdata.com/"
+  }
+ },
+ "main_exports": {
+  "year": 2024,
+  "items": [
+   {
+    "name": "Soybean meal",
+    "value_usd": "8.7B"
+   },
+   {
+    "name": "Corn",
+    "value_usd": "7.2B"
+   },
+   {
+    "name": "Soybean oil",
+    "value_usd": "5.8B"
+   },
+   {
+    "name": "Crude petroleum",
+    "value_usd": "5.3B"
+   },
+   {
+    "name": "Delivery trucks",
+    "value_usd": "4.7B"
+   }
+  ],
+  "top_destinations": [
+   {
+    "name": "Brazil",
+    "value_usd": "13.0B"
+   },
+   {
+    "name": "United States",
+    "value_usd": "6.9B"
+   },
+   {
+    "name": "Chile",
+    "value_usd": "6.6B"
+   }
+  ],
+  "source": "Observatory of Economic Complexity (OEC), Argentina profile, 2024 data (HS6 REV. 2017, BACI)",
+  "source_url": "https://oec.world/en/profile/country/arg",
+  "source_short": "OEC"
+ },
+ "major_cities": {
+  "note": "Coordinates and populations from Natural Earth 1:10m populated places (approximate).",
+  "source": "Natural Earth 1:10m Populated Places",
+  "source_url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+  "cities": [
+   {
+    "name": "Buenos Aires",
+    "role": "Capital",
+    "province": "Ciudad de Buenos Aires",
+    "lat": -34.61071459139255,
+    "lon": -58.43251268766426,
+    "pop_max": 12795000
+   },
+   {
+    "name": "Córdoba",
+    "role": "Provincial capital",
+    "province": "Córdoba",
+    "lat": -31.3980122,
+    "lon": -64.1842404,
+    "pop_max": 1452000
+   },
+   {
+    "name": "Rosario",
+    "role": "City",
+    "province": "Santa Fe",
+    "lat": -32.9491837,
+    "lon": -60.6682535,
+    "pop_max": 1203000
+   },
+   {
+    "name": "Mendoza",
+    "role": "Provincial capital",
+    "province": "Mendoza",
+    "lat": -32.8813842,
+    "lon": -68.818557,
+    "pop_max": 893000
+   },
+   {
+    "name": "Tucumán",
+    "role": "Provincial capital",
+    "province": "Tucumán",
+    "lat": -26.8140543,
+    "lon": -65.21857,
+    "pop_max": 830000
+   },
+   {
+    "name": "Mar del Plata",
+    "role": "City",
+    "province": "Buenos Aires",
+    "lat": -38.0000203,
+    "lon": -57.5799844,
+    "pop_max": 555897
+   },
+   {
+    "name": "Salta",
+    "role": "Provincial capital",
+    "province": "Salta",
+    "lat": -24.7833594,
+    "lon": -65.4166378,
+    "pop_max": 512686
+   },
+   {
+    "name": "San Carlos de Bariloche",
+    "role": "City",
+    "province": "Río Negro",
+    "lat": -41.1499573,
+    "lon": -71.2999996,
+    "pop_max": 95394
+   },
+   {
+    "name": "Ushuaia",
+    "role": "Provincial capital",
+    "province": "Tierra del Fuego",
+    "lat": -54.7900032,
+    "lon": -68.3100013,
+    "pop_max": 58028
+   }
+  ]
+ },
+ "important_sites": {
+  "note": "Coordinates from the Wikipedia article for each site (WGS84).",
+  "sites": [
+   {
+    "name": "Iguazú Falls",
+    "kind": "Waterfalls, UNESCO World Heritage Site (1984)",
+    "province": "Misiones",
+    "lat": -25.68666667,
+    "lon": -54.44472222,
+    "blurb": "Waterfalls of the Iguazu River on the border of Misiones Province and Brazil's Paraná state; together they make up the largest waterfall system in the world, and most of the falls are on the Argentine side.",
+    "source_url": "https://en.wikipedia.org/wiki/Iguazu_Falls"
+   },
+   {
+    "name": "Quebrada de Humahuaca",
+    "kind": "UNESCO World Heritage Site (2003)",
+    "province": "Jujuy",
+    "lat": -23.19972222,
+    "lon": -65.34888889,
+    "blurb": "Narrow mountain valley in Jujuy Province, about 155 km long and oriented north–south, which the Río Grande flows through in summer; it has long been a crossroads for trade and culture.",
+    "source_url": "https://en.wikipedia.org/wiki/Quebrada_de_Humahuaca"
+   },
+   {
+    "name": "Aconcagua",
+    "kind": "Highest mountain outside Asia",
+    "province": "Mendoza",
+    "lat": -32.65305556,
+    "lon": -70.01166667,
+    "blurb": "Mountain in the Andes of Mendoza Province, 6,967 m high, the highest mountain outside Asia and one of the Seven Summits; protected within Aconcagua Provincial Park.",
+    "source_url": "https://en.wikipedia.org/wiki/Aconcagua"
+   },
+   {
+    "name": "Talampaya National Park",
+    "kind": "UNESCO World Heritage Site (2000)",
+    "province": "La Rioja",
+    "lat": -29.8,
+    "lon": -67.83333333,
+    "blurb": "National park in the east-centre of La Rioja Province, known for its red sandstone canyons; a provincial reserve from 1975, a national park from 1997 and a World Heritage Site since 2000.",
+    "source_url": "https://en.wikipedia.org/wiki/Talampaya_National_Park"
+   },
+   {
+    "name": "Valdés Peninsula",
+    "kind": "UNESCO World Heritage Site (1999)",
+    "province": "Chubut",
+    "lat": -42.5,
+    "lon": -64.0,
+    "blurb": "Peninsula jutting into the Atlantic Ocean in north-east Chubut Province; an important nature reserve, listed as a UNESCO World Heritage Site in 1999.",
+    "source_url": "https://en.wikipedia.org/wiki/Vald%C3%A9s_Peninsula"
+   },
+   {
+    "name": "Perito Moreno Glacier",
+    "kind": "Glacier, Los Glaciares National Park",
+    "province": "Santa Cruz",
+    "lat": -50.5,
+    "lon": -73.13333333,
+    "blurb": "Glacier in Los Glaciares National Park in south-west Santa Cruz Province, about 250 km² and 30 km long, fed by the Southern Patagonian Ice Field; one of the most important tourist attractions in Argentine Patagonia.",
+    "source_url": "https://en.wikipedia.org/wiki/Perito_Moreno_Glacier"
+   }
+  ]
+ },
+ "flag": {
+  "files": {
+   "current": {
+    "file": "argentina_flag.png",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Argentina.svg"
+   }
+  }
+ },
+ "sheet": {
+  "subtitle": "Seventh alphabetically among UN member states",
+  "admin_plural": "Provinces",
+  "admin_singular": "Province",
+  "sources": "Natural Earth 1:10m (country boundary, provinces, neighbours, cities, rivers; public domain); World Bank 2025 (population) & 2024 (area); OEC 2024 (exports); Wikipedia (capital, language, provinces, highest point, site details and coordinates). Flag & photos: Wikimedia Commons (credit by each photo).",
+  "neighbour_labels": {
+   "Chile": [
+    -71.6,
+    -40.5
+   ],
+   "Bolivia": [
+    -66.3,
+    -21.0
+   ],
+   "Paraguay": [
+    -59.6,
+    -23.3
+   ],
+   "Brazil": [
+    -53.6,
+    -27.0
+   ],
+   "Uruguay": [
+    -55.8,
+    -32.8
+   ]
+  },
+  "label_tweaks": {
+   "Salta": [
+    10,
+    22,
+    "middle",
+    true
+   ],
+   "Jujuy": [
+    -34,
+    -12,
+    "end",
+    true
+   ],
+   "Tucumán": [
+    -34,
+    -6,
+    "end",
+    true
+   ],
+   "Catamarca": [
+    -30,
+    -22,
+    "end",
+    true
+   ],
+   "Santiago del Estero": [
+    44,
+    30,
+    "middle",
+    true
+   ],
+   "La Rioja": [
+    -22,
+    6,
+    "end",
+    true
+   ],
+   "San Juan": [
+    -34,
+    34,
+    "end",
+    true
+   ],
+   "Córdoba": [
+    22,
+    24,
+    "middle",
+    false
+   ],
+   "Santa Fe": [
+    -14,
+    12,
+    "middle",
+    false
+   ],
+   "Entre Ríos": [
+    -4,
+    -8,
+    "middle",
+    false
+   ],
+   "San Luis": [
+    0,
+    6,
+    "middle",
+    false
+   ],
+   "Ciudad de Buenos Aires": [
+    26,
+    16,
+    "start",
+    true
+   ]
+  },
+  "city_tweaks": {
+   "Salta": [
+    9,
+    -6,
+    "start"
+   ],
+   "Tucumán": [
+    9,
+    6,
+    "start"
+   ],
+   "Córdoba": [
+    -9,
+    -8,
+    "end"
+   ],
+   "Mendoza": [
+    9,
+    8,
+    "start"
+   ],
+   "Rosario": [
+    9,
+    4,
+    "start"
+   ],
+   "Buenos Aires": [
+    10,
+    -4,
+    "start"
+   ],
+   "Mar del Plata": [
+    9,
+    4,
+    "start"
+   ],
+   "San Carlos de Bariloche": [
+    9,
+    4,
+    "start"
+   ],
+   "Ushuaia": [
+    9,
+    -6,
+    "start"
+   ]
+  },
+  "site_tweaks": {
+   "Aconcagua": [
+    -4,
+    14
+   ],
+   "Talampaya National Park": [
+    4,
+    26
+   ],
+   "Quebrada de Humahuaca": [
+    8,
+    -10
+   ]
+  }
+ }
+}

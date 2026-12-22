@@ -1,0 +1,22 @@
+{
+ "country": "Argentina",
+ "official_languages": [
+  "Spanish"
+ ],
+ "official_languages_source": "Wikipedia, Argentina",
+ "strip_note": "Country name and “welcome” in the national language — sources in footer.",
+ "sources": "Spanish Wikipedia (country name), English Wiktionary (bienvenido)",
+ "samples": [
+  {
+   "language": "Spanish",
+   "script": "Latin script, left to right",
+   "dir": "ltr",
+   "lang": "es",
+   "country_name": "Argentina",
+   "country_name_source": "Spanish Wikipedia article title, https://es.wikipedia.org/wiki/Argentina",
+   "welcome": "Bienvenido",
+   "welcome_transliteration": "bienvenido",
+   "welcome_source": "English Wiktionary, bienvenido (Spanish): https://en.wiktionary.org/wiki/bienvenido"
+  }
+ ]
+}
