@@ -1,0 +1,131 @@
+{
+ "note": "One photo per important site, in the order of important_sites. All Wikimedia Commons, free licenses.",
+ "sites": [
+  {
+   "site_no": 1,
+   "site_name": "Nelson's Dockyard",
+   "photo": {
+    "id": "site_dockyard",
+    "group": "site",
+    "caption": "Nelson's Dockyard at English Harbour, Antigua",
+    "file": "site_dockyard.jpg",
+    "thumb": "site_dockyard_thumb.jpg",
+    "commons_title": "File:Antigua English Harbour Nelson's Dockyard 2.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Antigua_English_Harbour_Nelson%27s_Dockyard_2.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "date": "2025-03-10 20:47:42",
+    "commons_description": "Antigua: en:Nelson's Dockyard",
+    "width": 1920,
+    "height": 1280,
+    "author": "Dr. Thomas Liptak",
+    "credit_line": "Nelson's Dockyard at English Harbour, Antigua. Photo: Dr. Thomas Liptak, CC BY 4.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 2,
+   "site_name": "Shirley Heights",
+   "photo": {
+    "id": "site_shirley",
+    "group": "site",
+    "caption": "English Harbour and the coast seen from Shirley Heights",
+    "file": "site_shirley.jpg",
+    "thumb": "site_shirley_thumb.jpg",
+    "commons_title": "File:English Harbour.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:English_Harbour.jpg",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "date": "2015-11-03 06:45:11",
+    "commons_description": "View from Shirley Heights, a restored military lookout and gun battery. The reason they chose this location is easily to understand.  A spectacular view over English Harbour and Falmouth Harbour greets your eyes, showing you the scene that is often used as the iconic image of Antigua.",
+    "width": 1920,
+    "height": 1010,
+    "author": "Thank You (23 Millions+) views",
+    "credit_line": "English Harbour and the coast seen from Shirley Heights. Photo: Thank You (23 Millions+) views, CC BY 2.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 3,
+   "site_name": "Devil's Bridge",
+   "photo": {
+    "id": "site_devils",
+    "group": "site",
+    "caption": "Devil's Bridge, a natural rock arch on Antigua's Atlantic coast",
+    "file": "site_devils.jpg",
+    "thumb": "site_devils_thumb.jpg",
+    "commons_title": "File:Devils Bridge, Antigua.JPG",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Devils_Bridge,_Antigua.JPG",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2014-01-01 11:46:03",
+    "commons_description": "Devils Bridge, Antigua",
+    "width": 1920,
+    "height": 1275,
+    "author": "John.honsberger",
+    "credit_line": "Devil's Bridge, a natural rock arch on Antigua's Atlantic coast. Photo: John.honsberger, CC BY-SA 3.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 4,
+   "site_name": "Betty's Hope",
+   "photo": {
+    "id": "site_betty",
+    "group": "site",
+    "caption": "A restored sugar mill at Betty's Hope, Antigua",
+    "file": "site_betty.jpg",
+    "thumb": "site_betty_thumb.jpg",
+    "commons_title": "File:Sugarmill - Betty's Hope.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Sugarmill_-_Betty%27s_Hope.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2023-03-24",
+    "commons_description": "Bettys Hope Sugarmill",
+    "width": 703,
+    "height": 937,
+    "author": "Bijou1995",
+    "credit_line": "A restored sugar mill at Betty's Hope, Antigua. Photo: Bijou1995, CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 5,
+   "site_name": "Barbuda",
+   "photo": {
+    "id": "site_barbuda",
+    "group": "site",
+    "caption": "Barbuda seen from the International Space Station",
+    "file": "site_barbuda.jpg",
+    "thumb": "site_barbuda_thumb.jpg",
+    "commons_title": "File:Barbuda ISS008-E-7945.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Barbuda_ISS008-E-7945.jpg",
+    "license": "Public domain",
+    "license_url": "",
+    "date": "2003-12-13 12:44:59",
+    "commons_description": "Barbuda in Lesser Antilles archipelago, seen from the International Space Station",
+    "width": 1920,
+    "height": 1429,
+    "author": "NASA Johnson Space Center",
+    "credit_line": "Barbuda seen from the International Space Station. Photo: NASA Johnson Space Center, Public domain, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 6,
+   "site_name": "Redonda",
+   "photo": {
+    "id": "site_redonda",
+    "group": "site",
+    "caption": "The rocky island of Redonda seen from the sea",
+    "file": "site_redonda.jpg",
+    "thumb": "site_redonda_thumb.jpg",
+    "commons_title": "File:Redonda by sea 1, 2023.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Redonda_by_sea_1,_2023.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2023-04-04 10:16:37",
+    "commons_description": "Redonda by sea, taken in 2023",
+    "width": 1920,
+    "height": 1280,
+    "author": "Addshore",
+    "credit_line": "The rocky island of Redonda seen from the sea. Photo: Addshore, CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  }
+ ]
+}

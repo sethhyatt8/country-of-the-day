@@ -1,0 +1,208 @@
+{
+  "country": "Antigua and Barbuda",
+  "slug": "antigua-and-barbuda",
+  "iso_a2": "AG",
+  "iso_a3": "ATG",
+  "prepared": "2026-12-17, ahead-of-time staging for sheet #006 (22 December 2026). Nothing here is estimated or invented; every figure has a source.",
+  "facts": {
+    "capital": {
+      "value": "St. John's",
+      "source": "Wikipedia, Antigua and Barbuda",
+      "source_url": "https://en.wikipedia.org/wiki/Antigua_and_Barbuda"
+    },
+    "population": {
+      "value": 94209,
+      "year": 2025,
+      "source": "World Bank, Population, total (SP.POP.TOTL), Antigua and Barbuda, 2025",
+      "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=AG"
+    },
+    "area_km2": {
+      "value": 440,
+      "year": 2024,
+      "label": "440 km²",
+      "source": "World Bank, Surface area (sq. km) (AG.SRF.TOTL.K2), Antigua and Barbuda, 2024 (440.3 km²)",
+      "source_url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=AG"
+    },
+    "official_languages": {
+      "value": [
+        "English"
+      ],
+      "source": "Wikipedia, Antigua and Barbuda infobox (official language by convention)",
+      "source_url": "https://en.wikipedia.org/wiki/Antigua_and_Barbuda"
+    },
+    "provinces": {
+      "count": 8,
+      "label": "6 parishes + 2 dependencies (Barbuda, Redonda)",
+      "source": "Wikipedia, Parishes and dependencies of Antigua and Barbuda; boundaries from Natural Earth 1:10m admin-1 (8 units)",
+      "source_url": "https://en.wikipedia.org/wiki/Parishes_and_dependencies_of_Antigua_and_Barbuda"
+    },
+    "highest_point": {
+      "name": "Boggy Peak",
+      "elevation_m": 402,
+      "lat": 17.04472222,
+      "lon": -61.86111111,
+      "note": "Renamed Mount Obama in 2009; in the Shekerley Mountains, south-west Antigua.",
+      "source": "Wikipedia, Boggy Peak",
+      "source_url": "https://en.wikipedia.org/wiki/Boggy_Peak"
+    },
+    "region": {
+      "value": "Caribbean",
+      "source": "Natural Earth admin-0 (SUBREGION Caribbean)",
+      "source_url": "https://www.naturalearthdata.com/"
+    }
+  },
+  "main_exports": {
+    "year": 2024,
+    "items": [
+      {
+        "name": "Passenger and cargo ships",
+        "value_usd": "116M"
+      },
+      {
+        "name": "Refined petroleum",
+        "value_usd": "28.9M"
+      },
+      {
+        "name": "Tug boats",
+        "value_usd": "22.2M"
+      },
+      {
+        "name": "Paintings",
+        "value_usd": "9.7M"
+      },
+      {
+        "name": "Crustaceans",
+        "value_usd": "5.6M"
+      }
+    ],
+    "top_destinations": [
+      {
+        "name": "Poland",
+        "value_usd": "80.7M"
+      },
+      {
+        "name": "Thailand",
+        "value_usd": "30.6M"
+      },
+      {
+        "name": "Germany",
+        "value_usd": "29.8M"
+      }
+    ],
+    "source": "Observatory of Economic Complexity (OEC), Antigua and Barbuda profile, 2024 data (HS6 REV. 2017, BACI)",
+    "source_url": "https://oec.world/en/profile/country/atg",
+    "source_short": "OEC"
+  },
+  "major_cities": {
+    "note": "Coordinates: St. John's from Natural Earth; others from Wikipedia/Wikidata. Populations: St. John's Natural Earth estimate; others 2011 census figures quoted by Wikipedia.",
+    "source": "Natural Earth, Wikipedia",
+    "cities": [
+      {
+        "name": "St. John's",
+        "role": "Capital",
+        "province": "Saint John",
+        "lat": 17.1180365,
+        "lon": -61.8500338,
+        "pop_max": 35499
+      },
+      {
+        "name": "All Saints",
+        "role": "Village",
+        "province": "Saint John",
+        "lat": 17.06545278,
+        "lon": -61.79011944,
+        "pop_max": 3812
+      },
+      {
+        "name": "Codrington",
+        "role": "Village",
+        "province": "Barbuda",
+        "lat": 17.63333333,
+        "lon": -61.83333333,
+        "pop_max": 796
+      },
+      {
+        "name": "English Harbour",
+        "role": "Town",
+        "province": "Saint Paul",
+        "lat": 17.01219444,
+        "lon": -61.76871111,
+        "pop_max": 570
+      }
+    ]
+  },
+  "important_sites": {
+    "note": "Coordinates from the Wikipedia article for each site (WGS84).",
+    "sites": [
+      {
+        "name": "Nelson's Dockyard",
+        "kind": "UNESCO World Heritage Site (2016)",
+        "province": "Saint Paul",
+        "lat": 17.00833333,
+        "lon": -61.76444444,
+        "blurb": "Georgian-era naval dockyard and marina at English Harbour, built in the early 18th century; the only continuously working Georgian dockyard in the world and part of a UNESCO World Heritage Site.",
+        "source_url": "https://en.wikipedia.org/wiki/Nelson%27s_Dockyard"
+      },
+      {
+        "name": "Shirley Heights",
+        "kind": "Historic military lookout",
+        "province": "Saint Paul",
+        "lat": 17.001,
+        "lon": -61.751,
+        "blurb": "Restored military lookout on the heights above English Harbour, with wide views over the dockyard and the Caribbean Sea.",
+        "source_url": "https://en.wikipedia.org/wiki/Shirley_Heights,_Antigua_and_Barbuda"
+      },
+      {
+        "name": "Devil's Bridge",
+        "kind": "Natural rock arch, national park",
+        "province": "Saint Philip",
+        "lat": 17.10047222,
+        "lon": -61.67838889,
+        "blurb": "Natural limestone arch on the Atlantic coast of eastern Antigua, with blowholes driven by the ocean waves.",
+        "source_url": "https://en.wikipedia.org/wiki/Devil%27s_Bridge_(Antigua_and_Barbuda)"
+      },
+      {
+        "name": "Betty's Hope",
+        "kind": "Historic sugar plantation (1650)",
+        "province": "Saint Peter",
+        "lat": 17.08095,
+        "lon": -61.74569167,
+        "blurb": "Antigua's first large-scale sugar plantation, established in 1650; its twin windmills are a reminder of the island's sugar era.",
+        "source_url": "https://en.wikipedia.org/wiki/Betty%27s_Hope"
+      },
+      {
+        "name": "Barbuda",
+        "kind": "Island dependency",
+        "province": "Barbuda",
+        "lat": 17.64,
+        "lon": -61.81,
+        "blurb": "Flat coral island north of Antigua, with Codrington Lagoon and one of the Caribbean's largest frigatebird colonies; its only village is Codrington.",
+        "source_url": "https://en.wikipedia.org/wiki/Barbuda"
+      },
+      {
+        "name": "Redonda",
+        "kind": "Island dependency",
+        "province": "Redonda",
+        "lat": 16.93833333,
+        "lon": -62.345,
+        "blurb": "Small uninhabited rocky island south-west of Antigua, now a protected nature reserve.",
+        "source_url": "https://en.wikipedia.org/wiki/Redonda"
+      }
+    ]
+  },
+  "flag": {
+    "files": {
+      "current": {
+        "file": "antigua-and-barbuda_flag.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Antigua_and_Barbuda.svg"
+      }
+    }
+  },
+  "sheet": {
+    "subtitle": "Sixth alphabetically among UN member states",
+    "admin_plural": "Parishes & dependencies",
+    "admin_singular": "Parish",
+    "sources": "Natural Earth 1:10m (island outlines, parishes and dependencies, neighbours, St. John's; public domain); World Bank 2025 (population) & 2024 (area); OEC 2024 (exports); Wikipedia/Wikidata (capital, language, divisions, highest point, town and site details and coordinates). Flag & photos: Wikimedia Commons (credit by each photo).",
+    "cities_source": "Natural Earth (St. John's) and the 2011 census via Wikipedia (other towns)"
+  }
+}

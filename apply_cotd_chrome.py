@@ -63,7 +63,9 @@ MAP = r"""<style>
  }
 }
 #mapViewport .mapctl {align-items:flex-end}
-#mapViewport .expandButton {width:auto; padding:0 7px; font:bold 12px Arial}
+.layerBar .expandButton {margin-left:auto; flex:none; width:auto; height:30px; padding:0 10px; font:bold 12px Arial; border-radius:6px; border:1px solid #0B2239; background:rgba(255,252,240,.94); color:#0B2239; box-shadow:0 1px 3px rgba(0,0,0,.3); cursor:pointer}
+.layerBar .expandButton:hover {background:#fff}
+.layerBar .expandButton:focus-visible {outline:2px solid #ffcf72; outline-offset:1px}
 .mapwrap .layerBar {position:static; flex-wrap:wrap; margin-top:4px; padding:3px 8px; gap:0 12px; border-radius:8px; cursor:default}
 @media screen {
  #mapViewport.expanded + .layerBar {
@@ -74,9 +76,6 @@ MAP = r"""<style>
 }
 .layerBar label {flex:none; white-space:nowrap}
 .layerBar label {display:flex; align-items:center; gap:4px; min-height:28px; cursor:pointer}
-@media(max-width:600px){
- #mapViewport.expanded .expandButton {margin-top:6px}
-}
 </style>
 <script>
 (() => {
@@ -169,7 +168,7 @@ MAP = r"""<style>
   const button = document.createElement('button');
   button.type = 'button';
   button.className = 'expandButton';
-  controls.append(button);
+  bar.append(button);
   const root = document.documentElement;
   let native = false;
   function expand(on) {

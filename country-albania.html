@@ -143,6 +143,7 @@ body.sheetonly .cotd-maptap{display:none !important}
 </nav>
 <details id="archiveList" open><summary>Country archive</summary>
 <nav aria-label="Published sheets">
+<a href="country-antigua-and-barbuda.html">#006 · Antigua and Barbuda<small>22 December 2026</small></a>
 <a href="country-angola.html">#005 · Angola<small>21 December 2026</small></a>
 <a href="country-andorra.html">#004 · Andorra<small>20 December 2026</small></a>
 <a href="country-algeria.html">#003 · Algeria<small>19 December 2026</small></a>
@@ -263,7 +264,9 @@ else if (location.hash.startsWith('#photo=')) openPhoto(location.hash.slice(7));
  }
 }
 #mapViewport .mapctl {align-items:flex-end}
-#mapViewport .expandButton {width:auto; padding:0 7px; font:bold 12px Arial}
+.layerBar .expandButton {margin-left:auto; flex:none; width:auto; height:30px; padding:0 10px; font:bold 12px Arial; border-radius:6px; border:1px solid #0B2239; background:rgba(255,252,240,.94); color:#0B2239; box-shadow:0 1px 3px rgba(0,0,0,.3); cursor:pointer}
+.layerBar .expandButton:hover {background:#fff}
+.layerBar .expandButton:focus-visible {outline:2px solid #ffcf72; outline-offset:1px}
 .mapwrap .layerBar {position:static; flex-wrap:wrap; margin-top:4px; padding:3px 8px; gap:0 12px; border-radius:8px; cursor:default}
 @media screen {
  #mapViewport.expanded + .layerBar {
@@ -274,9 +277,6 @@ else if (location.hash.startsWith('#photo=')) openPhoto(location.hash.slice(7));
 }
 .layerBar label {flex:none; white-space:nowrap}
 .layerBar label {display:flex; align-items:center; gap:4px; min-height:28px; cursor:pointer}
-@media(max-width:600px){
- #mapViewport.expanded .expandButton {margin-top:6px}
-}
 </style>
 <script>
 (() => {
@@ -369,7 +369,7 @@ else if (location.hash.startsWith('#photo=')) openPhoto(location.hash.slice(7));
   const button = document.createElement('button');
   button.type = 'button';
   button.className = 'expandButton';
-  controls.append(button);
+  bar.append(button);
   const root = document.documentElement;
   let native = false;
   function expand(on) {
