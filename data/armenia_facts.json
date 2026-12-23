@@ -1,0 +1,367 @@
+{
+ "country": "Armenia",
+ "slug": "armenia",
+ "iso_a2": "AM",
+ "iso_a3": "ARM",
+ "prepared": "2026-12-17, ahead-of-time staging for sheet #008 (24 December 2026). Nothing here is estimated or invented; every figure has a source.",
+ "facts": {
+  "capital": {
+   "value": "Yerevan",
+   "source": "Wikipedia, Armenia",
+   "source_url": "https://en.wikipedia.org/wiki/Armenia"
+  },
+  "population": {
+   "value": 3086600,
+   "year": 2025,
+   "source": "World Bank, Population, total (SP.POP.TOTL), Armenia, 2025",
+   "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=AM"
+  },
+  "area_km2": {
+   "value": 29740,
+   "year": 2024,
+   "label": "29,740 km²",
+   "source": "World Bank, Surface area (sq. km) (AG.SRF.TOTL.K2), Armenia, 2024",
+   "source_url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=AM"
+  },
+  "official_languages": {
+   "value": [
+    "Armenian"
+   ],
+   "source": "Wikipedia, Armenia infobox: Armenian (Constitution of Armenia, Article 20)",
+   "source_url": "https://en.wikipedia.org/wiki/Armenia"
+  },
+  "provinces": {
+   "count": 11,
+   "label": "10 provinces (marzes) + Yerevan (special status city)",
+   "source": "Wikipedia, Provinces of Armenia; boundaries from Natural Earth 1:10m admin-1 (11 units)",
+   "source_url": "https://en.wikipedia.org/wiki/Provinces_of_Armenia"
+  },
+  "highest_point": {
+   "name": "Mount Aragats",
+   "elevation_m": 4090,
+   "lat": 40.53333333,
+   "lon": 44.2,
+   "note": "Highest point in Armenia.",
+   "source": "Wikipedia, Mount Aragats and Armenia",
+   "source_url": "https://en.wikipedia.org/wiki/Mount_Aragats"
+  },
+  "region": {
+   "value": "Western Asia (South Caucasus)",
+   "source": "Wikipedia, Armenia",
+   "source_url": "https://en.wikipedia.org/wiki/Armenia"
+  }
+ },
+ "main_exports": {
+  "year": 2024,
+  "items": [
+   {
+    "name": "Gold",
+    "value_usd": "5.6B"
+   },
+   {
+    "name": "Jewellery",
+    "value_usd": "906M"
+   },
+   {
+    "name": "Telephones",
+    "value_usd": "693M"
+   },
+   {
+    "name": "Copper ore",
+    "value_usd": "624M"
+   },
+   {
+    "name": "Silver",
+    "value_usd": "553M"
+   }
+  ],
+  "top_destinations": [
+   {
+    "name": "United Arab Emirates",
+    "value_usd": "5.3B"
+   },
+   {
+    "name": "Russia",
+    "value_usd": "3.1B"
+   },
+   {
+    "name": "Hong Kong",
+    "value_usd": "1.8B"
+   }
+  ],
+  "source": "Observatory of Economic Complexity (OEC), Armenia profile, 2024 data (HS6 REV. 2017, BACI)",
+  "source_url": "https://oec.world/en/profile/country/arm",
+  "source_short": "OEC"
+ },
+ "major_cities": {
+  "note": "Coordinates from Natural Earth 1:10m populated places (approximate); Kapan coordinates from Wikipedia/Wikidata. Populations are Natural Earth pop_max estimates; Kapan's is the 2011 census figure (43,190) from Wikipedia.",
+  "source": "Natural Earth 1:10m Populated Places; Wikipedia (Kapan)",
+  "source_url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+  "cities": [
+   {
+    "name": "Yerevan",
+    "role": "Capital",
+    "province": "Yerevan",
+    "lat": 40.1830966,
+    "lon": 44.5116055,
+    "pop_max": 1102000
+   },
+   {
+    "name": "Gyumri",
+    "role": "Provincial capital",
+    "province": "Shirak",
+    "lat": 40.789434,
+    "lon": 43.8474939,
+    "pop_max": 148381
+   },
+   {
+    "name": "Vanadzor",
+    "role": "Provincial capital",
+    "province": "Lori",
+    "lat": 40.8127659,
+    "lon": 44.4882816,
+    "pop_max": 101098
+   },
+   {
+    "name": "Gavarr",
+    "role": "Provincial capital",
+    "province": "Gegharkunik",
+    "lat": 40.3588889,
+    "lon": 45.1266667,
+    "pop_max": 21680
+   },
+   {
+    "name": "Artashat",
+    "role": "Provincial capital",
+    "province": "Ararat",
+    "lat": 39.9538889,
+    "lon": 44.5505556,
+    "pop_max": 20562
+   },
+   {
+    "name": "Ashtarak",
+    "role": "Provincial capital",
+    "province": "Aragatsotn",
+    "lat": 40.3016667,
+    "lon": 44.3591667,
+    "pop_max": 18779
+   },
+   {
+    "name": "Ijevan",
+    "role": "Provincial capital",
+    "province": "Tavush",
+    "lat": 40.8755556,
+    "lon": 45.1491667,
+    "pop_max": 14737
+   },
+   {
+    "name": "Yeghegnadzor",
+    "role": "Provincial capital",
+    "province": "Vayots Dzor",
+    "lat": 39.7611111,
+    "lon": 45.3333333,
+    "pop_max": 8200
+   },
+   {
+    "name": "Kapan",
+    "role": "Provincial capital",
+    "province": "Syunik",
+    "lat": 39.20111111,
+    "lon": 46.415,
+    "pop_max": 43190
+   }
+  ]
+ },
+ "important_sites": {
+  "note": "Coordinates from the Wikipedia article for each site (WGS84).",
+  "sites": [
+   {
+    "name": "Garni Temple",
+    "kind": "Greco-Roman temple, 1st century AD",
+    "province": "Kotayk",
+    "lat": 40.112421,
+    "lon": 44.730277,
+    "blurb": "Classical colonnaded structure in the village of Garni, about 30 km east of Yerevan. Built in the Ionic order, it is the best-known symbol of pre-Christian Armenia and the only largely preserved Hellenistic building in the former Soviet Union.",
+    "source_url": "https://en.wikipedia.org/wiki/Garni_Temple"
+   },
+   {
+    "name": "Geghard Monastery",
+    "kind": "Medieval monastery, UNESCO World Heritage Site",
+    "province": "Kotayk",
+    "lat": 40.140425,
+    "lon": 44.818511,
+    "blurb": "Medieval monastery in Kotayk Province, partially carved out of the adjacent mountain and surrounded by cliffs. It is listed as a UNESCO World Heritage Site.",
+    "source_url": "https://en.wikipedia.org/wiki/Geghard"
+   },
+   {
+    "name": "Khor Virap",
+    "kind": "Monastery on the Ararat Plain",
+    "province": "Ararat",
+    "lat": 39.87833333,
+    "lon": 44.57611111,
+    "blurb": "Armenian monastery on the Ararat Plain near the border with Turkey, about 8 km south of Artashat, on the site of ancient Artaxata; famous for its view of Mount Ararat.",
+    "source_url": "https://en.wikipedia.org/wiki/Khor_Virap"
+   },
+   {
+    "name": "Noravank",
+    "kind": "13th-century monastery",
+    "province": "Vayots Dzor",
+    "lat": 39.684061,
+    "lon": 45.232872,
+    "blurb": "13th-century monastery 122 km from Yerevan in a narrow gorge of the Amaghu River near Yeghegnadzor, known for the gorge's tall, sheer, brick-red cliffs and its two-storey church.",
+    "source_url": "https://en.wikipedia.org/wiki/Noravank"
+   },
+   {
+    "name": "Tatev Monastery",
+    "kind": "9th-century monastery",
+    "province": "Syunik",
+    "lat": 39.379367,
+    "lon": 46.250031,
+    "blurb": "9th-century monastery on a large basalt plateau near the village of Tatev in Syunik Province, on the edge of a deep gorge of the Vorotan River.",
+    "source_url": "https://en.wikipedia.org/wiki/Tatev_Monastery"
+   },
+   {
+    "name": "Lake Sevan",
+    "kind": "High-altitude lake",
+    "province": "Gegharkunik",
+    "lat": 40.31666667,
+    "lon": 45.35,
+    "blurb": "The largest body of water in Armenia and the Caucasus, and one of the largest freshwater alpine lakes in Eurasia, at about 1,900 m above sea level. It is the source of the Hrazdan River.",
+    "source_url": "https://en.wikipedia.org/wiki/Lake_Sevan"
+   }
+  ]
+ },
+ "flag": {
+  "files": {
+   "current": {
+    "file": "armenia_flag.png",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Armenia.svg"
+   }
+  }
+ },
+ "sheet": {
+  "subtitle": "Eighth alphabetically among UN member states",
+  "admin_plural": "Provinces",
+  "admin_singular": "Province",
+  "admin_display": {
+   "Erevan": "Yerevan"
+  },
+  "sources": "Natural Earth 1:10m (country boundary, provinces, neighbours, cities, lakes; public domain); rivers from OpenStreetMap river relations (ODbL); World Bank 2025 (population) & 2024 (area); OEC 2024 (exports); Wikipedia (capital, language, provinces, highest point, Kapan, site details and coordinates). Flag & photos: Wikimedia Commons (credit by each photo).",
+  "label_tweaks": {
+   "Yerevan": [
+    -6,
+    -10,
+    "end",
+    true
+   ],
+   "Kotayk": [
+    6,
+    -16,
+    "middle",
+    true
+   ],
+   "Ararat": [
+    30,
+    22,
+    "middle",
+    true
+   ],
+   "Shirak": [
+    -4,
+    8,
+    "middle",
+    false
+   ],
+   "Gegharkunik": [
+    24,
+    24,
+    "middle",
+    true
+   ]
+  },
+  "city_tweaks": {
+   "Ashtarak": [
+    -9,
+    -4,
+    "end"
+   ],
+   "Yerevan": [
+    9,
+    -10,
+    "start"
+   ],
+   "Artashat": [
+    9,
+    10,
+    "start"
+   ],
+   "Gyumri": [
+    9,
+    4,
+    "start"
+   ],
+   "Yeghegnadzor": [
+    9,
+    6,
+    "start"
+   ],
+   "Gavarr": [
+    9,
+    -6,
+    "start"
+   ],
+   "Vanadzor": [
+    -9,
+    -6,
+    "end"
+   ],
+   "Ijevan": [
+    9,
+    4,
+    "start"
+   ],
+   "Kapan": [
+    9,
+    4,
+    "start"
+   ]
+  },
+  "site_tweaks": {
+   "Garni Temple": [
+    -10,
+    10
+   ],
+   "Geghard Monastery": [
+    10,
+    -8
+   ],
+   "Khor Virap": [
+    -12,
+    8
+   ]
+  },
+  "site_leaders": true,
+  "river_label_frac": {
+   "Kasagh": 0.3,
+   "Hrazdan": 0.7
+  },
+  "neighbour_labels": {
+   "Turkey": [
+    42.6,
+    40.2
+   ],
+   "Georgia": [
+    44.6,
+    41.38
+   ],
+   "Azerbaijan": [
+    46.9,
+    40.6
+   ],
+   "Iran": [
+    46.9,
+    38.95
+   ]
+  }
+ }
+}

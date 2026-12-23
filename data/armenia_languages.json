@@ -1,0 +1,20 @@
+{
+ "country": "Armenia",
+ "official_languages": ["Armenian"],
+ "official_languages_source": "Wikipedia, Armenia",
+ "strip_note": "Country name and “welcome” in the official language — sources in footer.",
+ "sources": "Armenian Wikipedia (country name), English Wiktionary ('welcome' translations, Armenian)",
+ "samples": [
+  {
+   "language": "Armenian",
+   "script": "Armenian script, left to right",
+   "dir": "ltr",
+   "lang": "hy",
+   "country_name": "Հայաստան",
+   "country_name_source": "Armenian Wikipedia article title, https://hy.wikipedia.org/wiki/Հայաստան",
+   "welcome": "Բարի գալուստ",
+   "welcome_transliteration": "bari galust",
+   "welcome_source": "English Wiktionary, 'welcome' translations, Armenian: https://en.wiktionary.org/wiki/welcome"
+  }
+ ]
+}

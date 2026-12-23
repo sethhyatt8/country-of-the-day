@@ -1,0 +1,131 @@
+{
+ "note": "One photo per important site, in the order of important_sites. All Wikimedia Commons, free licenses.",
+ "sites": [
+  {
+   "site_no": 1,
+   "site_name": "Garni Temple",
+   "photo": {
+    "id": "site_garni",
+    "group": "site",
+    "caption": "The Garni Temple",
+    "file": "site_garni.jpg",
+    "thumb": "site_garni_thumb.jpg",
+    "commons_title": "File:Garni Temple (front view, 2026).jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Garni_Temple_(front_view,_2026).jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2026-08-26 17:08:32",
+    "commons_description": "This is a photo of a monument in Armenia identified by the ID",
+    "width": 1920,
+    "height": 1397,
+    "author": "Petar Milošević",
+    "credit_line": "The Garni Temple. Photo: Petar Milošević, CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 2,
+   "site_name": "Geghard Monastery",
+   "photo": {
+    "id": "site_geghard",
+    "group": "site",
+    "caption": "Geghard Monastery, carved into the cliffs of the upper Azat valley",
+    "file": "site_geghard.jpg",
+    "thumb": "site_geghard_thumb.jpg",
+    "commons_title": "File:Geghard Monastery, Armenia.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Geghard_Monastery,_Armenia.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "date": "2014-06-19 10:29:57",
+    "commons_description": "Geghard Monastery, the 4th century medieval monastery with 13th century chapel. Geghard, Ayrivank, Azat Valley, Armenia.",
+    "width": 1920,
+    "height": 1276,
+    "author": "Vyacheslav Argenberg",
+    "credit_line": "Geghard Monastery, carved into the cliffs of the upper Azat valley. Photo: Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 3,
+   "site_name": "Khor Virap",
+   "photo": {
+    "id": "site_khorvirap",
+    "group": "site",
+    "caption": "Khor Virap Monastery on the Ararat Plain",
+    "file": "site_khorvirap.jpg",
+    "thumb": "site_khorvirap_thumb.jpg",
+    "commons_title": "File:Khor Virap Monastery, Ararat Plain, Armenia.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Khor_Virap_Monastery,_Ararat_Plain,_Armenia.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "date": "2014-06-21 06:44:53",
+    "commons_description": "Khor Virap Armenian monastery. Ararat Plain, Armenia.",
+    "width": 1920,
+    "height": 1276,
+    "author": "Vyacheslav Argenberg",
+    "credit_line": "Khor Virap Monastery on the Ararat Plain. Photo: Vyacheslav Argenberg, CC BY 4.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 4,
+   "site_name": "Noravank",
+   "photo": {
+    "id": "site_noravank",
+    "group": "site",
+    "caption": "Noravank Monastery beneath the red cliffs of the Amaghu gorge",
+    "file": "site_noravank.jpg",
+    "thumb": "site_noravank_thumb.jpg",
+    "commons_title": "File:Monasterio Noravank, Armenia, 2016-10-01, DD 30.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Monasterio_Noravank,_Armenia,_2016-10-01,_DD_30.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2016-10-01 12:42:39",
+    "commons_description": "Noravank Monastery, Armenia",
+    "width": 1920,
+    "height": 1170,
+    "author": "Diego Delso",
+    "credit_line": "Noravank Monastery beneath the red cliffs of the Amaghu gorge. Photo: Diego Delso, CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 5,
+   "site_name": "Tatev Monastery",
+   "photo": {
+    "id": "site_tatev",
+    "group": "site",
+    "caption": "Tatev Monastery, Syunik",
+    "file": "site_tatev.jpg",
+    "thumb": "site_tatev_thumb.jpg",
+    "commons_title": "File:Tatev Monastery 23-06-2018.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Tatev_Monastery_23-06-2018.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2018-06-23 12:21:48",
+    "commons_description": "This is a photo of a monument in Armenia identified by the ID",
+    "width": 1920,
+    "height": 1294,
+    "author": "Armenak Margarian",
+    "credit_line": "Tatev Monastery, Syunik. Photo: Armenak Margarian, CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 6,
+   "site_name": "Lake Sevan",
+   "photo": {
+    "id": "site_sevan",
+    "group": "site",
+    "caption": "Lake Sevan seen from Sevanavank",
+    "file": "site_sevan.jpg",
+    "thumb": "site_sevan_thumb.jpg",
+    "commons_title": "File:Lake Sevan view from Sevanavank.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Lake_Sevan_view_from_Sevanavank.jpg",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "date": "2023-11-18 14:11:21",
+    "commons_description": "Lake Sevan view from Sevanavank",
+    "width": 1920,
+    "height": 2378,
+    "author": "Dor Shabashewitz",
+    "credit_line": "Lake Sevan seen from Sevanavank. Photo: Dor Shabashewitz, CC BY 4.0, via Wikimedia Commons"
+   }
+  }
+ ]
+}
