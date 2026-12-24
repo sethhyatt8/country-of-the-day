@@ -153,6 +153,8 @@ MAP = r"""<style>
   layer('Provinces/Regions', regions);
   layer('Sites', sites);
   layer('Peaks', peaks);
+  // Country border: dark halo, white core and yellow edge (the generator draws all three).
+  layer('Country border', all('path[stroke="rgba(8,20,35,.92)"],path[stroke="#FFFFFF" i][stroke-width="4.4"],path[stroke="#FFD23F" i]'));
 
   // Follow mapApply without changing its translation, scale or reset logic.
   let lastZoom = 1;
