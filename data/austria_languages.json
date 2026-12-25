@@ -1,0 +1,22 @@
+{
+ "country": "Austria",
+ "official_languages": [
+  "German"
+ ],
+ "official_languages_source": "https://en.wikipedia.org/wiki/Austria",
+ "strip_note": "German nationwide. Croatian, Hungarian and Slovene also have regional official status.",
+ "sources": "Wikipedia and Wiktionary",
+ "samples": [
+  {
+   "language": "German",
+   "script": "Latin script, left to right",
+   "dir": "ltr",
+   "lang": "de",
+   "country_name": "Österreich",
+   "welcome": "Willkommen",
+   "welcome_transliteration": "Willkommen",
+   "country_name_source": "https://en.wikipedia.org/wiki/Austria",
+   "welcome_source": "https://en.wiktionary.org/wiki/willkommen"
+  }
+ ]
+}

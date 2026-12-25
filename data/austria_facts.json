@@ -1,0 +1,754 @@
+{
+ "country": "Austria",
+ "slug": "austria",
+ "iso_a2": "AT",
+ "iso_a3": "AUT",
+ "prepared": "2026-12-17",
+ "facts": {
+  "capital": {
+   "source": "Wikipedia, Austria",
+   "source_url": "https://en.wikipedia.org/wiki/Austria",
+   "value": "Vienna"
+  },
+  "population": {
+   "value": 9206585,
+   "year": 2025,
+   "source": "World Bank SP.POP.TOTL",
+   "source_url": "https://api.worldbank.org/v2/country/AUT/indicator/SP.POP.TOTL?format=json"
+  },
+  "area_km2": {
+   "source": "Wikipedia, Austria",
+   "source_url": "https://en.wikipedia.org/wiki/Austria",
+   "value": 83879,
+   "label": "83,879 km²"
+  },
+  "provinces": {
+   "source": "Wikipedia, States of Austria",
+   "source_url": "https://en.wikipedia.org/wiki/States_of_Austria",
+   "count": 9,
+   "label": "9 federal states"
+  },
+  "region": {
+   "source": "Wikipedia, Austria",
+   "source_url": "https://en.wikipedia.org/wiki/Austria",
+   "value": "Central Europe"
+  },
+  "highest_point": {
+   "source": "Wikipedia, Grossglockner",
+   "source_url": "https://en.wikipedia.org/wiki/Grossglockner",
+   "name": "Grossglockner",
+   "elevation_m": 3798,
+   "lat": 47.0748667,
+   "lon": 12.69525
+  },
+  "official_languages": {
+   "source": "Wikipedia, Austria",
+   "source_url": "https://en.wikipedia.org/wiki/Austria",
+   "value": [
+    "German"
+   ],
+   "details": {
+    "country": "Austria",
+    "official_languages": [
+     "German"
+    ],
+    "official_languages_source": "https://en.wikipedia.org/wiki/Austria",
+    "strip_note": "German nationwide. Croatian, Hungarian and Slovene also have regional official status.",
+    "sources": "Wikipedia and Wiktionary",
+    "samples": [
+     {
+      "language": "German",
+      "script": "Latin script, left to right",
+      "dir": "ltr",
+      "lang": "de",
+      "country_name": "Österreich",
+      "welcome": "Willkommen",
+      "welcome_transliteration": "Willkommen",
+      "country_name_source": "https://en.wikipedia.org/wiki/Austria",
+      "welcome_source": "https://en.wiktionary.org/wiki/willkommen"
+     }
+    ]
+   }
+  }
+ },
+ "main_exports": {
+  "year": 2024,
+  "source": "OEC Austria annual exports 2024",
+  "source_short": "OEC",
+  "source_url": "https://oec.world/en/profile/country/aut",
+  "items": [
+   {
+    "name": "Vaccines & blood products",
+    "value_usd": "10.7B"
+   },
+   {
+    "name": "Cars",
+    "value_usd": "8.44B"
+   },
+   {
+    "name": "Packaged medicines",
+    "value_usd": "8.23B"
+   },
+   {
+    "name": "Vehicle parts",
+    "value_usd": "5.42B"
+   },
+   {
+    "name": "Electricity",
+    "value_usd": "3.45B"
+   }
+  ],
+  "top_destinations": [
+   {
+    "name": "Germany",
+    "value_usd": "55.2B"
+   },
+   {
+    "name": "United States",
+    "value_usd": "17.5B"
+   },
+   {
+    "name": "Italy",
+    "value_usd": "12.7B"
+   }
+  ]
+ },
+ "major_cities": {
+  "source": "Natural Earth 10m populated places, pop_max estimates",
+  "source_url": "https://www.naturalearthdata.com/",
+  "cities": [
+   {
+    "name": "Vienna",
+    "role": "Capital",
+    "province": "Wien",
+    "lat": 48.202,
+    "lon": 16.3647,
+    "pop_max": 2400000
+   },
+   {
+    "name": "Linz",
+    "role": "State capital",
+    "province": "Oberösterreich",
+    "lat": 48.3192,
+    "lon": 14.2888,
+    "pop_max": 349161
+   },
+   {
+    "name": "Graz",
+    "role": "State capital",
+    "province": "Steiermark",
+    "lat": 47.0778,
+    "lon": 15.41,
+    "pop_max": 263234
+   },
+   {
+    "name": "Salzburg",
+    "role": "State capital",
+    "province": "Salzburg",
+    "lat": 47.8105,
+    "lon": 13.04,
+    "pop_max": 206279
+   },
+   {
+    "name": "Innsbruck",
+    "role": "State capital",
+    "province": "Tirol",
+    "lat": 47.2804,
+    "lon": 11.41,
+    "pop_max": 155214
+   },
+   {
+    "name": "Klagenfurt",
+    "role": "State capital",
+    "province": "Kärnten",
+    "lat": 46.6203,
+    "lon": 14.31,
+    "pop_max": 90610
+   },
+   {
+    "name": "Bregenz",
+    "role": "State capital",
+    "province": "Vorarlberg",
+    "lat": 47.5167,
+    "lon": 9.7667,
+    "pop_max": 26928
+   },
+   {
+    "name": "Eisenstadt",
+    "role": "State capital",
+    "province": "Burgenland",
+    "lat": 47.8333,
+    "lon": 16.5333,
+    "pop_max": 13165
+   }
+  ]
+ },
+ "important_sites": {
+  "sites": [
+   {
+    "source": "Wikipedia, Schönbrunn Palace",
+    "source_url": "https://en.wikipedia.org/wiki/Schönbrunn_Palace",
+    "name": "Schönbrunn Palace",
+    "kind": "Imperial palace",
+    "province": "Vienna",
+    "blurb": "The Habsburg rulers spent summers at this palace in Vienna’s Hietzing district. Its gardens climb a hillside to the Gloriette.",
+    "lat": 48.184516,
+    "lon": 16.311865
+   },
+   {
+    "source": "Wikipedia, Melk Abbey",
+    "source_url": "https://en.wikipedia.org/wiki/Melk_Abbey",
+    "name": "Melk Abbey",
+    "kind": "Benedictine abbey",
+    "province": "Lower Austria",
+    "blurb": "The abbey stands on a rock above the Danube. Its Baroque complex includes a library with a painted ceiling.",
+    "lat": 48.22806,
+    "lon": 15.33389
+   },
+   {
+    "source": "Wikipedia, Hallstatt",
+    "source_url": "https://en.wikipedia.org/wiki/Hallstatt",
+    "name": "Hallstatt",
+    "kind": "Lakeside village",
+    "province": "Upper Austria",
+    "blurb": "Hallstatt sits between the mountains and Lake Hallstatt. Salt mining here dates back to prehistoric times.",
+    "lat": 47.562,
+    "lon": 13.649
+   },
+   {
+    "source": "Wikipedia, Hohensalzburg Fortress",
+    "source_url": "https://en.wikipedia.org/wiki/Hohensalzburg_Fortress",
+    "name": "Hohensalzburg Fortress",
+    "kind": "Hilltop fortress",
+    "province": "Salzburg",
+    "blurb": "The fortress overlooks Salzburg from the Festungsberg. Salzburg’s prince-archbishops expanded it over several centuries.",
+    "lat": 47.795,
+    "lon": 13.04722
+   },
+   {
+    "source": "Wikipedia, Grossglockner",
+    "source_url": "https://en.wikipedia.org/wiki/Grossglockner",
+    "name": "Grossglockner",
+    "kind": "Alpine summit",
+    "province": "Tyrol and Carinthia",
+    "blurb": "Austria’s highest summit rises in the Hohe Tauern range. The Pasterze glacier lies below it.",
+    "lat": 47.0748667,
+    "lon": 12.69525
+   },
+   {
+    "source": "Wikimedia Commons, Kalte Rinne Viaduct",
+    "source_url": "https://commons.wikimedia.org/wiki/Category:Kalte_Rinne_Viaduct",
+    "name": "Semmering Railway",
+    "kind": "Mountain railway",
+    "province": "Lower Austria",
+    "blurb": "At Breitenstein, trains cross the Kalte Rinne ravine on two tiers of stone arches. The viaduct spans 182 metres.",
+    "lat": 47.65725,
+    "lon": 15.80565
+   }
+  ]
+ },
+ "flag": {
+  "files": {
+   "current": {
+    "file": "austria_flag.png",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Austria.svg"
+   }
+  }
+ },
+ "sheet": {
+  "subtitle": "Tenth alphabetically among UN member states",
+  "admin_plural": "Federal states",
+  "admin_singular": "State",
+  "viewport": [
+   8.8,
+   17.9,
+   49.46,
+   45.94
+  ],
+  "sources": "Natural Earth 1:10m (boundaries, cities, rivers, lakes) · Salzach © OpenStreetMap contributors (ODbL) · World Bank 2025 (population) · OEC 2024 (exports) · Wikipedia (area, language, geography, sites) · Wikimedia Commons (flag and photos).",
+  "river_display": {
+   "Donau": "Danube",
+   "Drau": "Drava"
+  },
+  "site_tweaks": {
+   "Grossglockner": [
+    0,
+    -18
+   ],
+   "Schönbrunn Palace": [
+    -14,
+    10
+   ],
+   "Hohensalzburg Fortress": [
+    -16,
+    5
+   ]
+  },
+  "neighbour_labels": {
+   "Germany": [
+    11.4,
+    48.45
+   ],
+   "Czechia": [
+    14.5,
+    49.2
+   ],
+   "Hungary": [
+    17.08,
+    47.1
+   ],
+   "Italy": [
+    11.65,
+    46.35
+   ],
+   "Slovenia": [
+    15.5,
+    46.16
+   ],
+   "Slovakia": [
+    17.33,
+    48.72
+   ],
+   "Switzerland": [
+    9.68,
+    46.54
+   ]
+  },
+  "label_tweaks": {
+   "Niederösterreich": [
+    0,
+    -51,
+    "middle",
+    false
+   ],
+   "Oberösterreich": [
+    -14,
+    15,
+    "middle",
+    false
+   ],
+   "Vorarlberg": [
+    25,
+    22,
+    "middle",
+    true
+   ],
+   "Tirol": [
+    -24,
+    -32,
+    "middle",
+    false
+   ],
+   "Salzburg": [
+    -25,
+    -5,
+    "middle",
+    false
+   ],
+   "Wien": [
+    -28,
+    -30,
+    "middle",
+    true
+   ],
+   "Kärnten": [
+    -8,
+    -8,
+    "middle",
+    false
+   ],
+   "Steiermark": [
+    -7,
+    -13,
+    "middle",
+    false
+   ]
+  },
+  "peak_label_tweak": [
+   -4,
+   21,
+   "end"
+  ],
+  "city_tweaks": {
+   "Klagenfurt": [
+    -10,
+    18,
+    "end"
+   ],
+   "Vienna": [
+    12,
+    5,
+    "start"
+   ],
+   "Innsbruck": [
+    -8,
+    -9,
+    "end"
+   ],
+   "Linz": [
+    -9,
+    -8,
+    "end"
+   ]
+  },
+  "river_no_label": [
+   "Morava",
+   "Rhein",
+   "Adige"
+  ]
+ },
+ "photo_sources": [
+  {
+   "commons_title": "File:Großglockner from behind the glass panorama tower.JPG",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fglockner_from_behind_the_glass_panorama_tower.JPG",
+   "author": "Michieliosios",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-08-02 13:48:24",
+   "commons_description": "Großglockner from behind the glass panorama tower",
+   "width": 1280,
+   "height": 720,
+   "id": "Grossglockner",
+   "group": "beauty",
+   "caption": "Grossglockner",
+   "file": "Grossglockner.jpg",
+   "thumb": "Grossglockner_thumb.jpg",
+   "credit_line": "Michieliosios · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Hallstatt - Zentrum .JPG",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Hallstatt_-_Zentrum_.JPG",
+   "author": "C.Stadler/Bwag",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-06-30",
+   "commons_description": "Northeast view of Hallstatt, Upper Austria.",
+   "width": 1280,
+   "height": 883,
+   "id": "Hallstatt",
+   "group": "beauty",
+   "caption": "Hallstatt",
+   "file": "Hallstatt.jpg",
+   "thumb": "Hallstatt_thumb.jpg",
+   "credit_line": "C.Stadler/Bwag · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Stift Melk, Westansicht.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Stift_Melk,_Westansicht.jpg",
+   "author": "Thomas Ledl",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-10-14 13:28:29",
+   "commons_description": "Stift Melk, Ansicht von Westen von der Bundesstraße 1, bzw. dem Melk-Fluss",
+   "width": 1280,
+   "height": 853,
+   "id": "Melk_Abbey",
+   "group": "beauty",
+   "caption": "Melk Abbey",
+   "file": "Melk_Abbey.jpg",
+   "thumb": "Melk_Abbey_thumb.jpg",
+   "credit_line": "Thomas Ledl · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Salzburg - Festung Hohensalzburg.JPG",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Salzburg_-_Festung_Hohensalzburg.JPG",
+   "author": "C.Stadler/Bwag",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-10-30",
+   "commons_description": "South view of Hohensalzburg Fortress.",
+   "width": 1280,
+   "height": 854,
+   "id": "Hohensalzburg_Fortress",
+   "group": "beauty",
+   "caption": "Hohensalzburg Fortress",
+   "file": "Hohensalzburg_Fortress.jpg",
+   "thumb": "Hohensalzburg_Fortress_thumb.jpg",
+   "credit_line": "C.Stadler/Bwag · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Street sign Streichergasse, Vienna, 2018.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Street_sign_Streichergasse,_Vienna,_2018.jpg",
+   "author": "Eva Maria Mandl",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-05-12 10:47:43",
+   "commons_description": "Street sign Streichergasse (named after the piano maker en:Johann Baptist Streicher), attached to the residential building Ungargasse 58/Streichergasse 1, 1030 Vienna",
+   "width": 1280,
+   "height": 979,
+   "id": "sign",
+   "group": "sign",
+   "caption": "Streichergasse, Vienna",
+   "file": "sign.jpg",
+   "thumb": "sign_thumb.jpg",
+   "credit_line": "Eva Maria Mandl · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Wien - Neue Donau.JPG",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Wien_-_Neue_Donau.JPG",
+   "author": "C.Stadler/Bwag",
+   "license": "CC BY-SA 3.0 at",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0/at/deed.en",
+   "date": "2012-08-12",
+   "commons_description": "Blick vom DC Tower über Wien in Richtung Nordwest. Von Links nach Rechts: Donau, Donauinsel, Neue Donau und die Donauufer Autobahn im Bereich zwischen Kaisermühlen und Floridsdorf. Im Bildzentrum der Millennium Tower und davor die Brigittenauer Brücke.",
+   "width": 1280,
+   "height": 854,
+   "id": "Vienna",
+   "group": "city:Vienna",
+   "caption": "Vienna",
+   "file": "Vienna.jpg",
+   "thumb": "Vienna_thumb.jpg",
+   "credit_line": "C.Stadler/Bwag · CC BY-SA 3.0 at · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Linz Blick von Freinbergstrasse 32-2 (cropped).jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Linz_Blick_von_Freinbergstrasse_32-2_(cropped).jpg",
+   "author": "Radler59 (talk)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-08-29",
+   "commons_description": "Blick vom Standort Kollegium Aloisianum, Freinbergstraße 32 auf Linz",
+   "width": 1280,
+   "height": 657,
+   "id": "Linz",
+   "group": "city:Linz",
+   "caption": "Linz",
+   "file": "Linz.jpg",
+   "thumb": "Linz_thumb.jpg",
+   "credit_line": "Radler59 (talk) · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Graz (35932179023).jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Graz_(35932179023).jpg",
+   "author": "Nick Savchenko from Kiev, Ukraine",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2017-08-15 14:42",
+   "commons_description": "Graz",
+   "width": 1280,
+   "height": 854,
+   "id": "Graz",
+   "group": "city:Graz",
+   "caption": "Graz",
+   "file": "Graz.jpg",
+   "thumb": "Graz_thumb.jpg",
+   "credit_line": "Nick Savchenko from Kiev, Ukraine · CC BY-SA 2.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Salzburg (48489551981).jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Salzburg_(48489551981).jpg",
+   "author": "Jorge Franganillo",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "2019-05-18 20:13",
+   "commons_description": "Salzburg (Austria)",
+   "width": 1280,
+   "height": 853,
+   "id": "Salzburg",
+   "group": "city:Salzburg",
+   "caption": "Salzburg",
+   "file": "Salzburg.jpg",
+   "thumb": "Salzburg_thumb.jpg",
+   "credit_line": "Jorge Franganillo · CC BY 2.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Panorama insbruck4.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Panorama_insbruck4.jpg",
+   "author": "Pahu",
+   "license": "CC BY-SA 3.0",
+   "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "date": "2005-08",
+   "commons_description": "Panorama Innsbruck Austria vom Rathaus Turm",
+   "width": 1280,
+   "height": 309,
+   "id": "Innsbruck",
+   "group": "city:Innsbruck",
+   "caption": "Innsbruck",
+   "file": "Innsbruck.jpg",
+   "thumb": "Innsbruck_thumb.jpg",
+   "credit_line": "Pahu · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Klagenfurt Villacher Vorstadt Kreuzbergl-Stadtblick 20102015 8306.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Klagenfurt_Villacher_Vorstadt_Kreuzbergl-Stadtblick_20102015_8306.jpg",
+   "author": "Johann Jaritz",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-10-20",
+   "commons_description": "View of Klagenfurt from Kreuzbergl, 8th district \"Villacher Vorstadt\", statutary city Klagenfurt on the Lake Woerth, Carinthia, Austria, EU",
+   "width": 1280,
+   "height": 854,
+   "id": "Klagenfurt",
+   "group": "city:Klagenfurt",
+   "caption": "Klagenfurt",
+   "file": "Klagenfurt.jpg",
+   "thumb": "Klagenfurt_thumb.jpg",
+   "credit_line": "Johann Jaritz · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Bregenz am Morgen vom Seibel, Böhringer.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Bregenz_am_Morgen_vom_Seibel,_B%C3%B6hringer.jpg",
+   "author": "Böhringer Friedrich",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-11-23",
+   "commons_description": "Bregenz seen from Gasthaus Seibel",
+   "width": 1280,
+   "height": 647,
+   "id": "Bregenz",
+   "group": "city:Bregenz",
+   "caption": "Bregenz",
+   "file": "Bregenz.jpg",
+   "thumb": "Bregenz_thumb.jpg",
+   "credit_line": "Böhringer Friedrich · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Kismarton légifotó3.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Kismarton_l%C3%A9gifot%C3%B33.jpg",
+   "author": "Civertan",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "",
+   "commons_description": "Aerial view of Eisenstadt, Burgenland (Austria).",
+   "width": 480,
+   "height": 322,
+   "id": "Eisenstadt",
+   "group": "city:Eisenstadt",
+   "caption": "Eisenstadt",
+   "file": "Eisenstadt.jpg",
+   "thumb": "Eisenstadt_thumb.jpg",
+   "credit_line": "Civertan · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+   "site_no": 1,
+   "site_name": "Schönbrunn Palace",
+   "photo": {
+    "commons_title": "File:Wien - Schloss Schönbrunn.JPG",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Wien_-_Schloss_Sch%C3%B6nbrunn.JPG",
+    "author": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2022-07-03",
+    "commons_description": "South view of the Schönbrunn Palace and park.",
+    "width": 1280,
+    "height": 874,
+    "id": "Schönbrunn_Palace",
+    "group": "site",
+    "caption": "Schönbrunn Palace",
+    "file": "Schönbrunn_Palace.jpg",
+    "thumb": "Schönbrunn_Palace_thumb.jpg",
+    "credit_line": "C.Stadler/Bwag · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 2,
+   "site_name": "Melk Abbey",
+   "photo": {
+    "commons_title": "File:Stift Melk, Westansicht.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Stift_Melk,_Westansicht.jpg",
+    "author": "Thomas Ledl",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2017-10-14 13:28:29",
+    "commons_description": "Stift Melk, Ansicht von Westen von der Bundesstraße 1, bzw. dem Melk-Fluss",
+    "width": 1280,
+    "height": 853,
+    "id": "Melk_Abbey",
+    "group": "site",
+    "caption": "Melk Abbey",
+    "file": "Melk_Abbey.jpg",
+    "thumb": "Melk_Abbey_thumb.jpg",
+    "credit_line": "Thomas Ledl · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 3,
+   "site_name": "Hallstatt",
+   "photo": {
+    "commons_title": "File:Hallstatt - Zentrum .JPG",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Hallstatt_-_Zentrum_.JPG",
+    "author": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2019-06-30",
+    "commons_description": "Northeast view of Hallstatt, Upper Austria.",
+    "width": 1280,
+    "height": 883,
+    "id": "Hallstatt",
+    "group": "site",
+    "caption": "Hallstatt",
+    "file": "Hallstatt.jpg",
+    "thumb": "Hallstatt_thumb.jpg",
+    "credit_line": "C.Stadler/Bwag · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 4,
+   "site_name": "Hohensalzburg Fortress",
+   "photo": {
+    "commons_title": "File:Salzburg - Festung Hohensalzburg.JPG",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Salzburg_-_Festung_Hohensalzburg.JPG",
+    "author": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2022-10-30",
+    "commons_description": "South view of Hohensalzburg Fortress.",
+    "width": 1280,
+    "height": 854,
+    "id": "Hohensalzburg_Fortress",
+    "group": "site",
+    "caption": "Hohensalzburg Fortress",
+    "file": "Hohensalzburg_Fortress.jpg",
+    "thumb": "Hohensalzburg_Fortress_thumb.jpg",
+    "credit_line": "C.Stadler/Bwag · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 5,
+   "site_name": "Grossglockner",
+   "photo": {
+    "commons_title": "File:Großglockner from behind the glass panorama tower.JPG",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fglockner_from_behind_the_glass_panorama_tower.JPG",
+    "author": "Michieliosios",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2013-08-02 13:48:24",
+    "commons_description": "Großglockner from behind the glass panorama tower",
+    "width": 1280,
+    "height": 720,
+    "id": "Grossglockner",
+    "group": "site",
+    "caption": "Grossglockner",
+    "file": "Grossglockner.jpg",
+    "thumb": "Grossglockner_thumb.jpg",
+    "credit_line": "Michieliosios · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 6,
+   "site_name": "Semmering Railway",
+   "photo": {
+    "commons_title": "File:Breitenstein - Semmeringbahn, Viadukt Kalte Rinne.JPG",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Breitenstein_-_Semmeringbahn,_Viadukt_Kalte_Rinne.JPG",
+    "author": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2021-10-24",
+    "commons_description": "A Railjet crosses the Kalte Rinne viaduct in Breitenstein.",
+    "width": 1280,
+    "height": 712,
+    "id": "Semmering_Railway",
+    "group": "site",
+    "caption": "Semmering Railway",
+    "file": "Semmering_Railway.jpg",
+    "thumb": "Semmering_Railway_thumb.jpg",
+    "credit_line": "C.Stadler/Bwag · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  }
+ ],
+ "geography": [
+  "https://www.naturalearthdata.com/",
+  "https://cloudless.eox.at/",
+  "https://www.openstreetmap.org/relation/408582"
+ ]
+}

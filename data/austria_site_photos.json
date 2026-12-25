@@ -1,0 +1,131 @@
+{
+ "note": "Wikimedia Commons",
+ "sites": [
+  {
+   "site_no": 1,
+   "site_name": "Schönbrunn Palace",
+   "photo": {
+    "commons_title": "File:Wien - Schloss Schönbrunn.JPG",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Wien_-_Schloss_Sch%C3%B6nbrunn.JPG",
+    "author": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2022-07-03",
+    "commons_description": "South view of the Schönbrunn Palace and park.",
+    "width": 1280,
+    "height": 874,
+    "id": "Schönbrunn_Palace",
+    "group": "site",
+    "caption": "Schönbrunn Palace",
+    "file": "Schönbrunn_Palace.jpg",
+    "thumb": "Schönbrunn_Palace_thumb.jpg",
+    "credit_line": "C.Stadler/Bwag · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 2,
+   "site_name": "Melk Abbey",
+   "photo": {
+    "commons_title": "File:Stift Melk, Westansicht.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Stift_Melk,_Westansicht.jpg",
+    "author": "Thomas Ledl",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2017-10-14 13:28:29",
+    "commons_description": "Stift Melk, Ansicht von Westen von der Bundesstraße 1, bzw. dem Melk-Fluss",
+    "width": 1280,
+    "height": 853,
+    "id": "Melk_Abbey",
+    "group": "site",
+    "caption": "Melk Abbey",
+    "file": "Melk_Abbey.jpg",
+    "thumb": "Melk_Abbey_thumb.jpg",
+    "credit_line": "Thomas Ledl · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 3,
+   "site_name": "Hallstatt",
+   "photo": {
+    "commons_title": "File:Hallstatt - Zentrum .JPG",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Hallstatt_-_Zentrum_.JPG",
+    "author": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2019-06-30",
+    "commons_description": "Northeast view of Hallstatt, Upper Austria.",
+    "width": 1280,
+    "height": 883,
+    "id": "Hallstatt",
+    "group": "site",
+    "caption": "Hallstatt",
+    "file": "Hallstatt.jpg",
+    "thumb": "Hallstatt_thumb.jpg",
+    "credit_line": "C.Stadler/Bwag · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 4,
+   "site_name": "Hohensalzburg Fortress",
+   "photo": {
+    "commons_title": "File:Salzburg - Festung Hohensalzburg.JPG",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Salzburg_-_Festung_Hohensalzburg.JPG",
+    "author": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2022-10-30",
+    "commons_description": "South view of Hohensalzburg Fortress.",
+    "width": 1280,
+    "height": 854,
+    "id": "Hohensalzburg_Fortress",
+    "group": "site",
+    "caption": "Hohensalzburg Fortress",
+    "file": "Hohensalzburg_Fortress.jpg",
+    "thumb": "Hohensalzburg_Fortress_thumb.jpg",
+    "credit_line": "C.Stadler/Bwag · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 5,
+   "site_name": "Grossglockner",
+   "photo": {
+    "commons_title": "File:Großglockner from behind the glass panorama tower.JPG",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Gro%C3%9Fglockner_from_behind_the_glass_panorama_tower.JPG",
+    "author": "Michieliosios",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2013-08-02 13:48:24",
+    "commons_description": "Großglockner from behind the glass panorama tower",
+    "width": 1280,
+    "height": 720,
+    "id": "Grossglockner",
+    "group": "site",
+    "caption": "Grossglockner",
+    "file": "Grossglockner.jpg",
+    "thumb": "Grossglockner_thumb.jpg",
+    "credit_line": "Michieliosios · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 6,
+   "site_name": "Semmering Railway",
+   "photo": {
+    "commons_title": "File:Breitenstein - Semmeringbahn, Viadukt Kalte Rinne.JPG",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Breitenstein_-_Semmeringbahn,_Viadukt_Kalte_Rinne.JPG",
+    "author": "C.Stadler/Bwag",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2021-10-24",
+    "commons_description": "A Railjet crosses the Kalte Rinne viaduct in Breitenstein.",
+    "width": 1280,
+    "height": 712,
+    "id": "Semmering_Railway",
+    "group": "site",
+    "caption": "Semmering Railway",
+    "file": "Semmering_Railway.jpg",
+    "thumb": "Semmering_Railway_thumb.jpg",
+    "credit_line": "C.Stadler/Bwag · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  }
+ ]
+}
