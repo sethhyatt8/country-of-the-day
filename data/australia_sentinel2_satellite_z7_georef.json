@@ -1,0 +1,14 @@
+{
+  "description": "Sentinel-2 cloudless 2024 by EOX (EOxCloudless https://cloudless.eox.at, contains modified Copernicus Sentinel data 2024), CC BY 4.0. Natural-color satellite imagery, no labels or borders.",
+  "source": "https://tiles.maps.eox.at/wms GetMap, layer s2cloudless-2024, EPSG:4326",
+  "license": "Creative Commons Attribution 4.0 International (CC BY 4.0), https://creativecommons.org/licenses/by/4.0/",
+  "attribution": "EOxCloudless https://cloudless.eox.at by EOX IT Services GmbH (Contains modified Copernicus Sentinel data 2024)",
+  "crs": "EPSG:4326 (lon/lat, equirectangular pixels)",
+  "width": 6200,
+  "height": 3224,
+  "west": 94.5,
+  "north": -6.3,
+  "pixel_size_deg": 0.0125,
+  "east": 172.0,
+  "south": -46.599999999999994
+}

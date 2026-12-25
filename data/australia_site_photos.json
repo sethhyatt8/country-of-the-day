@@ -1,0 +1,131 @@
+{
+ "note": "One photo per important site, in the order of important_sites. All Wikimedia Commons, free licenses.",
+ "sites": [
+  {
+   "site_no": 1,
+   "site_name": "Uluru",
+   "photo": {
+    "id": "site_uluru",
+    "group": "site",
+    "caption": "Uluru (Ayers Rock), Northern Territory",
+    "file": "site_uluru.jpg",
+    "thumb": "site_uluru_thumb.jpg",
+    "commons_title": "File:Petermann Ranges (AU), Uluru-Kata Tjuta National Park, Uluru -- 2019 -- 3688.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Petermann_Ranges_(AU),_Uluru-Kata_Tjuta_National_Park,_Uluru_--_2019_--_3688.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "Taken on 28 October 2019, 18:30",
+    "commons_description": "Uluru (Ayers Rock) in Uluṟu-Kata Tjuṯa National Park at sunset, Petermann Ranges, Northern Territory, AustraliaThe photograph was taken at the Uluru Coach Sunset Viewing Area.",
+    "width": 1920,
+    "height": 1280,
+    "author": "Dietmar Rabich",
+    "credit_line": "Uluru (Ayers Rock), Northern Territory. Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 2,
+   "site_name": "Sydney Opera House",
+   "photo": {
+    "id": "site_opera",
+    "group": "site",
+    "caption": "The Sydney Opera House and Harbour Bridge at dusk",
+    "file": "site_opera.jpg",
+    "thumb": "site_opera_thumb.jpg",
+    "commons_title": "File:Sydney Opera House and Harbour Bridge Dusk (2) 2019-06-21.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Sydney_Opera_House_and_Harbour_Bridge_Dusk_(2)_2019-06-21.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2019-06-21 17:34",
+    "commons_description": "Jørn Utzon's Sydney Opera House, and the Harbour Bridge, two of Sydney's most famous landmarks, taken at late dusk. The Sydney Opera House is one of the most iconic buildings built in the 20th century (1973) and is UNESCO's world heritage.",
+    "width": 1920,
+    "height": 960,
+    "author": "Benh LIEU SONG (Flickr)",
+    "credit_line": "The Sydney Opera House and Harbour Bridge at dusk. Photo: Benh LIEU SONG (Flickr), CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 3,
+   "site_name": "Great Barrier Reef",
+   "photo": {
+    "id": "site_reef",
+    "group": "site",
+    "caption": "Aerial view of the Great Barrier Reef, Queensland",
+    "file": "site_reef.jpg",
+    "thumb": "site_reef_thumb.jpg",
+    "commons_title": "File:Aerial View of Great Barrier Reef (Ank Kumar) 01.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Aerial_View_of_Great_Barrier_Reef_(Ank_Kumar)_01.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2016-10-10 11:37:10",
+    "commons_description": "Aerial View of Great Barrier Reef",
+    "width": 1920,
+    "height": 1280,
+    "author": "Ank Kumar",
+    "credit_line": "Aerial view of the Great Barrier Reef, Queensland. Photo: Ank Kumar, CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 4,
+   "site_name": "Three Sisters, Blue Mountains",
+   "photo": {
+    "id": "site_threesisters",
+    "group": "site",
+    "caption": "The Three Sisters, Blue Mountains National Park, New South Wales",
+    "file": "site_threesisters.jpg",
+    "thumb": "site_threesisters_thumb.jpg",
+    "commons_title": "File:Blue Mountains National Park (AU), Three Sisters -- 2019 -- 2009.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Blue_Mountains_National_Park_(AU),_Three_Sisters_--_2019_--_2009.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "Taken on 22 October 2019, 17:28",
+    "commons_description": "Three Sisters, Blue Mountains National Park, New South Wales, AustraliaThe Blue Mountains National Park is located west of Sydney and is one of Australia’s most famous natural areas. Its history is closely linked to Aboriginal culture, particularly that of the Gundungurra and Darug peoples, who have inhabited the area for tens of thousands of years and have a spiritual connection to the landscape.",
+    "width": 1920,
+    "height": 1280,
+    "author": "Dietmar Rabich",
+    "credit_line": "The Three Sisters, Blue Mountains National Park, New South Wales. Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 5,
+   "site_name": "Twelve Apostles",
+   "photo": {
+    "id": "site_apostles",
+    "group": "site",
+    "caption": "The Twelve Apostles, Port Campbell National Park, Victoria",
+    "file": "site_apostles.jpg",
+    "thumb": "site_apostles_thumb.jpg",
+    "commons_title": "File:Princetown (AU), Port Campbell National Park, Twelve Apostles -- 2019 -- 1020.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Princetown_(AU),_Port_Campbell_National_Park,_Twelve_Apostles_--_2019_--_1020.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "Taken on 12 October 2019, 09:57",
+    "commons_description": "Twelve Apostles at Port Campbell National Park, Princetown, Victoria, AustraliaPort Campbell National Park is located on the south coast of Victoria along the Great Ocean Road and protects a spectacular coastal landscape of limestone, cliffs, caves, and natural bridges.Its geological formation dates back millions of years: over thousands of years, layers of limestone and shells formed caves, gatew",
+    "width": 1920,
+    "height": 2880,
+    "author": "Dietmar Rabich",
+    "credit_line": "The Twelve Apostles, Port Campbell National Park, Victoria. Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 6,
+   "site_name": "Kakadu National Park",
+   "photo": {
+    "id": "site_kakadu",
+    "group": "site",
+    "caption": "View from Gunwarrdehwarrde Lookout, Kakadu National Park, Northern Territory",
+    "file": "site_kakadu.jpg",
+    "thumb": "site_kakadu_thumb.jpg",
+    "commons_title": "File:Kakadu (AU), Kakadu National Park, Gunwarrdehwarrde Lookout -- 2019 -- 4118.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Kakadu_(AU),_Kakadu_National_Park,_Gunwarrdehwarrde_Lookout_--_2019_--_4118.jpg",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "Taken on 31 October 2019, 12:19",
+    "commons_description": "View from Gunwarrdehwarrde Lookout, Kakadu National Park, Northern Territory, AustraliaAs early as the 1930s, local communities and authorities were campaigning for environmental protection in the Northern Territory. In 1956, the park was officially protected under the name Kakadu. In the 1960s, further areas within the current park boundaries were added. In 1979, Kakadu was granted national park ",
+    "width": 1920,
+    "height": 1280,
+    "author": "Dietmar Rabich",
+    "credit_line": "View from Gunwarrdehwarrde Lookout, Kakadu National Park, Northern Territory. Photo: Dietmar Rabich, CC BY-SA 4.0, via Wikimedia Commons"
+   }
+  }
+ ]
+}

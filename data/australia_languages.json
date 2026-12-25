@@ -1,0 +1,20 @@
+{
+ "country": "Australia",
+ "official_languages": ["English"],
+ "official_languages_source": "Wikipedia, Australia infobox (national language)",
+ "strip_note": "Country name and “welcome” in the national language — sources in footer.",
+ "sources": "English (country name), English Wiktionary (welcome)",
+ "samples": [
+  {
+   "language": "English",
+   "script": "Latin script, left to right",
+   "dir": "ltr",
+   "lang": "en",
+   "country_name": "Australia",
+   "country_name_source": "English Wikipedia article title, https://en.wikipedia.org/wiki/Australia",
+   "welcome": "Welcome",
+   "welcome_transliteration": "welcome",
+   "welcome_source": "English Wiktionary, welcome: https://en.wiktionary.org/wiki/welcome"
+  }
+ ]
+}

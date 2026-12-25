@@ -1,0 +1,360 @@
+{
+ "country": "Australia",
+ "slug": "australia",
+ "iso_a2": "AU",
+ "iso_a3": "AUS",
+ "prepared": "2026-12-17, ahead-of-time staging for sheet #009 (25 December 2026). Nothing here is estimated or invented; every figure has a source.",
+ "facts": {
+  "capital": {
+   "value": "Canberra",
+   "source": "Wikipedia, Australia",
+   "source_url": "https://en.wikipedia.org/wiki/Australia"
+  },
+  "population": {
+   "value": 27611026,
+   "year": 2025,
+   "source": "World Bank, Population, total (SP.POP.TOTL), Australia, 2025",
+   "source_url": "https://data.worldbank.org/indicator/SP.POP.TOTL?locations=AU"
+  },
+  "area_km2": {
+   "value": 7741220,
+   "year": 2024,
+   "label": "7,741,220 km²",
+   "source": "World Bank, Surface area (sq. km) (AG.SRF.TOTL.K2), Australia, 2024",
+   "source_url": "https://data.worldbank.org/indicator/AG.SRF.TOTL.K2?locations=AU"
+  },
+  "official_languages": {
+   "value": [
+    "English"
+   ],
+   "source": "Wikipedia, Australia infobox: English (national language)",
+   "source_url": "https://en.wikipedia.org/wiki/Australia"
+  },
+  "provinces": {
+   "count": 9,
+   "label": "6 states + Northern Territory, Australian Capital Territory and Jervis Bay Territory",
+   "source": "Wikipedia, States and territories of Australia; boundaries from Natural Earth 1:10m admin-1 (Macquarie Island and Lord Howe Island units omitted from the map)",
+   "source_url": "https://en.wikipedia.org/wiki/States_and_territories_of_Australia"
+  },
+  "highest_point": {
+   "name": "Mount Kosciuszko",
+   "elevation_m": 2228,
+   "lat": -36.45583333,
+   "lon": 148.26361111,
+   "note": "Highest mountain on mainland Australia (Mawson Peak, 2,745 m, on Heard Island, is higher but lies far to the south-west in the Indian Ocean).",
+   "source": "Wikipedia, Mount Kosciuszko",
+   "source_url": "https://en.wikipedia.org/wiki/Mount_Kosciuszko"
+  },
+  "region": {
+   "value": "Oceania",
+   "source": "Natural Earth admin-0",
+   "source_url": "https://www.naturalearthdata.com/"
+  }
+ },
+ "main_exports": {
+  "year": 2024,
+  "items": [
+   {
+    "name": "Iron ore",
+    "value_usd": "87.5B"
+   },
+   {
+    "name": "Coal and briquettes",
+    "value_usd": "61.6B"
+   },
+   {
+    "name": "Petroleum gas",
+    "value_usd": "49B"
+   },
+   {
+    "name": "Gold",
+    "value_usd": "31.7B"
+   },
+   {
+    "name": "Crude petroleum",
+    "value_usd": "6.33B"
+   }
+  ],
+  "top_destinations": [
+   {
+    "name": "China",
+    "value_usd": "126B"
+   },
+   {
+    "name": "Japan",
+    "value_usd": "49.9B"
+   },
+   {
+    "name": "South Korea",
+    "value_usd": "29.2B"
+   }
+  ],
+  "source": "Observatory of Economic Complexity (OEC), Australia profile, 2024 data (HS6 REV. 2017, BACI)",
+  "source_url": "https://oec.world/en/profile/country/aus",
+  "source_short": "OEC"
+ },
+ "major_cities": {
+  "note": "Coordinates and populations from Natural Earth 1:10m populated places (approximate; pop_max estimates).",
+  "source": "Natural Earth 1:10m Populated Places",
+  "source_url": "https://www.naturalearthdata.com/downloads/10m-cultural-vectors/10m-populated-places/",
+  "cities": [
+   {
+    "name": "Sydney",
+    "role": "Largest city",
+    "province": "New South Wales",
+    "lat": -33.8714,
+    "lon": 151.2125,
+    "pop_max": 4630000
+   },
+   {
+    "name": "Melbourne",
+    "role": "State capital",
+    "province": "Victoria",
+    "lat": -37.8181,
+    "lon": 144.9731,
+    "pop_max": 4170000
+   },
+   {
+    "name": "Brisbane",
+    "role": "State capital",
+    "province": "Queensland",
+    "lat": -27.4531,
+    "lon": 153.0331,
+    "pop_max": 1860000
+   },
+   {
+    "name": "Perth",
+    "role": "State capital",
+    "province": "Western Australia",
+    "lat": -31.9531,
+    "lon": 115.8381,
+    "pop_max": 1532000
+   },
+   {
+    "name": "Adelaide",
+    "role": "State capital",
+    "province": "South Australia",
+    "lat": -34.933,
+    "lon": 138.5981,
+    "pop_max": 1145000
+   },
+   {
+    "name": "Gold Coast",
+    "role": "City",
+    "province": "Queensland",
+    "lat": -28.0815,
+    "lon": 153.4482,
+    "pop_max": 527660
+   },
+   {
+    "name": "Canberra",
+    "role": "Capital",
+    "province": "Australian Capital Territory",
+    "lat": -35.283,
+    "lon": 149.129,
+    "pop_max": 327700
+   },
+   {
+    "name": "Hobart",
+    "role": "State capital",
+    "province": "Tasmania",
+    "lat": -42.85,
+    "lon": 147.295,
+    "pop_max": 80870
+   },
+   {
+    "name": "Darwin",
+    "role": "Territory capital",
+    "province": "Northern Territory",
+    "lat": -12.4254,
+    "lon": 130.85,
+    "pop_max": 93080
+   }
+  ]
+ },
+ "important_sites": {
+  "note": "Coordinates from the Wikipedia article for each site (WGS84).",
+  "sites": [
+   {
+    "name": "Uluru",
+    "kind": "Sandstone monolith, sacred to the Pitjantjatjara",
+    "province": "Northern Territory",
+    "lat": -25.345,
+    "lon": 131.03611111,
+    "blurb": "A large sandstone monolith near the centre of Australia in the southern Northern Territory, 335 km south-west of Alice Springs, also known as Ayers Rock. It is sacred to the Pitjantjatjara, the Aboriginal people of the area.",
+    "source_url": "https://en.wikipedia.org/wiki/Uluru"
+   },
+   {
+    "name": "Sydney Opera House",
+    "kind": "Performing arts centre, UNESCO World Heritage Site",
+    "province": "New South Wales",
+    "lat": -33.85681,
+    "lon": 151.21514,
+    "blurb": "A multi-venue performing arts centre on the foreshore of Sydney Harbour, widely regarded as one of the world's most famous and distinctive buildings. Designed by Danish architect Jørn Utzon.",
+    "source_url": "https://en.wikipedia.org/wiki/Sydney_Opera_House"
+   },
+   {
+    "name": "Great Barrier Reef",
+    "kind": "Coral reef system, UNESCO World Heritage Site",
+    "province": "Queensland",
+    "lat": -16.4,
+    "lon": 145.8,
+    "blurb": "The world's largest coral reef system, made up of over 2,900 individual reefs and 900 islands stretching for over 2,300 km in the Coral Sea off the coast of Queensland.",
+    "source_url": "https://en.wikipedia.org/wiki/Great_Barrier_Reef"
+   },
+   {
+    "name": "Three Sisters, Blue Mountains",
+    "kind": "Rock formation",
+    "province": "New South Wales",
+    "lat": -33.735555555556,
+    "lon": 150.31444444444,
+    "blurb": "An unusual rock formation in the Blue Mountains of New South Wales, on the north escarpment of the Jamison Valley near Katoomba, and one of the Blue Mountains' best known sites.",
+    "source_url": "https://en.wikipedia.org/wiki/Three_Sisters_(Australia)"
+   },
+   {
+    "name": "Twelve Apostles",
+    "kind": "Limestone sea stacks",
+    "province": "Victoria",
+    "lat": -38.64055556,
+    "lon": 143.04944444,
+    "blurb": "A collection of limestone stacks off the shore of Port Campbell National Park, by the Great Ocean Road in Victoria. Seven of the original nine stacks remain standing.",
+    "source_url": "https://en.wikipedia.org/wiki/Twelve_Apostles_(Victoria)"
+   },
+   {
+    "name": "Kakadu National Park",
+    "kind": "National park, UNESCO World Heritage Site",
+    "province": "Northern Territory",
+    "lat": -13.1,
+    "lon": 132.6,
+    "blurb": "A protected area in the Northern Territory, 171 km south-east of Darwin, in the Alligator Rivers Region. It is a World Heritage Site for both its natural and cultural values.",
+    "source_url": "https://en.wikipedia.org/wiki/Kakadu_National_Park"
+   }
+  ]
+ },
+ "flag": {
+  "files": {
+   "current": {
+    "file": "australia_flag.png",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Australia_(converted).svg"
+   }
+  }
+ },
+ "sheet": {
+  "subtitle": "Ninth alphabetically among UN member states",
+  "admin_plural": "States and territories",
+  "admin_singular": "State or territory",
+  "viewport": [
+   95.1443,
+   171.4058,
+   -6.8321,
+   -46.0494
+  ],
+  "sources": "Natural Earth 1:10m (country boundary, states and territories, neighbours, cities, rivers, lakes; public domain); World Bank 2025 (population) & 2024 (area); OEC 2024 (exports); Wikipedia (capital, language, states and territories, highest point, site details and coordinates). Map shows mainland Australia, Tasmania and coastal islands; Macquarie Island and Lord Howe Island are omitted. Flag & photos: Wikimedia Commons (credit by each photo).",
+  "neighbour_labels": {
+   "Indonesia": [
+    118.0,
+    -7.6
+   ],
+   "Papua New Guinea": [
+    145.0,
+    -6.3
+   ]
+  },
+  "label_tweaks": {
+   "New South Wales": [
+    -34,
+    -16,
+    "middle",
+    true
+   ],
+   "Australian Capital Territory": [
+    30,
+    52,
+    "start",
+    true
+   ],
+   "Victoria": [
+    -16,
+    8,
+    "middle",
+    false
+   ],
+   "South Australia": [
+    -10,
+    -14,
+    "middle",
+    false
+   ],
+   "Queensland": [
+    0,
+    10,
+    "middle",
+    false
+   ],
+   "Tasmania": [
+    -30,
+    4,
+    "end",
+    true
+   ],
+   "Jervis Bay Territory": [
+    22,
+    4,
+    "start",
+    true
+   ]
+  },
+  "city_tweaks": {
+   "Brisbane": [
+    9,
+    -7,
+    "start"
+   ],
+   "Gold Coast": [
+    9,
+    11,
+    "start"
+   ],
+   "Sydney": [
+    10,
+    -7,
+    "start"
+   ],
+   "Canberra": [
+    -9,
+    8,
+    "end"
+   ],
+   "Melbourne": [
+    10,
+    6,
+    "start"
+   ],
+   "Adelaide": [
+    -9,
+    -8,
+    "end"
+   ],
+   "Hobart": [
+    9,
+    5,
+    "start"
+   ],
+   "Darwin": [
+    -9,
+    -6,
+    "end"
+   ],
+   "Perth": [
+    9,
+    5,
+    "start"
+   ]
+  },
+  "peak_label_tweak": [
+   -62,
+   14,
+   "end"
+  ]
+ }
+}
