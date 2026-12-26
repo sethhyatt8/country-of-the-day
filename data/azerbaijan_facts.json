@@ -1,0 +1,579 @@
+{
+  "country": "Azerbaijan",
+  "slug": "azerbaijan",
+  "iso_a2": "AZ",
+  "iso_a3": "AZE",
+  "prepared": "2026-12-17",
+  "facts": {
+    "capital": {
+      "source": "Wikipedia, Azerbaijan",
+      "source_url": "https://en.wikipedia.org/wiki/Azerbaijan",
+      "value": "Baku"
+    },
+    "area_km2": {
+      "source": "Wikipedia, Azerbaijan",
+      "source_url": "https://en.wikipedia.org/wiki/Azerbaijan",
+      "value": 86600,
+      "label": "86,600 km²"
+    },
+    "population": {
+      "value": 10243620,
+      "year": 2025,
+      "source": "World Bank SP.POP.TOTL",
+      "source_url": "https://api.worldbank.org/v2/country/AZE/indicator/SP.POP.TOTL?format=json"
+    },
+    "provinces": {
+      "source": "Wikipedia, Administrative divisions of Azerbaijan",
+      "source_url": "https://en.wikipedia.org/wiki/Administrative_divisions_of_Azerbaijan",
+      "count": 78,
+      "label": "67 districts, 11 cities"
+    },
+    "region": {
+      "source": "Wikipedia, Azerbaijan",
+      "source_url": "https://en.wikipedia.org/wiki/Azerbaijan",
+      "value": "South Caucasus"
+    },
+    "highest_point": {
+      "source": "Wikipedia, Mount Bazardüzü",
+      "source_url": "https://en.wikipedia.org/wiki/Mount_Bazardüzü",
+      "name": "Mount Bazardüzü",
+      "elevation_m": 4466,
+      "lat": 41.22444444,
+      "lon": 47.85833333
+    },
+    "official_languages": {
+      "source": "Wikipedia, Azerbaijan",
+      "source_url": "https://en.wikipedia.org/wiki/Azerbaijan",
+      "value": [
+        "Azerbaijani"
+      ],
+      "details": {
+        "country": "Azerbaijan",
+        "official_languages": [
+          "Azerbaijani"
+        ],
+        "official_languages_source": "https://en.wikipedia.org/wiki/Azerbaijan",
+        "strip_note": "Azerbaijani uses the Latin alphabet, including ə, ş, ç, ğ, ı, ö and ü.",
+        "sources": "Wikipedia and Wiktionary",
+        "samples": [
+          {
+            "language": "Azerbaijani",
+            "script": "Latin script, left to right",
+            "lang": "az",
+            "dir": "ltr",
+            "country_name": "Azərbaycan",
+            "welcome": "Xoş gəldiniz!",
+            "welcome_transliteration": "Xoş gəldiniz!",
+            "country_name_source": "https://en.wikipedia.org/wiki/Azerbaijan",
+            "welcome_source": "https://en.wiktionary.org/wiki/welcome"
+          }
+        ]
+      }
+    }
+  },
+  "main_exports": {
+    "top_destinations": [
+      {
+        "name": "Italy",
+        "value_usd": "10.7B"
+      },
+      {
+        "name": "Turkey",
+        "value_usd": "3.89B"
+      },
+      {
+        "name": "Russia",
+        "value_usd": "1.18B"
+      },
+      {
+        "name": "Czechia",
+        "value_usd": "1.09B"
+      },
+      {
+        "name": "Croatia",
+        "value_usd": "982M"
+      }
+    ],
+    "year": 2024,
+    "source": "OEC Azerbaijan annual exports 2024",
+    "source_short": "OEC",
+    "source_url": "https://oec.world/en/profile/country/aze",
+    "items": [
+      {
+        "name": "Crude petroleum",
+        "value_usd": "14.6B"
+      },
+      {
+        "name": "Petroleum gas",
+        "value_usd": "8.33B"
+      },
+      {
+        "name": "Refined petroleum",
+        "value_usd": "432M"
+      },
+      {
+        "name": "Military weapons",
+        "value_usd": "322M"
+      },
+      {
+        "name": "Gold",
+        "value_usd": "212M"
+      }
+    ]
+  },
+  "major_cities": {
+    "source": "Natural Earth 10m populated places, pop_max estimates",
+    "source_url": "https://www.naturalearthdata.com/",
+    "cities": [
+      {
+        "name": "Baku",
+        "province": "Bakı",
+        "lat": 40.3972,
+        "lon": 49.8603,
+        "pop_max": 2122300,
+        "role": "Capital"
+      },
+      {
+        "name": "Ganja",
+        "province": "Gəncə",
+        "lat": 40.685,
+        "lon": 46.35,
+        "pop_max": 303268,
+        "role": "City"
+      },
+      {
+        "name": "Sumqayit",
+        "province": "Sumqayıt",
+        "lat": 40.58,
+        "lon": 49.63,
+        "pop_max": 279159,
+        "role": "City"
+      },
+      {
+        "name": "Nakhchivan",
+        "province": "Naxçıvan",
+        "lat": 39.2092,
+        "lon": 45.4122,
+        "pop_max": 94788,
+        "role": "City"
+      },
+      {
+        "name": "Shaki",
+        "province": "Şəki",
+        "lat": 41.1923,
+        "lon": 47.1705,
+        "pop_max": 64968,
+        "role": "City"
+      },
+      {
+        "name": "Lankaran",
+        "province": "Lənkəran",
+        "lat": 38.754,
+        "lon": 48.8511,
+        "pop_max": 60180,
+        "role": "City"
+      }
+    ]
+  },
+  "important_sites": {
+    "sites": [
+      {
+        "source": "Wikipedia, Palace of Shaki Khans",
+        "source_url": "https://en.wikipedia.org/wiki/Palace_of_Shaki_Khans",
+        "name": "Palace of Shaki Khans",
+        "kind": "Palace",
+        "province": "Shaki",
+        "blurb": "The khans of Shaki spent their summers in this palace in northwestern Azerbaijan.",
+        "lat": 41.20444444,
+        "lon": 47.19755556
+      },
+      {
+        "source": "Wikipedia, Göygöl (lake)",
+        "source_url": "https://en.wikipedia.org/wiki/Göygöl_(lake)",
+        "name": "Lake Göygöl",
+        "kind": "Lake",
+        "province": "Göygöl",
+        "blurb": "Göygöl means “blue lake.” It lies at the foot of the Murovdağ mountains near Ganja.",
+        "lat": 40.40911111,
+        "lon": 46.32411111
+      },
+      {
+        "source": "Wikipedia, Khudafarin Bridges",
+        "source_url": "https://en.wikipedia.org/wiki/Khudafarin_Bridges",
+        "name": "Khudafarin Bridges",
+        "kind": "Arch bridges",
+        "province": "Jabrayil",
+        "blurb": "Two arch bridges span the Aras River on the border between Azerbaijan and Iran.",
+        "lat": 39.15,
+        "lon": 46.9416
+      },
+      {
+        "source": "Wikipedia, Khinalug",
+        "source_url": "https://en.wikipedia.org/wiki/Khinalug",
+        "name": "Khinalug",
+        "kind": "Mountain village",
+        "province": "Quba",
+        "blurb": "Khinalug, or Xınalıq in Azerbaijani, sits high in the mountains of Quba District.",
+        "lat": 41.17805556,
+        "lon": 48.12666667
+      },
+      {
+        "source": "Wikipedia, Ateshgah of Baku",
+        "source_url": "https://en.wikipedia.org/wiki/Ateshgah_of_Baku",
+        "name": "Ateshgah of Baku",
+        "kind": "Fire temple",
+        "province": "Baku",
+        "blurb": "The Fire Temple stands in Surakhany. Its name comes from the Persian word for fire.",
+        "lat": 40.41544167,
+        "lon": 50.00861111
+      },
+      {
+        "source": "Wikipedia, Gobustan State Historical and Cultural Reserve",
+        "source_url": "https://en.wikipedia.org/wiki/Gobustan_State_Historical_and_Cultural_Reserve",
+        "name": "Gobustan Reserve",
+        "kind": "Rock art",
+        "province": "Baku",
+        "blurb": "Southwest of Baku, this reserve protects prehistoric rock carvings and mud volcanoes.",
+        "lat": 40.125,
+        "lon": 49.375
+      }
+    ]
+  },
+  "flag": {
+    "files": {
+      "current": {
+        "file": "azerbaijan_flag.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Azerbaijan.svg"
+      }
+    }
+  },
+  "sheet": {
+    "subtitle": "Eleventh alphabetically among UN member states",
+    "admin_plural": "Divisions",
+    "admin_singular": "Division",
+    "viewport": [
+      44.05,
+      51.35,
+      42.25,
+      38.05
+    ],
+    "sources": "Natural Earth 1:10m (boundaries, cities, water) · World Bank 2025 (population) · OEC 2024 (exports) · Wikipedia and Wiktionary (geography, sites, language) · Wikimedia Commons (flag and photos).",
+    "river_display": {
+      "Kura": "Kura (Kür)",
+      "Aras": "Aras (Araz)"
+    },
+    "neighbour_labels": {
+      "Georgia": [
+        45,
+        41.85
+      ],
+      "Russia": [
+        49.6,
+        41.85
+      ],
+      "Armenia": [
+        45.15,
+        40.23
+      ],
+      "Iran": [
+        46.85,
+        38.5
+      ],
+      "Caspian Sea": [
+        50.25,
+        39.35
+      ]
+    },
+    "admin_labels": [
+      "Qazax",
+      "Zaqatala",
+      "Quba",
+      "Şamaxı",
+      "Kəlbəcər",
+      "Ağdam",
+      "Salyan",
+      "İmişli",
+      "Qəbələ",
+      "Şəmkir",
+      "Lerik",
+      "Naxçıvan"
+    ],
+    "admin_display": {
+      "Naxçıvan": "Nakhchivan exclave",
+      "Şəmkir": "ŞƏMKİR",
+      "İmişli": "İMİŞLİ",
+      "Lerik": "LERİK"
+    },
+    "label_tweaks": {
+      "Naxçıvan": [
+        -24,
+        63,
+        "middle",
+        false
+      ],
+      "İmişli": [
+        0,
+        9,
+        "middle",
+        false
+      ],
+      "Şəmkir": [
+        -6,
+        -4,
+        "middle",
+        false
+      ]
+    },
+    "city_tweaks": {
+      "Ganja": [
+        10,
+        13,
+        "start"
+      ],
+      "Baku": [
+        10,
+        23,
+        "start"
+      ],
+      "Sumqayit": [
+        -9,
+        -6,
+        "end"
+      ],
+      "Shaki": [
+        -10,
+        -6,
+        "end"
+      ]
+    },
+    "peak_label_tweak": [
+      8,
+      -14,
+      "middle"
+    ]
+  },
+  "photo_sources": [
+    {
+      "id": "az0",
+      "file": "az0.jpg",
+      "thumb": "az0_thumb.jpg",
+      "commons_title": "File:Baku city at night.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Baku_city_at_night.jpg",
+      "author": "Presidential Press and Information Office",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "commons_description": "Beautiful view of Baku, the capital of the Republic of Azerbaijan at night",
+      "width": 1280,
+      "height": 720,
+      "group": "city:Baku",
+      "caption": "Baku",
+      "credit_line": "Presidential Press and Information Office, CC BY 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "az1",
+      "file": "az1.jpg",
+      "thumb": "az1_thumb.jpg",
+      "commons_title": "File:City of Ganja Azerbaijan.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:City_of_Ganja_Azerbaijan.jpg",
+      "author": "Ilkin M-zade",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commons_description": "City of Ganja Azerbaijan",
+      "width": 1280,
+      "height": 960,
+      "group": "city:Ganja",
+      "caption": "Ganja",
+      "credit_line": "Ilkin M-zade, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "az2",
+      "file": "az2.jpg",
+      "thumb": "az2_thumb.jpg",
+      "commons_title": "File:Haydar Aliyev avenue in Sumgayit city.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Haydar_Aliyev_avenue_in_Sumgayit_city.jpg",
+      "author": "Cavid Sumqayıtlı",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commons_description": "Sumqayıt şəhəri Heydər Əliyev prospekti ilə Lermontov küçəsinin kəsişməsi",
+      "width": 1280,
+      "height": 853,
+      "group": "city:Sumqayit",
+      "caption": "Sumqayit",
+      "credit_line": "Cavid Sumqayıtlı, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "az3",
+      "file": "az3.jpg",
+      "thumb": "az3_thumb.jpg",
+      "commons_title": "File:City of naxcivan view from plane.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:City_of_naxcivan_view_from_plane.jpg",
+      "author": "Самый древний",
+      "license": "Public domain",
+      "license_url": "",
+      "commons_description": "City of Naxcivan view from plane",
+      "width": 1280,
+      "height": 960,
+      "group": "city:Nakhchivan",
+      "caption": "Nakhchivan",
+      "credit_line": "Самый древний, Public domain, via Wikimedia Commons"
+    },
+    {
+      "id": "az4",
+      "file": "az4.jpg",
+      "thumb": "az4_thumb.jpg",
+      "commons_title": "File:Şəki şəhəri ümumi görünüş. çaykənarı.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:%C5%9E%C9%99ki_%C5%9F%C9%99h%C9%99ri_%C3%BCmumi_g%C3%B6r%C3%BCn%C3%BC%C5%9F._%C3%A7ayk%C9%99nar%C4%B1.jpg",
+      "author": "Sefer azeri",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "commons_description": "Şəki şəhəri ümumi görünüş. çaykənarı",
+      "width": 1080,
+      "height": 622,
+      "group": "city:Shaki",
+      "caption": "Shaki",
+      "credit_line": "Sefer azeri, CC0, via Wikimedia Commons"
+    },
+    {
+      "id": "az5",
+      "file": "az5.jpg",
+      "thumb": "az5_thumb.jpg",
+      "commons_title": "File:Lankaran.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Lankaran.jpg",
+      "author": "Interfase",
+      "license": "Public domain",
+      "license_url": "",
+      "commons_description": "Views of Lankaran, Azerbaijan.",
+      "width": 726,
+      "height": 891,
+      "group": "city:Lankaran",
+      "caption": "Lankaran",
+      "credit_line": "Interfase, Public domain, via Wikimedia Commons"
+    },
+    {
+      "id": "az6",
+      "file": "az6.jpg",
+      "thumb": "az6_thumb.jpg",
+      "commons_title": "File:Street sign in Baku near Baku State Circus.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Street_sign_in_Baku_near_Baku_State_Circus.jpg",
+      "author": "White Demon",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "commons_description": "Bakıda küçə nişanı",
+      "width": 1200,
+      "height": 1600,
+      "group": "sign",
+      "caption": "Street sign near Baku State Circus",
+      "credit_line": "White Demon, CC BY 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "az7",
+      "file": "az7.jpg",
+      "thumb": "az7_thumb.jpg",
+      "commons_title": "File:Interior of Consultation Room in Khan's Palace of Shaki.JPG",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Interior_of_Consultation_Room_in_Khan%27s_Palace_of_Shaki.JPG",
+      "author": "Urek Meniashvili",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "commons_description": "This is a photo of a monument in Azerbaijan identified by the ID 20",
+      "width": 1280,
+      "height": 853,
+      "group": "beauty",
+      "caption": "Palace of Shaki Khans",
+      "credit_line": "Urek Meniashvili, CC BY-SA 3.0, via Wikimedia Commons"
+    },
+    {
+      "id": "az8",
+      "file": "az8.jpg",
+      "thumb": "az8_thumb.jpg",
+      "commons_title": "File:Lake Göygöl.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Lake_G%C3%B6yg%C3%B6l.jpg",
+      "author": "Golden",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commons_description": "View of Lake Göygöl (Goygol) in the Goygol District of Azerbaijan.",
+      "width": 1280,
+      "height": 1040,
+      "group": "beauty",
+      "caption": "Lake Göygöl",
+      "credit_line": "Golden, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "az9",
+      "file": "az9.jpg",
+      "thumb": "az9_thumb.jpg",
+      "commons_title": "File:Khudafarin bridge in 16 November 2020 (3).jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Khudafarin_bridge_in_16_November_2020_(3).jpg",
+      "author": "Official web-site of the President of the Republic of Azerbaijan",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "commons_description": "Khudafarin bridge in 16 November 2020",
+      "width": 1280,
+      "height": 763,
+      "group": "beauty",
+      "caption": "Khudafarin Bridges",
+      "credit_line": "Official web-site of the President of the Republic of Azerbaijan, CC BY 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "az10",
+      "file": "az10.jpg",
+      "thumb": "az10_thumb.jpg",
+      "commons_title": "File:Xınalıq (9).jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:X%C4%B1nal%C4%B1q_(9).jpg",
+      "author": "Rəcəb Həsənbəyov",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commons_description": "This is a photo of a monument in Azerbaijan identified by the ID 9",
+      "width": 1280,
+      "height": 1081,
+      "group": "beauty",
+      "caption": "Khinalug",
+      "credit_line": "Rəcəb Həsənbəyov, CC BY-SA 4.0, via Wikimedia Commons"
+    },
+    {
+      "id": "az11",
+      "file": "az11.jpg",
+      "thumb": "az11_thumb.jpg",
+      "commons_title": "File:Ateshgah Fire Temple.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Ateshgah_Fire_Temple.jpg",
+      "author": "Nick Taylor",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "commons_description": "Ateshgah Fire Temple",
+      "width": 1280,
+      "height": 851,
+      "group": "site",
+      "caption": "Ateshgah of Baku",
+      "credit_line": "Nick Taylor, CC BY 2.0, via Wikimedia Commons"
+    },
+    {
+      "id": "az12",
+      "file": "az12.jpg",
+      "thumb": "az12_thumb.jpg",
+      "commons_title": "File:Qobustan giriş qayası 2026 (1).jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Qobustan_giri%C5%9F_qayas%C4%B1_2026_(1).jpg",
+      "author": "Rəcəb Yaxşı",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "commons_description": "Qobustan Milli Tarix-Bədii Qoruğunun ərazisində yerləşən 117 nömrəli daş.",
+      "width": 1280,
+      "height": 888,
+      "group": "site",
+      "caption": "Gobustan Reserve",
+      "credit_line": "Rəcəb Yaxşı, CC BY-SA 4.0, via Wikimedia Commons"
+    }
+  ],
+  "geography": [
+    "https://www.naturalearthdata.com/",
+    "https://cloudless.eox.at/",
+    "https://en.wikipedia.org/wiki/Azerbaijani_alphabet",
+    "https://en.wikipedia.org/wiki/Nakhchivan_Autonomous_Republic",
+    "https://en.wikipedia.org/wiki/Kura_(river)",
+    "https://en.wikipedia.org/wiki/Aras_(river)",
+    "https://en.wikipedia.org/wiki/Baku",
+    "https://en.wikipedia.org/wiki/Ganja,_Azerbaijan",
+    "https://en.wikipedia.org/wiki/Sumgait",
+    "https://en.wikipedia.org/wiki/Nakhchivan_(city)",
+    "https://en.wikipedia.org/wiki/Shaki,_Azerbaijan",
+    "https://en.wikipedia.org/wiki/Lankaran"
+  ]
+}

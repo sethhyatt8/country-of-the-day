@@ -1,0 +1,22 @@
+{
+  "country": "Azerbaijan",
+  "official_languages": [
+    "Azerbaijani"
+  ],
+  "official_languages_source": "https://en.wikipedia.org/wiki/Azerbaijan",
+  "strip_note": "Azerbaijani uses the Latin alphabet, including ə, ş, ç, ğ, ı, ö and ü.",
+  "sources": "Wikipedia and Wiktionary",
+  "samples": [
+    {
+      "language": "Azerbaijani",
+      "script": "Latin script, left to right",
+      "lang": "az",
+      "dir": "ltr",
+      "country_name": "Azərbaycan",
+      "welcome": "Xoş gəldiniz!",
+      "welcome_transliteration": "Xoş gəldiniz!",
+      "country_name_source": "https://en.wikipedia.org/wiki/Azerbaijan",
+      "welcome_source": "https://en.wiktionary.org/wiki/welcome"
+    }
+  ]
+}
