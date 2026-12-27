@@ -44,6 +44,49 @@ body.sheetonly .cotd-maptap{display:none !important}
 .cotd-maptap .cotd-maptap-head a{font:600 13px/1.4 system-ui,sans-serif;color:#17301f;text-decoration:none;border-bottom:1px solid #17301f66;white-space:nowrap}
 .cotd-maptap .cotd-maptap-head a:hover{border-bottom-color:#17301f}
 .cotd-maptap iframe{display:block;width:100%;height:520px;border:0;border-radius:6px;background:#fff}
+@media print{.cotd-pol{display:none !important}}
+body.sheetonly .cotd-pol{display:none !important}
+.cotd-pol{color:#142530;font:15px/1.5 "Segoe UI",system-ui,sans-serif}
+.cotd-pol .pol-top{display:flex;justify-content:space-between;align-items:baseline;gap:4px 16px;flex-wrap:wrap;margin-bottom:12px}
+.cotd-pol .pol-top span,.cotd-pol .pol-sub{font-size:13px;color:#4A5B62}
+.cotd-pol .pol-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.cotd-pol .pol-box{background:#FFFCF0;border:1px solid #D8CCAA;border-top:3px solid #17616B;padding:12px 14px}
+.cotd-pol .pol-box.ties{border-top-color:#C77B29}
+.cotd-pol .pol-box.vote{border-top-color:#B3382E}
+.cotd-pol h3{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:#17616B;margin:0 0 6px}
+.cotd-pol .ties h3{color:#8A5210}
+.cotd-pol .vote h3{color:#B3382E}
+.cotd-pol .pol-lead{font:700 19px/1.3 Georgia,serif;color:#0B2239;margin-bottom:4px}
+.cotd-pol .pol-box p+p,.cotd-pol .pol-box dl{margin-top:7px}
+.cotd-pol dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px}
+.cotd-pol dt{color:#4A5B62}
+.cotd-pol dd{margin:0;font-weight:600;color:#0B2239}
+.cotd-pol dd small{font-size:13px;font-weight:400;color:#4A5B62}
+.cotd-pol .pol-chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;margin:0 0 8px;padding:0}
+.cotd-pol .pol-chips li{background:#DDEBE8;color:#0B3B42;border-radius:4px;padding:3px 9px;font-size:14px}
+.cotd-pol .pol-chips small,.cotd-pol .pol-list small{font-size:12.5px;color:#3D4F57}
+.cotd-pol dd small{white-space:nowrap}
+.cotd-pol .pol-list{list-style:none;margin:0;padding:0}
+.cotd-pol .pol-list li{padding:6px 0;border-top:1px solid #E6DCC0}
+.cotd-pol .pol-list li:first-child{border-top:0}
+.cotd-pol .pol-tag{display:inline-block;border:1px solid currentColor;border-radius:4px;padding:0 6px;margin-left:5px;font-size:12px;font-weight:600;color:#6B4310}
+.cotd-pol .pol-tag.strong{background:#8A5210;border-color:#8A5210;color:#fff}
+.cotd-pol .pol-tag.disputed{border-style:dashed}
+.cotd-pol details{margin-top:12px;font-size:13px}
+.cotd-pol summary{cursor:pointer;padding:6px 0;font-weight:600;color:#0B2239}
+.cotd-pol details ul{columns:2;column-gap:24px;padding-left:18px;margin:4px 0 0}
+.cotd-pol details li{break-inside:avoid;margin-bottom:4px;overflow-wrap:anywhere}
+.cotd-pol details a{color:#17616B}
+@media screen and (max-width:760px){
+ .cotd-pol .pol-grid{grid-template-columns:minmax(0,1fr)}
+ .cotd-pol details ul{columns:1}
+}
+/* The sheet has no phone layout, so a phone shows the page zoomed out. Enlarge this card to stay readable. */
+@media screen and (max-device-width:760px){
+ .cotd-pol{zoom:2.2;width:5in;padding:14px 14px 18px}
+ .cotd-pol .pol-grid{grid-template-columns:minmax(0,1fr)}
+ .cotd-pol details ul{columns:1}
+}
 </style>"""
 
 MAP = r"""<style>
@@ -215,7 +258,7 @@ def marked(name, content):
     return f'<!-- BEGIN COTD {name} -->{content}<!-- END COTD {name} -->'
 
 def clean(page):
-    page = re.sub(r'<!-- BEGIN COTD (STYLE|NAV|MAP|MAPTAP) -->.*?<!-- END COTD \1 -->', '', page, flags=re.S)
+    page = re.sub(r'<!-- BEGIN COTD (STYLE|NAV|MAP|MAPTAP|POLITICS) -->.*?<!-- END COTD \1 -->', '', page, flags=re.S)
     page = re.sub(r"""<nav\b[^>]*\bid=["']archiveList["'][^>]*>.*?</nav>""", '', page, flags=re.S|re.I)
     return re.sub(r'<style>\s*@media\s+print\s*\{\s*#archiveList\s*\{[^{}]*\}\s*\}\s*body\.sheetonly\s+#archiveList\s*\{[^{}]*\}\s*</style>', '', page, flags=re.I)
 
@@ -285,6 +328,66 @@ def add_maptap(page, country, code, path):
         raise ValueError(f'Photo gallery is not after the sheet in {path}')
     return page[:end] + maptap_card(country, code) + page[end:]
 
+POLITICS_FILE = Path(__file__).resolve().with_name('politics.json')
+
+def load_politics():
+    """Country slug -> political climate facts. Add a country to politics.json and its page gets the card."""
+    if not POLITICS_FILE.exists():
+        return {}
+    return json.loads(POLITICS_FILE.read_text(encoding='utf-8'))
+
+MONTHS = ('January February March April May June July August September October November December').split()
+
+def nice_date(value):
+    """2026-07-02 -> 2 July 2026, 2027-08 -> August 2027. Anything else stays as written."""
+    m = re.fullmatch(r'(\d{4})-(\d\d)(?:-(\d\d))?', value or '')
+    if not m:
+        return value or ''
+    return ' '.join(filter(None, [m[3] and str(int(m[3])), MONTHS[int(m[2]) - 1], m[1]]))
+
+def politics_card(p):
+    def para(text, label=''):
+        return f'<p>{f"<b>{label}</b> " if label else ""}{escape(text)}</p>' if text else ''
+    def group(g):
+        full = f' <small>{escape(g["name"])}</small>' if g['name'] != g['short'] else ''
+        return f'<b>{escape(g["short"])}</b>{full}'
+    leaders = ''.join(f'<dt>{escape(x["role"])}</dt><dd>{escape(x["name"])} <small>since {escape(nice_date(x["since"]))}</small></dd>'
+                      for x in p['leaders'])
+    members = [g for g in p['groups'] if g['status'] == 'member']
+    others = [g for g in p['groups'] if g['status'] != 'member']
+    chips = ''.join(f'<li>{group(g)}</li>' for g in members)
+    notes = ''.join(f'<li>{group(g)}<span class="pol-tag">{escape(g["status"])}</span><br>'
+                    f'{escape(g["note"] or "")}</li>' for g in others)
+    ties = ''.join(f'<li><b>{escape(t["with"])}</b><span class="pol-tag {escape(t["strength"])}">{escape(t["strength"])}</span>'
+                   f'{"<span class=pol-tag>treaty</span>" if t["treaty"] else ""}<br>{escape(t["reason"])}</li>' for t in p['ties'])
+    e = p['election']
+    lead = e['trend'] or e['whyNoTrend'] or 'No clear trend.'
+    voted = f'<p class="pol-sub">{escape(e["type"])}, {escape(nice_date(e["date"]))}</p>' if e['date'] else ''
+    after = p['next']
+    coming = f'{nice_date(after["date"])}: {after["what"]}' if after['date'] else after['what']
+    sources = ''.join(f'<li><a href="{escape(s["url"])}" target="_blank" rel="noopener">{escape(s["title"])}</a></li>'
+                      for s in p['sources'] if s['url'].startswith('https://'))
+    return marked('POLITICS', f"""<section class="extras cotd-pol" id="cotdPolitics" aria-label="Political climate">
+<div class="pol-top"><h2>Political climate</h2><span>Checked {escape(nice_date(p['checked']))}</span></div>
+<div class="pol-grid">
+<div class="pol-box"><h3>Political system</h3><p class="pol-lead">{escape(p['system'])}</p>{para(p['inPractice'])}<dl>{leaders}<dt>In power</dt><dd>{escape(p['ruling'])}</dd></dl></div>
+<div class="pol-box vote"><h3>Last election and trend</h3><p class="pol-lead">{escape(lead)}</p>{voted}{para(e['result'])}{para(e['previous'], 'Before:')}{para(e['observers'], 'Observers:')}{para(coming, 'Next:')}</div>
+<div class="pol-box"><h3>Official groups</h3>{f'<ul class="pol-chips" aria-label="Member of">{chips}</ul>' if chips else ''}{f'<ul class="pol-list">{notes}</ul>' if notes else ''}</div>
+<div class="pol-box ties"><h3>Unofficial ties and influence</h3><p class="pol-sub">Known alignments outside those groups. How strong they are is a judgment.</p>{f'<ul class="pol-list">{ties}</ul>' if ties else '<p>None that stand out.</p>'}</div>
+</div>
+<details><summary>Sources ({sources.count('<li>')})</summary><ul>{sources}</ul></details>
+</section>""")
+
+def add_politics(page, facts, path):
+    """Put the card between the printed sheet and the photo gallery."""
+    if not facts:
+        return page
+    galleries = list(re.finditer(r'<section class="extras">\s*<h2>Beautiful\b', page))
+    if len(galleries) != 1 or galleries[0].start() < page.find('<div class="sheet">'):
+        raise ValueError(f'Expected one photo gallery after the sheet in {path}')
+    at = galleries[0].start()
+    return page[:at] + politics_card(facts) + page[at:]
+
 def read(path):
     return path.read_bytes().decode('utf-8')
 
@@ -297,6 +400,7 @@ def main(root):
     if len(matches) != 1:
         raise ValueError('Expected one country file matching index.html')
     drills = load_drills()
+    politics = load_politics()
     slug_of = {p: p.stem[len('country-'):].lower() for _, p in entries}
     info_of = {p: info for info, p in entries}
     changed = []
@@ -313,11 +417,15 @@ def main(root):
             raise ValueError(f'Missing closing body in {path}')
         page = page.replace('</body>', marked('MAP', MAP) + '</body>', 1)
         sheet_path = matches[0] if path == index else path
+        page = add_politics(page, politics.get(slug_of[sheet_path]), path)
         page = add_maptap(page, info_of[sheet_path][1], drills.get(slug_of[sheet_path]), path)
         if page != original:
             path.write_bytes(page.encode('utf-8'))
             changed.append(path.name)
     print(f'{len(entries)} sheets, {len(changed)} pages updated', ', '.join(changed[:5]))
+    missing = sorted(set(slug_of.values()) - set(politics))
+    if missing:
+        print('No political climate facts in politics.json for:', ', '.join(missing))
 
 if __name__ == '__main__':
     parser = argparse.ArgumentParser(description=__doc__)

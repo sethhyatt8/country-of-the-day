@@ -1,0 +1,2142 @@
+{
+ "afghanistan": {
+  "country": "Afghanistan",
+  "checked": "2026-12-26",
+  "system": "Islamic emirate without an operative constitution",
+  "inPractice": "The Taliban supreme leader governs by religious decree. There is no elected parliament, and women face extensive restrictions on public life.",
+  "leaders": [
+   {
+    "role": "Supreme leader, de facto",
+    "name": "Hibatullah Akhundzada",
+    "since": "2021-08"
+   },
+   {
+    "role": "Prime minister, de facto",
+    "name": "Mohammad Hassan Akhund",
+    "since": "2021-09-07"
+   }
+  ],
+  "ruling": "Taliban",
+  "groups": [
+   {
+    "name": "Organisation of Islamic Cooperation",
+    "short": "OIC",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "South Asian Association for Regional Cooperation",
+    "short": "SAARC",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Economic Cooperation Organization",
+    "short": "ECO",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Shanghai Cooperation Organisation",
+    "short": "SCO",
+    "status": "observer",
+    "note": "The SCO still lists Afghanistan as an observer."
+   },
+   {
+    "name": "Organization for Security and Co-operation in Europe",
+    "short": "OSCE",
+    "status": "partner",
+    "note": "Asian Partner for Co-operation."
+   },
+   {
+    "name": "North Atlantic Treaty Organization",
+    "short": "NATO",
+    "status": "suspended",
+    "note": "Partnership suspended. Afghanistan was never an alliance member."
+   }
+  ],
+  "ties": [
+   {
+    "with": "Russia",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "Russia formally recognized the Taliban government in 2025, following an earlier agreement to supply fuel and wheat."
+   },
+   {
+    "with": "China",
+    "strength": "some",
+    "treaty": false,
+    "reason": "Chinese companies are developing the Mes Aynak copper project, including its access road and proposed hydropower supply."
+   }
+  ],
+  "election": {
+   "date": null,
+   "type": null,
+   "result": null,
+   "previous": null,
+   "trend": null,
+   "whyNoTrend": "The Taliban seized power in 2021, dissolved parliament and have held no national election.",
+   "observers": null
+  },
+  "next": {
+   "date": null,
+   "what": "No national election or constitutional transition has a confirmed date."
+  },
+  "sources": [
+   {
+    "title": "UN Secretary-General — Situation in Afghanistan",
+    "url": "https://documents.un.org/api/symbol/access?l=en&s=A%2F76%2F667&t=pdf"
+   },
+   {
+    "title": "UNAMA — Security sector accountability and legal framework",
+    "url": "https://dppa.un.org/sites/default/files/2026-08/unama_report_-_security_sector_accountability_english_august_2026.pdf"
+   },
+   {
+    "title": "Afghanistan International — Taliban leader curtails prime minister's powers",
+    "url": "https://www.afintl.com/en/202612156372"
+   },
+   {
+    "title": "WE News — UN report on Taliban leadership and constitutional status",
+    "url": "https://wenewsenglish.com/un-report-taliban-leader-hibatullah-power/"
+   },
+   {
+    "title": "International IDEA — Afghanistan democracy assessment",
+    "url": "https://www.idea.int/democracytracker/country/afghanistan"
+   },
+   {
+    "title": "IPU Parline — Afghan parliament dissolved",
+    "url": "https://data.ipu.org/parliament/AF/AF-LC01/elections/electoral-system/"
+   },
+   {
+    "title": "Afghan Foreign Ministry — Russian recognition",
+    "url": "https://mfa.gov.af/en/44753"
+   },
+   {
+    "title": "Al Jazeera — Russian fuel and wheat agreement",
+    "url": "https://www.aljazeera.com/news/2022/9/28/taliban-signs-preliminary-deal-with-russia-to-buy-gas-wheat"
+   },
+   {
+    "title": "Chinese Embassy — Mes Aynak access road construction",
+    "url": "https://af.china-embassy.gov.cn/eng/sgxw/202407/t20240725_11459859.htm"
+   },
+   {
+    "title": "Chinese Foreign Ministry — Baghdara hydropower agreement",
+    "url": "https://www.mfa.gov.cn/mfa_eng/xw/zwbd/202412/t20241218_11500606.html"
+   },
+   {
+    "title": "UN Treaty Collection — Admission of states",
+    "url": "https://treaties-prod.un.org/pages/ViewDetails.aspx?chapter=1&clang=_en&mtdsg_no=I-2&src=TREATY"
+   },
+   {
+    "title": "UN General Assembly — Credentials Committee decision",
+    "url": "https://transcripts.un.org/en/ga/81/45"
+   },
+   {
+    "title": "OIC news federation — Member states",
+    "url": "https://www.una-oic.org/en/countries/"
+   },
+   {
+    "title": "NAM chairmanship — Member states",
+    "url": "https://nam.go.ug/sites/default/files/2023-09/Protocol%20and%20Administrative%20Guidelines%20for%20NAM%20Summit%202024.pdf"
+   },
+   {
+    "title": "Orbis — NAM membership chronology",
+    "url": "https://learnorbis.com/world/alliances/non-aligned-movement"
+   },
+   {
+    "title": "SAARC Secretariat — Afghanistan's admission",
+    "url": "https://www.saarc-sec.org/index.php/resources/publications/65-compilation-of-saarc-charterconventionsagreements-1985-2016/file"
+   },
+   {
+    "title": "Turkish Foreign Ministry — ECO membership",
+    "url": "https://www.mfa.gov.tr/turkiye-and-the-economic-cooperation-organization-_eco_.en.mfa"
+   },
+   {
+    "title": "SCO — Observers and dialogue partners",
+    "url": "https://eng.sectsco.org/20260306/2185663.html"
+   },
+   {
+    "title": "OSCE Permanent Council — Afghanistan partnership decision",
+    "url": "https://cdn.osce.org/sites/default/files/f/documents/7/5/42938.pdf"
+   },
+   {
+    "title": "NATO — Suspended partnerships",
+    "url": "https://nato.int/en/what-we-do/partnerships-and-cooperation/natos-partnerships"
+   },
+   {
+    "title": "NATO foreign ministers — Suspension of support",
+    "url": "https://www.nato.int/en/about-us/official-texts-and-resources/official-texts/2021/08/20/statement-by-nato-foreign-ministers-on-afghanistan"
+   }
+  ]
+ },
+ "albania": {
+  "country": "Albania",
+  "checked": "2026-12-26",
+  "system": "Parliamentary republic",
+  "inPractice": "The prime minister leads government. International observers found that misuse of public resources disadvantaged opponents in the latest election.",
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Bajram Begaj",
+    "since": "2022-07-24"
+   },
+   {
+    "role": "Prime minister",
+    "name": "Edi Rama",
+    "since": "2013-09-15"
+   }
+  ],
+  "ruling": "Socialist Party of Albania (PS)",
+  "groups": [
+   {
+    "name": "North Atlantic Treaty Organization",
+    "short": "NATO",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "European Union",
+    "short": "EU",
+    "status": "candidate",
+    "note": "Negotiations are open on all 33 chapters."
+   },
+   {
+    "name": "Council of Europe",
+    "short": "CoE",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Organization for Security and Co-operation in Europe",
+    "short": "OSCE",
+    "status": "member",
+    "note": "Formally called a participating State."
+   },
+   {
+    "name": "Organisation of Islamic Cooperation",
+    "short": "OIC",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Central European Free Trade Agreement",
+    "short": "CEFTA",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "US-Adriatic Charter",
+    "short": "A5",
+    "status": "member",
+    "note": "Regional security cooperation with the United States."
+   },
+   {
+    "name": "International Organisation of La Francophonie",
+    "short": "OIF",
+    "status": "member",
+    "note": null
+   }
+  ],
+  "ties": [
+   {
+    "with": "United States",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "The New Jersey National Guard and Albanian forces completed over 500 training exchanges between 2001 and 2023."
+   },
+   {
+    "with": "Turkey",
+    "strength": "some",
+    "treaty": false,
+    "reason": "Albania signed a contract to acquire Turkish Bayraktar armed drones under its strategic partnership with Turkey."
+   },
+   {
+    "with": "Croatia and Kosovo",
+    "strength": "some",
+    "treaty": false,
+    "reason": "A nonbinding defence declaration provides for joint training, equipment development and military cooperation."
+   }
+  ],
+  "election": {
+   "date": "2025-05-11",
+   "type": "Parliamentary",
+   "result": "Rama's Socialists won 83 of 140 seats. The Democratic Party-led opposition alliance won 50.",
+   "previous": "In 2021 the Socialists won 74 of 140 seats.",
+   "trend": "The governing centre-left party strengthened its majority by nine seats, securing a fourth term.",
+   "whyNoTrend": null,
+   "observers": "OSCE observers found competitive, professionally managed elections but unequal conditions, public-sector pressure, intimidation and misuse of state resources."
+  },
+  "next": {
+   "date": "2027-05-09",
+   "what": "Nationwide local elections. Parliament must also elect a president in 2027. The next parliamentary election is due in 2029."
+  },
+  "sources": [
+   {
+    "title": "Constitution of Albania",
+    "url": "https://aksk.gov.al/wp-content/uploads/2023/06/constitution_of_albania_2090.pdf"
+   },
+   {
+    "title": "UN Protocol — Heads of state and government",
+    "url": "https://www.un.org/dgacm/sites/www.un.org.dgacm/files/Documents_Protocol/hspmfmlist.pdf"
+   },
+   {
+    "title": "Albanian diplomatic service — Prime ministerial chronology",
+    "url": "https://ambasadat.gov.al/unesco/kryetari-i-keshillit-te-ministrave/"
+   },
+   {
+    "title": "EU Council — Accession conference led by Prime Minister Rama",
+    "url": "https://www.consilium.europa.eu/en/meetings/international-ministerial-meetings/2026/12/15/albania/"
+   },
+   {
+    "title": "IPU Parline — Albania parliamentary election",
+    "url": "https://data.ipu.org/parliament/AL/AL-LC01/election/AL-LC01-E20250511/"
+   },
+   {
+    "title": "OSCE/ODIHR — Final election assessment",
+    "url": "https://odihr.osce.org/odihr/elections/albania/600169"
+   },
+   {
+    "title": "Albanian public broadcaster — Election decree",
+    "url": "https://rtsh.al/rti/en/president-begaj-sets-may-9-2027-as-date-for-albanias-local-elections/"
+   },
+   {
+    "title": "US Army — Albanian military partnership",
+    "url": "https://www.army.mil/article/267766/in_albania_hokanson_sees_committed_partner_steadfast_nato_ally"
+   },
+   {
+    "title": "Albanian government — Bayraktar procurement",
+    "url": "https://kryeministria.al/en/newsroom/46135-2/"
+   },
+   {
+    "title": "Joint declaration of the three defence ministers",
+    "url": "https://www.morh.hr/wp-content/uploads/2025/03/2025-03-19-deklaracija-1.pdf"
+   },
+   {
+    "title": "Croatian Defence Ministry — Trilateral ministerial meeting",
+    "url": "https://www.morh.hr/ministri-obrane-hrvatske-albanije-i-kosova-sastali-se-na-marginama-a-5-u-cepinu/"
+   },
+   {
+    "title": "UN Treaty Collection — Admission of states",
+    "url": "https://treaties-prod.un.org/pages/ViewDetails.aspx?chapter=1&clang=_en&mtdsg_no=I-2&src=TREATY"
+   },
+   {
+    "title": "NATO — Albania and Croatia join",
+    "url": "https://www.nato.int/en/news-and-events/articles/news/2009/04/07/ceremony-marks-the-accession-of-albania-and-croatia-to-nato"
+   },
+   {
+    "title": "EU Council — Albania accession status",
+    "url": "https://www.consilium.europa.eu/en/policies/albania/"
+   },
+   {
+    "title": "Council of Europe — Albania",
+    "url": "https://www.coe.int/en/web/portal/albania"
+   },
+   {
+    "title": "OSCE — Berlin ministerial admission",
+    "url": "https://www.osce.org/who/timeline/1990s/04"
+   },
+   {
+    "title": "OSCE — Albania country profile",
+    "url": "https://www.osce.org/country/albania"
+   },
+   {
+    "title": "OIC news federation — Member states",
+    "url": "https://www.una-oic.org/en/countries/"
+   },
+   {
+    "title": "CEFTA Secretariat — Entry into force",
+    "url": "https://cefta.int/wp-content/uploads/2025/09/B-Annex-II-Terms-of-Reference-CEFTA-2025-07.pdf"
+   },
+   {
+    "title": "Montenegrin government — US-Adriatic Charter",
+    "url": "https://wapi.gov.me/download/67655cae-8bb2-4312-b389-c6cb11e4d064?version=1.0"
+   },
+   {
+    "title": "OIF — Albania membership",
+    "url": "https://www.francophonie.org/albanie-934"
+   }
+  ]
+ },
+ "algeria": {
+  "country": "Algeria",
+  "checked": "2026-12-26",
+  "system": "Semi-presidential republic",
+  "inPractice": "The presidency and military exercise substantial influence. Freedom House reports restrictions on opposition activity, demonstrations and independent media.",
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Abdelmadjid Tebboune",
+    "since": "2019-12-19"
+   },
+   {
+    "role": "Prime minister",
+    "name": "Sifi Ghrieb",
+    "since": "2025-09-14"
+   }
+  ],
+  "ruling": "Independent prime minister supported by FLN, RND and Future Front majority",
+  "groups": [
+   {
+    "name": "African Union",
+    "short": "AU",
+    "status": "member",
+    "note": "Founding member of the predecessor Organization of African Unity."
+   },
+   {
+    "name": "League of Arab States",
+    "short": "Arab League",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Organization of the Petroleum Exporting Countries",
+    "short": "OPEC",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Organisation of Islamic Cooperation",
+    "short": "OIC",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": "Participated in the founding summit before independence."
+   },
+   {
+    "name": "Arab Maghreb Union",
+    "short": "AMU",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "North Atlantic Treaty Organization",
+    "short": "NATO",
+    "status": "partner",
+    "note": "Mediterranean Dialogue partner, without collective defence guarantees."
+   },
+   {
+    "name": "Organization for Security and Co-operation in Europe",
+    "short": "OSCE",
+    "status": "partner",
+    "note": "Mediterranean partnership designation adopted after earlier cooperation."
+   },
+   {
+    "name": "New Development Bank",
+    "short": "NDB",
+    "status": "member",
+    "note": "BRICS-founded bank membership is separate from BRICS membership."
+   }
+  ],
+  "ties": [
+   {
+    "with": "Russia",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "Russia supplied 48% of Algeria's major arms imports in 2020–2024, including combat aircraft, though the volume has fallen steeply."
+   },
+   {
+    "with": "China",
+    "strength": "some",
+    "treaty": false,
+    "reason": "China supplied 19% of Algeria's major arms imports in 2020–2024, including six armed drones."
+   },
+   {
+    "with": "Italy",
+    "strength": "some",
+    "treaty": false,
+    "reason": "Algeria's Sonatrach and Italy's Eni signed a government-backed agreement to expand energy cooperation and supply security."
+   }
+  ],
+  "election": {
+   "date": "2026-07-02",
+   "type": "National People's Assembly, lower house",
+   "result": "FLN won 91 seats, RND 74 and Future Front 56. Together they held 221 of 407 seats. Turnout was 21.2%.",
+   "previous": "In 2021 FLN won 98, RND 58 and Future Front 48, together 204 of 407 seats.",
+   "trend": "The three governing parties gained 17 seats overall, although FLN lost seven. Turnout fell from 23%.",
+   "whyNoTrend": null,
+   "observers": "International IDEA reported over 3,700 prospective candidates disqualified before voting. No comprehensive independent observation verdict was confirmed."
+  },
+  "next": {
+   "date": "2028",
+   "what": "Half the elected upper house is due for indirect renewal. The next presidential election is expected in 2029."
+  },
+  "sources": [
+   {
+    "title": "UN Protocol — Heads of state and government",
+    "url": "https://www.un.org/dgacm/sites/www.un.org.dgacm/files/Documents_Protocol/hspmfmlist.pdf"
+   },
+   {
+    "title": "Algerian Official Gazette — Prime ministerial appointment decree 25-240",
+    "url": "https://www.joradp.dz/FTP/jo-francais/2025/F2025061.pdf"
+   },
+   {
+    "title": "International IDEA — Political system and government",
+    "url": "https://www.idea.int/democracytracker/country/ALGERIA"
+   },
+   {
+    "title": "Freedom House — Algeria political profile",
+    "url": "https://freedomhouse.org/country/algeria"
+   },
+   {
+    "title": "Algeria Press Service — President chairs national dialogue",
+    "url": "https://www.aps.dz/en/presidency-news/my4g2uvq-resident-tebboune-chairs-national-dialogue-with-political-parties"
+   },
+   {
+    "title": "Constitutional Court — Final parliamentary results",
+    "url": "https://joradp.dz/FTP/jo-francais/2026/F2026054.pdf"
+   },
+   {
+    "title": "International IDEA — Election results and candidate exclusions",
+    "url": "https://www.idea.int/democracytracker/report/algeria/july-2026"
+   },
+   {
+    "title": "Algerian Radio — Constitutional Council's final 2021 results",
+    "url": "https://radioalgerie.dz/news/fr/article/20210623/213741.html"
+   },
+   {
+    "title": "Official Gazette — Previous upper-house renewal",
+    "url": "https://www.joradp.dz/FTP/jo-francais/2025/F2025019.pdf"
+   },
+   {
+    "title": "Algerian Constitution — Presidential term and upper-house renewal cycle",
+    "url": "https://joradp.dz/TRV/FConsti.pdf"
+   },
+   {
+    "title": "Official Gazette — Constitutional amendments",
+    "url": "https://www.joradp.dz/FTP/jo-francais/2026/F2026022.pdf"
+   },
+   {
+    "title": "Catalan government trade portal — Presidential election timetable",
+    "url": "https://tradeportal.accio.gencat.cat/ca/mercats-potencials/algeria/marc-politic"
+   },
+   {
+    "title": "SIPRI — Arms transfers to North Africa",
+    "url": "https://www.sipri.org/commentary/topical-backgrounder/2025/recent-trends-international-arms-transfers-middle-east-and-north-africa"
+   },
+   {
+    "title": "SIPRI — International arms transfers and Algerian reporting gaps",
+    "url": "https://www.sipri.org/sites/default/files/2026-03/fs_2603_at_2025.pdf"
+   },
+   {
+    "title": "Sonatrach — Energy cooperation agreement with Eni",
+    "url": "https://sonatrach.com/en/sonatrach-and-eni-sign-a-memorandum-of-understanding-in-the-field-of-hydrocarbons-energy-transition-and-renewable-energies/"
+   },
+   {
+    "title": "UN Treaty Collection — Admission of states",
+    "url": "https://treaties-prod.un.org/pages/ViewDetails.aspx?chapter=1&clang=_en&mtdsg_no=I-2&src=TREATY"
+   },
+   {
+    "title": "African Union — Member states and accession dates",
+    "url": "https://www.au.int/en/AU_Member_States"
+   },
+   {
+    "title": "African Union — Transition from OAU to AU",
+    "url": "https://www.au.int/en/overview"
+   },
+   {
+    "title": "Algerian Foreign Ministry — Arab League membership",
+    "url": "https://mfa.gov.dz/foreign-policy/multilateral-relations/algeria-league-of-arab-states-1"
+   },
+   {
+    "title": "OPEC — Member countries",
+    "url": "https://www.opec.org/member-countries.html"
+   },
+   {
+    "title": "OPEC — Membership chronology",
+    "url": "https://opec.org/assets/assetdb/children-book-english-1.pdf"
+   },
+   {
+    "title": "OIC news federation — Member states",
+    "url": "https://www.una-oic.org/en/countries/"
+   },
+   {
+    "title": "NAM chairmanship — Member states",
+    "url": "https://nam.go.ug/sites/default/files/2023-09/Protocol%20and%20Administrative%20Guidelines%20for%20NAM%20Summit%202024.pdf"
+   },
+   {
+    "title": "Orbis — NAM membership chronology",
+    "url": "https://learnorbis.com/world/alliances/non-aligned-movement"
+   },
+   {
+    "title": "Algerian Foreign Ministry — Founding treaty",
+    "url": "https://www.mfa.gov.dz/foreign-policy/multilateral-relations/algeria-arab-maghreb-union"
+   },
+   {
+    "title": "NATO — Mediterranean Dialogue",
+    "url": "https://www.nato.int/en/what-we-do/partnerships-and-cooperation/mediterranean-dialogue"
+   },
+   {
+    "title": "OSCE — Mediterranean partnership and Decision 94",
+    "url": "https://www.osce.org/files/f/documents/5/d/132176.pdf"
+   },
+   {
+    "title": "New Development Bank — Members",
+    "url": "https://www.ndb.int/about-ndb/members/"
+   },
+   {
+    "title": "BRICS — Rio de Janeiro declaration and partnership categories",
+    "url": "https://brics.br/en/documents/presidency-documents/250705-brics-leaders-declaration-en.pdf/%40%40download/file"
+   }
+  ]
+ },
+ "andorra": {
+  "country": "Andorra",
+  "checked": "2026-12-26",
+  "system": "Parliamentary constitutional co-principality",
+  "inPractice": "The two co-princes jointly serve as heads of state. Parliament chooses the prime minister, who exercises most executive power.",
+  "leaders": [
+   {
+    "role": "Co-princes",
+    "name": "Emmanuel Macron, and Josep-Lluís Serrano Pentinat, bishop of Urgell",
+    "since": "2017 and 2025"
+   },
+   {
+    "role": "Head of government",
+    "name": "Xavier Espot Zamora",
+    "since": "2019-05-16"
+   }
+  ],
+  "ruling": "Democrats for Andorra and Committed Citizens parliamentary majority",
+  "groups": [
+   {
+    "name": "Council of Europe",
+    "short": "CoE",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Organization for Security and Co-operation in Europe",
+    "short": "OSCE",
+    "status": "member",
+    "note": "Formally called a participating State."
+   },
+   {
+    "name": "International Organisation of La Francophonie",
+    "short": "OIF",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "European Union",
+    "short": "EU",
+    "status": "partner",
+    "note": "Association agreement signed, awaiting ratification. Neither member nor candidate."
+   },
+   {
+    "name": "North Atlantic Treaty Organization",
+    "short": "NATO",
+    "status": "non-member",
+    "note": "Andorra declares a policy of active neutrality."
+   }
+  ],
+  "ties": [
+   {
+    "with": "France and Spain",
+    "strength": "strong",
+    "treaty": true,
+    "reason": "A 1993 treaty requires consultations with both neighbours if Andorra's sovereignty, independence or territory is threatened."
+   }
+  ],
+  "election": {
+   "date": "2023-04-02",
+   "type": "General Council parliamentary election",
+   "result": "The Democrats-led alliance won 16 of 28 seats. Concord won five, Social Democrats three, Andorra Forward three and Action one.",
+   "previous": "In 2019 Democrats and independents won 11 seats, with Committed Citizens winning two separately.",
+   "trend": "The Democrats-led bloc increased from 13 to 16 seats, restoring its outright majority.",
+   "whyNoTrend": null,
+   "observers": "Freedom House assessed the election as competitive, credible and well administered."
+  },
+  "next": {
+   "date": "2027",
+   "what": "General election expected in early 2027. A separate referendum on the EU association agreement remains undated."
+  },
+  "sources": [
+   {
+    "title": "OSCE/ODIHR — Andorra's constitutional and electoral framework",
+    "url": "https://odihr.osce.org/sites/default/files/f/documents/7/1/538860.pdf"
+   },
+   {
+    "title": "UN Protocol — Andorran co-princes and government",
+    "url": "https://www.un.org/dgacm/sites/www.un.org.dgacm/files/Documents_Protocol/hspmfmlist.pdf"
+   },
+   {
+    "title": "Andorran government — New episcopal co-prince",
+    "url": "https://www.govern.ad/ca/w/josep-lluis-serrano-pentinat-es-el-nou-coprincep-episcopal"
+   },
+   {
+    "title": "Andorran government — Espot takes office",
+    "url": "https://www.govern.ad/ca/w/xavier-espot-jura-el-carrec-de-cap-de-govern-1"
+   },
+   {
+    "title": "Democrats — Identification of governing parliamentary groups",
+    "url": "https://democrates.ad/la-majoria-proposa-17-transaccions-a-les-propostes-de-resolucio-de-loposicio/"
+   },
+   {
+    "title": "European External Action Service — Andorran parliamentary majority",
+    "url": "https://data.consilium.europa.eu/doc/document/WK-3179-2026-INIT/en/pdf"
+   },
+   {
+    "title": "Andorran government — Official 2023 election results",
+    "url": "https://www.govern.ad/ca/w/les-eleccions-generals-donen-16-consellers-a-democrates-cc-aco-up-3-a-concordia-3-al-partit-socialdemocrata-progressistes-sdp-3-a-andorra-endavant-i-1-a-accio-1"
+   },
+   {
+    "title": "Andorran government — Official 2019 election results",
+    "url": "https://www.govern.ad/ca/w/democrates-obte-11-consellers-i-es-la-forca-mes-votada-en-les-eleccions-generals-1"
+   },
+   {
+    "title": "Freedom House — Election assessment and party breakdown",
+    "url": "https://freedomhouse.org/country/andorra/freedom-world/2024"
+   },
+   {
+    "title": "La Veu Lliure — Espot outlines election timetable",
+    "url": "https://laveulliure.ad/ca/article/espot-situa-la-convocatoria-de-les-eleccions-generals-entre-mitjans-de-febrer-i-principis"
+   },
+   {
+    "title": "Andorran government — Referendum commitment",
+    "url": "https://www.govern.ad/es/w/andorra-signa-l-acord-d-associacio-amb-la-unio-europea-i-obre-la-fase-de-ratificacio"
+   },
+   {
+    "title": "Spanish Official Gazette — Treaty of good neighbourliness, friendship and cooperation",
+    "url": "https://www.boe.es/buscar/doc.php?id=BOE-A-1993-16868"
+   },
+   {
+    "title": "UN Treaty Collection — Admission of states",
+    "url": "https://treaties-prod.un.org/pages/ViewDetails.aspx?chapter=1&clang=_en&mtdsg_no=I-2&src=TREATY"
+   },
+   {
+    "title": "Council of Europe — Andorra",
+    "url": "https://www.coe.int/en/web/portal/andorra"
+   },
+   {
+    "title": "OSCE — Decision 113 admitting Andorra",
+    "url": "https://www.osce.org/pc/20398"
+   },
+   {
+    "title": "OIF — Andorra membership",
+    "url": "https://www.francophonie.org/andorre-933"
+   },
+   {
+    "title": "NATO — Full membership list",
+    "url": "https://www.nato.int/en/about-us/organization/nato-member-countries"
+   },
+   {
+    "title": "Andorran Foreign Ministry — Active neutrality reaffirmed",
+    "url": "https://www.govern.ad/ca/w/imma-tor-reafirma-el-compromis-d-andorra-amb-una-neutralitat-activa-al-servei-de-la-pau-els-drets-humans-i-el-dret-internacional"
+   }
+  ]
+ },
+ "angola": {
+  "country": "Angola",
+  "checked": "2026-12-26",
+  "system": "Presidential republic",
+  "inPractice": "The winning parliamentary list's leader automatically becomes president. The MPLA has governed since independence, and opposition parties face unequal conditions.",
+  "leaders": [
+   {
+    "role": "President",
+    "name": "João Manuel Gonçalves Lourenço",
+    "since": "2017-09-26"
+   }
+  ],
+  "ruling": "Popular Movement for the Liberation of Angola (MPLA)",
+  "groups": [
+   {
+    "name": "African Union",
+    "short": "AU",
+    "status": "member",
+    "note": "Date follows Angola's account of admission to the predecessor OAU."
+   },
+   {
+    "name": "Southern African Development Community",
+    "short": "SADC",
+    "status": "member",
+    "note": "Founding member of the predecessor regional organization."
+   },
+   {
+    "name": "Economic Community of Central African States",
+    "short": "ECCAS",
+    "status": "member",
+    "note": "Previously an observer."
+   },
+   {
+    "name": "Community of Portuguese Language Countries",
+    "short": "CPLP",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Organization of the Petroleum Exporting Countries",
+    "short": "OPEC",
+    "status": "withdrawn",
+    "note": "Joined in 2007 and withdrew in 2024."
+   },
+   {
+    "name": "New Development Bank",
+    "short": "NDB",
+    "status": "candidate",
+    "note": "Approved as a member of the BRICS bank, but has not completed joining."
+   }
+  ],
+  "ties": [
+   {
+    "with": "China",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "China remains Angola's largest bilateral creditor, although its share of Angolan debt has been declining."
+   },
+   {
+    "with": "United States",
+    "strength": "some",
+    "treaty": false,
+    "reason": "The US development finance agency financed the Lobito Atlantic Railway with a $553 million loan, supporting mineral exports through Angola."
+   }
+  ],
+  "election": {
+   "date": "2022-08-24",
+   "type": "General election determining parliament and presidency",
+   "result": "MPLA won 51.17% and 124 of 220 seats. UNITA won 43.95% and 90 seats. Lourenço secured a second term.",
+   "previous": "In 2017 MPLA held 150 seats and UNITA 51.",
+   "trend": "The incumbent weakened considerably, losing 26 seats. UNITA gained 39 and MPLA lost its two-thirds majority.",
+   "whyNoTrend": null,
+   "observers": "African Union observers found generally peaceful voting but raised concerns about press freedom and access to information."
+  },
+  "next": {
+   "date": "2027-08",
+   "what": "General election expected. Lourenço is term-limited. The MPLA has selected Interior Minister Manuel Homem as its presidential candidate."
+  },
+  "sources": [
+   {
+    "title": "Angolan Constitution — Executive powers and presidential election",
+    "url": "https://www.rinar.gov.ao/docs/GERAL/CONSTITUICAO-DA-REPUBLICA-DE-ANGOLA.pdf"
+   },
+   {
+    "title": "UN Protocol — President and head of government",
+    "url": "https://www.un.org/dgacm/sites/www.un.org.dgacm/files/Documents_Protocol/hspmfmlist.pdf"
+   },
+   {
+    "title": "Freedom House — Angola political system and electoral conditions",
+    "url": "https://freedomhouse.org/uk/node/6670"
+   },
+   {
+    "title": "Reuters — MPLA leadership and presidential succession",
+    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/12/10/angola-ruling-party-names-interior-minister-as-candidate-for-presidential-election"
+   },
+   {
+    "title": "African Union — Final 2022 election results",
+    "url": "https://au.int/sites/default/files/documents/43570-doc-AU_Annual_Report_2022-English-Web.pdf"
+   },
+   {
+    "title": "IPU Parline — Angola 2017 results",
+    "url": "https://data.ipu.org/parliament/AO/AO-LC01/election/AO-LC01-E20170823/"
+   },
+   {
+    "title": "African Union — Preliminary election observation statement",
+    "url": "https://au.int/sites/default/files/pressreleases/42130-pr-Final_AUEOM_Preliminary_statement_for_24_Aug_2022_General_Elections_in_Angola.pdf"
+   },
+   {
+    "title": "UN Secretary-General — Central African electoral calendar",
+    "url": "https://digitallibrary.un.org/record/4135705/files/S_2026_944-EN.pdf"
+   },
+   {
+    "title": "Angolan Finance Ministry — 2027 budget explanatory report",
+    "url": "https://cms.minfin.gov.ao/api/assets/portal-minfin/e5783abb-8b6f-4e4e-a7eb-d5ba8f62e686/"
+   },
+   {
+    "title": "US International Development Finance Corporation — Lobito railway financing",
+    "url": "https://www.dfc.gov/media/press-releases/dfc-welcomes-us-first-bulk-vessel-delivery-copper-cathode-transported-lobito"
+   },
+   {
+    "title": "UN Treaty Collection — Admission of states",
+    "url": "https://treaties-prod.un.org/pages/ViewDetails.aspx?chapter=1&clang=_en&mtdsg_no=I-2&src=TREATY"
+   },
+   {
+    "title": "Angolan presidency — State of the nation address",
+    "url": "https://www.cipra.gov.ao/noticias/2387/discurso/abertura-do-ano-parlamentar/discurso-sobre-o-estado-da-nacao-2025"
+   },
+   {
+    "title": "African Union — Member states and conflicting accession date",
+    "url": "https://www.au.int/en/AU_Member_States"
+   },
+   {
+    "title": "SADC — Angola country profile",
+    "url": "https://www.sadc.int/member-states/angola"
+   },
+   {
+    "title": "African Union — ECCAS history and membership",
+    "url": "https://au.int/en/recs/eccas"
+   },
+   {
+    "title": "Portuguese government — CPLP membership",
+    "url": "https://www.sg.mai.gov.pt/pt/RelacoesInternacionais/OrganizacoesMultilaterais/CPLP/Pages/default.aspx"
+   },
+   {
+    "title": "NAM chairmanship — Member states",
+    "url": "https://nam.go.ug/sites/default/files/2023-09/Protocol%20and%20Administrative%20Guidelines%20for%20NAM%20Summit%202024.pdf"
+   },
+   {
+    "title": "Orbis — NAM membership chronology",
+    "url": "https://learnorbis.com/world/alliances/non-aligned-movement"
+   },
+   {
+    "title": "OPEC — Angola's withdrawal",
+    "url": "https://opec.org/assets/assetdb/children-book-english-1.pdf"
+   },
+   {
+    "title": "NDB — Prospective members as of November 2026",
+    "url": "https://www.ndb.int/wp-content/uploads/2026/11/NDB-Supplemental-Prospectus-November-2026.pdf"
+   },
+   {
+    "title": "New Development Bank — Membership categories",
+    "url": "https://www.ndb.int/about-ndb/members/"
+   }
+  ]
+ },
+ "antigua-and-barbuda": {
+  "country": "Antigua and Barbuda",
+  "checked": "2026-12-26",
+  "system": "Parliamentary constitutional monarchy",
+  "inPractice": "Governor-General Sir Rodney Williams represents the king. The prime minister and cabinet exercise executive power through their parliamentary majority.",
+  "leaders": [
+   {
+    "role": "King",
+    "name": "Charles III",
+    "since": "2022-09-08"
+   },
+   {
+    "role": "Prime minister",
+    "name": "Gaston Browne",
+    "since": "2014-06-13"
+   }
+  ],
+  "ruling": "Antigua and Barbuda Labour Party (ABLP)",
+  "groups": [
+   {
+    "name": "Commonwealth of Nations",
+    "short": "Commonwealth",
+    "status": "member",
+    "note": "Also a Commonwealth realm."
+   },
+   {
+    "name": "Caribbean Community",
+    "short": "CARICOM",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Organisation of Eastern Caribbean States",
+    "short": "OECS",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Regional Security System",
+    "short": "RSS",
+    "status": "member",
+    "note": "Regional mutual assistance arrangement, formalized by treaty in 1996."
+   },
+   {
+    "name": "Organization of American States",
+    "short": "OAS",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Bolivarian Alliance for the Peoples of Our America",
+    "short": "ALBA-TCP",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": null
+   }
+  ],
+  "ties": [
+   {
+    "with": "China",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "The prime minister calls China the country's most important development partner. It has financed the port, the airport and housing."
+   },
+   {
+    "with": "United States",
+    "strength": "some",
+    "treaty": false,
+    "reason": "The defence chief confirmed that US grants supplied the country's maritime surveillance system through an established Caribbean security programme."
+   }
+  ],
+  "election": {
+   "date": "2026-04-30",
+   "type": "House of Representatives general election",
+   "result": "ABLP won 15 of 17 seats. The United Progressive Party and Barbuda People's Movement won one each.",
+   "previous": "In 2023 ABLP won nine seats and the United Progressive Party six.",
+   "trend": "Browne's governing party gained six seats, while the principal opposition lost five.",
+   "whyNoTrend": null,
+   "observers": "OAS observers praised transparent, orderly voting and professional election administration."
+  },
+  "next": {
+   "date": "2031",
+   "what": "Next general election due under the normal five-year parliamentary term. An earlier dissolution remains possible."
+  },
+  "sources": [
+   {
+    "title": "Antigua PM says Antigua will stand with China despite consequences, Jamaica Observer",
+    "url": "https://www.jamaicaobserver.com/2026/10/15/antigua-pm-says-antigua-will-stand-china-despite-consequences/"
+   },
+   {
+    "title": "Government Information Service — Political system, monarch and governor-general",
+    "url": "https://gis.gov.ag/?page_id=138"
+   },
+   {
+    "title": "Associated Press — Gaston Browne sworn in",
+    "url": "https://www.ksl.com/article/30304734"
+   },
+   {
+    "title": "UK government — Meeting with Prime Minister Browne",
+    "url": "https://www.gov.uk/government/news/pm-meeting-with-the-prime-minister-of-antigua-and-barbuda-gaston-browne-3-november-2026"
+   },
+   {
+    "title": "CARICOM — Constitutional framework and governing majority",
+    "url": "https://caricom.org/wp-content/uploads/Report-CEOM-Antigua-and-Barbuda-April-2026.pdf"
+   },
+   {
+    "title": "UN Protocol — Alternative appointment dates",
+    "url": "https://www.un.org/dgacm/sites/www.un.org.dgacm/files/Documents_Protocol/hspmfmlist.pdf"
+   },
+   {
+    "title": "Antigua and Barbuda Electoral Commission — Declaration of results",
+    "url": "https://antiguanewsroom.com/wp-content/uploads/2026/05/Declaration-of-Results-2026-General-Elections.pdf"
+   },
+   {
+    "title": "OAS — First electoral observation report",
+    "url": "https://www.oas.org/fpdb/press/2026_EOM_ATG_General_Elections_First-Report_ENG.pdf"
+   },
+   {
+    "title": "Freedom House — 2023 election results",
+    "url": "https://freedomhouse.org/ku/node/6671"
+   },
+   {
+    "title": "Constitution — Parliamentary duration and election deadline",
+    "url": "https://constitutionnet.org/sites/default/files/Constitution%20of%20Antigua%20and%20Barbuda%2C%201981%2C%20Eng.pdf"
+   },
+   {
+    "title": "Antigua Observer — First sitting of the new parliament",
+    "url": "https://antiguaobserver.com/pm-calls-for-order-and-respect-in-new-parliament/"
+   },
+   {
+    "title": "AidData — Port of St John's financing agreement",
+    "url": "https://china.aiddata.org/projects/54912/"
+   },
+   {
+    "title": "Antiguan government — Chinese loans, grants and infrastructure assistance",
+    "url": "https://ab.gov.ag/pdf/budget/budget_speech_2019.pdf"
+   },
+   {
+    "title": "Antigua Observer — Defence chief explains US radar assistance",
+    "url": "https://antiguaobserver.com/chief-of-defence-staff-clarifies-status-of-us-surveillance-equipment-in-ab/"
+   },
+   {
+    "title": "UN Treaty Collection — Admission of states",
+    "url": "https://treaties-prod.un.org/pages/ViewDetails.aspx?chapter=1&clang=_en&mtdsg_no=I-2&src=TREATY"
+   },
+   {
+    "title": "Commonwealth Secretariat — Membership chronology",
+    "url": "https://thecommonwealth.org/history?hl=en-US"
+   },
+   {
+    "title": "OECS — Treaty of Basseterre founding signatories",
+    "url": "https://pressroom.oecs.int/collectivity-of-martinique-celebrates-the-36th-anniversary-of-the-oecs"
+   },
+   {
+    "title": "Regional Security System — History and founding members",
+    "url": "https://www.rss.org.bb/about/"
+   },
+   {
+    "title": "OAS General Assembly — Resolution admitting Antigua and Barbuda",
+    "url": "https://www.oas.org/en/sla/docs/ag03795E01.pdf"
+   },
+   {
+    "title": "ALBA-TCP — Member countries and accession dates",
+    "url": "https://www.albatcp.org/"
+   },
+   {
+    "title": "NAM — Havana summit membership list",
+    "url": "https://nam.go.ug/sites/default/files/2023-06/NAM%2014th%20Summit%20Final%20document%20Havana-Cuba%202006.pdf"
+   },
+   {
+    "title": "NAM chairmanship — Member states",
+    "url": "https://nam.go.ug/sites/default/files/2023-09/Protocol%20and%20Administrative%20Guidelines%20for%20NAM%20Summit%202024.pdf"
+   },
+   {
+    "title": "Orbis — NAM membership chronology",
+    "url": "https://learnorbis.com/world/alliances/non-aligned-movement"
+   }
+  ]
+ },
+ "argentina": {
+  "country": "Argentina",
+  "checked": "2026-12-26",
+  "system": "Federal presidential republic",
+  "inPractice": null,
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Javier Milei",
+    "since": "2023-12-10"
+   }
+  ],
+  "ruling": "La Libertad Avanza (Freedom Advances)",
+  "groups": [
+   {
+    "name": "Southern Common Market",
+    "short": "Mercosur",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Organization of American States",
+    "short": "OAS",
+    "status": "member",
+    "note": "Signed the founding charter in 1948. Ratified in 1956."
+   },
+   {
+    "name": "Inter-American Treaty of Reciprocal Assistance",
+    "short": "TIAR",
+    "status": "member",
+    "note": "Regional collective defence treaty, also called the Rio Treaty."
+   },
+   {
+    "name": "Group of Twenty",
+    "short": "G20",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Organisation for Economic Co-operation and Development",
+    "short": "OECD",
+    "status": "candidate",
+    "note": "Accession roadmap adopted in 2024."
+   },
+   {
+    "name": "North Atlantic Treaty Organization",
+    "short": "NATO",
+    "status": "non-member",
+    "note": "Requested global partnership in 2024. Approval remains unconfirmed."
+   },
+   {
+    "name": "BRICS",
+    "short": "BRICS",
+    "status": "non-member",
+    "note": "Declined an invitation to join in 2024."
+   }
+  ],
+  "ties": [
+   {
+    "with": "United States",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "Washington designated Argentina a major non-NATO ally. Their special forces completed 42 days of joint training in 2026."
+   },
+   {
+    "with": "China",
+    "strength": "some",
+    "treaty": false,
+    "reason": "Argentina drew 12 billion yuan from its currency swap with China's central bank in December 2026."
+   }
+  ],
+  "election": {
+   "date": "2025-10-26",
+   "type": "Legislative midterm elections",
+   "result": "Milei's La Libertad Avanza won 64 of 127 contested lower-house seats and 13 of 24 Senate seats.",
+   "previous": "Before the vote, the party held 38 lower-house seats of its own.",
+   "trend": "The governing right strengthened sharply. Its own lower-house bloc grew from 38 to 83 seats.",
+   "whyNoTrend": null,
+   "observers": null
+  },
+  "next": {
+   "date": "2027-10-24",
+   "what": "Presidential and legislative elections under the current electoral calendar."
+  },
+  "sources": [
+   {
+    "title": "Argentine government — National Constitution",
+    "url": "https://www.argentina.gob.ar/justicia/derechofacil/leysimple/constitucion-nacional"
+   },
+   {
+    "title": "Australian Foreign Ministry — Argentina's heads of state and government",
+    "url": "https://www.dfat.gov.au/geo/heads-of-government/argentina"
+   },
+   {
+    "title": "La Libertad Avanza's growth in the lower house, Ámbito",
+    "url": "https://www.ambito.com/politica/crecimiento-exponencial-la-libertad-avanza-diputados-pero-aun-necesita-los-votos-del-centro-n6206575/amp"
+   },
+   {
+    "title": "IPU — Argentina's 2023 elections and presidential inauguration",
+    "url": "https://data.ipu.org/parliament/ar/AR-LC01/election/AR-LC01-E20231022/"
+   },
+   {
+    "title": "IPU — Milei's governing party and 2025 elections",
+    "url": "https://data.ipu.org/parliament/ar/AR-UC01/election/AR-UC01-E20251026/"
+   },
+   {
+    "title": "Chequeado — Governing party's 2025 seat totals",
+    "url": "https://chequeado.com/el-explicador/la-libertad-avanza-gano-en-16-provincias-y-obtuvo-mas-del-40-de-los-votos-a-nivel-nacional/comment-page-1/"
+   },
+   {
+    "title": "Chequeado — Newly elected senators by party",
+    "url": "https://chequeado.com/el-explicador/de-patricia-bullrich-a-gerardo-zamora-uno-por-uno-quienes-son-los-24-senadores-electos-en-las-legislativas-2025/"
+   },
+   {
+    "title": "Chequeado — Argentina's 2027 election calendar",
+    "url": "https://chequeado.com/el-explicador/elecciones-2027-en-argentina-cuando-se-vota-para-presidente-y-que-provincias-ya-confirmaron-que-desdoblaran-los-comicios/"
+   },
+   {
+    "title": "National Electoral Chamber — Statutory election date",
+    "url": "https://www.electoral.gob.ar/nuevo/paginas/pdf/Normas%20electorales%202025.pdf#page=14"
+   },
+   {
+    "title": "US Federal Register — Argentina's major non-NATO ally designation",
+    "url": "https://www.govinfo.gov/content/pkg/FR-1998-01-26/html/98-1945.htm"
+   },
+   {
+    "title": "Argentine Defence Ministry — Joint US special forces exercise",
+    "url": "https://www.argentina.gob.ar/noticias/finalizo-el-primer-ejercicio-conjunto-y-combinado-de-fuerzas-de-operaciones-especiales"
+   },
+   {
+    "title": "Argentine Central Bank — Use of Chinese currency swap",
+    "url": "https://www.bcra.gob.ar/noticias/swap-con-el-banco-popular-de-china/"
+   },
+   {
+    "title": "UN member states and admission dates",
+    "url": "https://www.un.org/sites/un2.un.org/files/member_states.pdf#page=1"
+   },
+   {
+    "title": "Mercosur — Founding texts and Treaty of Asunción",
+    "url": "https://www.mercosur.int/en/documents/founding-texts"
+   },
+   {
+    "title": "Argentina — Ratification of the OAS Charter",
+    "url": "https://www.argentina.gob.ar/normativa/nacional/decreto_ley-328-1956-203468/texto"
+   },
+   {
+    "title": "UN Treaty Series — Argentina's OAS ratification",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20233/volume-233-A-1609-English_French.pdf#page=1"
+   },
+   {
+    "title": "UN Treaty Collection — Rio Treaty ratifications",
+    "url": "https://treaties.un.org/pages/showDetails.aspx?objid=0800000280163387"
+   },
+   {
+    "title": "Australian Foreign Ministry — G20 membership and history",
+    "url": "https://www.dfat.gov.au/trade/organisations/g20"
+   },
+   {
+    "title": "OECD — Argentina's accession process",
+    "url": "https://www.oecd.org/en/countries/argentina.html"
+   },
+   {
+    "title": "NATO — Argentina takes first step toward partnership",
+    "url": "https://www.nato.int/en/news-and-events/articles/news/2024/04/18/argentina-takes-first-step-toward-nato-partnership"
+   },
+   {
+    "title": "NATO — Global partners",
+    "url": "https://nato.int/en/what-we-do/partnerships-and-cooperation/relations-with-partners-across-the-globe"
+   },
+   {
+    "title": "EFE — Argentina formally declines BRICS membership",
+    "url": "https://efe.com/economia/2023-12-29/argentina-comunica-a-los-paises-del-brics-que-no-se-unira-a-ese-grupo/"
+   }
+  ]
+ },
+ "armenia": {
+  "country": "Armenia",
+  "checked": "2026-12-26",
+  "system": "Parliamentary republic",
+  "inPractice": null,
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Vahagn Khachaturyan",
+    "since": "2022-03-13"
+   },
+   {
+    "role": "Prime Minister",
+    "name": "Nikol Pashinyan",
+    "since": "2018-05-08"
+   }
+  ],
+  "ruling": "Civil Contract",
+  "groups": [
+   {
+    "name": "Collective Security Treaty Organization",
+    "short": "CSTO",
+    "status": "frozen",
+    "note": "Still formally a member, but has frozen its participation since 2024."
+   },
+   {
+    "name": "Commonwealth of Independent States",
+    "short": "CIS",
+    "status": "member",
+    "note": "Founding participant in the Alma-Ata agreement."
+   },
+   {
+    "name": "Eurasian Economic Union",
+    "short": "EAEU",
+    "status": "member",
+    "note": "Government proposes a referendum on future membership."
+   },
+   {
+    "name": "Council of Europe",
+    "short": "CoE",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Organization for Security and Co-operation in Europe",
+    "short": "OSCE",
+    "status": "member",
+    "note": "Formally called a participating State."
+   },
+   {
+    "name": "North Atlantic Treaty Organization",
+    "short": "NATO",
+    "status": "partner",
+    "note": "Partnership for Peace participant."
+   },
+   {
+    "name": "European Union",
+    "short": "EU",
+    "status": "partner",
+    "note": "Comprehensive partnership agreement. Formal candidacy unconfirmed."
+   },
+   {
+    "name": "Shanghai Cooperation Organisation",
+    "short": "SCO",
+    "status": "partner",
+    "note": "Dialogue partner. Memorandum signed in 2016."
+   },
+   {
+    "name": "Organization of the Black Sea Economic Cooperation",
+    "short": "BSEC",
+    "status": "member",
+    "note": "Founding participant."
+   }
+  ],
+  "ties": [
+   {
+    "with": "Russia",
+    "strength": "disputed",
+    "treaty": true,
+    "reason": "Russia maintains a military base and mutual assistance treaty. Moscow affirms security guarantees, while Pashinyan says the CSTO failed Armenia."
+   },
+   {
+    "with": "France",
+    "strength": "some",
+    "treaty": false,
+    "reason": "France supplies radar and other military equipment. The two countries signed a strategic partnership in May 2026."
+   },
+   {
+    "with": "United States",
+    "strength": "some",
+    "treaty": false,
+    "reason": "A strategic partnership covers defence cooperation. American and Armenian troops trained together in the 2026 Eagle Partner exercise."
+   }
+  ],
+  "election": {
+   "date": "2026-06-07",
+   "type": "Parliamentary election",
+   "result": "Civil Contract retained its majority with 49.74% and 64 of 105 seats. Strong Armenia won 29 seats and Armenia Alliance 12.",
+   "previous": "In 2021, Civil Contract won 53.9% and 71 of 107 seats.",
+   "trend": "The governing party lost seven seats and 4.2 percentage points but retained an outright majority.",
+   "whyNoTrend": null,
+   "observers": "OSCE observers found genuine choice and competent administration, alongside foreign pressure, polarized media coverage and allegations of vote-buying. Opposition parties rejected the results."
+  },
+  "next": {
+   "date": "2027-02-19",
+   "what": "Current EU civilian border-monitoring mandate expires. Constitutional and EU-related referendums are proposed for autumn 2027."
+  },
+  "sources": [
+   {
+    "title": "Constitution of Armenia",
+    "url": "https://www.president.am/en/constitution-2015"
+   },
+   {
+    "title": "Armenian presidency — Khachaturyan assumes office",
+    "url": "https://www.president.am/en/press-release/item/2022/03/13/President-Vahagn-Khachaturyans-inauguration-ceremony/"
+   },
+   {
+    "title": "Final election results in Armenia, JAMnews",
+    "url": "https://jam-news.net/final-election-results-in-armenia-pashinyans-party-wins-majority/"
+   },
+   {
+    "title": "Armenian government — Pashinyan's official biography and appointments",
+    "url": "https://www.primeminister.am/en/pm-pashinyan/"
+   },
+   {
+    "title": "OSCE/ODIHR — Parliamentary system and governing party",
+    "url": "https://odihr.osce.org/sites/default/files/documents/official_documents/2026/12/ARM%20Parliamentary%202026_%20Final%20Report_18.12.2026.pdf#page=8"
+   },
+   {
+    "title": "Armenian government — Security Council meeting chaired by Pashinyan",
+    "url": "https://www.primeminister.am/en/press-release/item/2026/12/23/Nikol-Pashinyan-Security-Council-meeting/"
+   },
+   {
+    "title": "OSCE/ODIHR — Final 2026 election results",
+    "url": "https://odihr.osce.org/sites/default/files/documents/official_documents/2026/12/ARM%20Parliamentary%202026_%20Final%20Report_18.12.2026.pdf#page=43"
+   },
+   {
+    "title": "OSCE/ODIHR — Final assessment of the 2026 election",
+    "url": "https://odihr.osce.org/sites/default/files/documents/official_documents/2026/12/ARM%20Parliamentary%202026_%20Final%20Report_18.12.2026.pdf#page=3"
+   },
+   {
+    "title": "OSCE/ODIHR — Official 2021 election results",
+    "url": "https://odihr.osce.org/sites/default/files/f/documents/5/4/502386_0.pdf#page=33"
+   },
+   {
+    "title": "IPU — Armenia's 2021 parliamentary election",
+    "url": "https://data.ipu.org/parliament/am/AM-LC01/election/AM-LC01-E20210620/"
+   },
+   {
+    "title": "EU Council — Current Armenia monitoring mission mandate",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/02/17/armenia-council-appoints-new-head-of-mission-for-european-union-mission-in-armenia/"
+   },
+   {
+    "title": "Armenpress — Pashinyan expects referendums in autumn 2027",
+    "url": "https://armenpress.am/en/article/1269165"
+   },
+   {
+    "title": "NEWS.am — Referendum dates remain undecided",
+    "url": "https://news.am/en/news/1082979"
+   },
+   {
+    "title": "Armenian Foreign Ministry — Russian military base and bilateral treaty",
+    "url": "https://www.mfa.am/en/bilateral-relations/ru"
+   },
+   {
+    "title": "Armenpress — Pashinyan confirms no request to remove Russian base",
+    "url": "https://armenpress.am/en/article/1260590"
+   },
+   {
+    "title": "Armenpress — Russian government maintains security guarantees apply",
+    "url": "https://armenpress.am/en/article/1268048"
+   },
+   {
+    "title": "Armenian prime minister — Criticism of CSTO security commitments",
+    "url": "https://www.primeminister.am/en/interviews-and-press-conferences/item/2024/02/23/Nikol-Pashinyan-Interview-France-24/"
+   },
+   {
+    "title": "Armenpress — French military equipment deliveries",
+    "url": "https://armenpress.am/en/article/1130884"
+   },
+   {
+    "title": "France–Armenia strategic partnership declaration",
+    "url": "https://www.primeminister.am/u_files/file/documents/Partenariat%20strat%C3%A9gique-fr-05_05_26.pdf#page=3"
+   },
+   {
+    "title": "Armenia–US comprehensive strategic partnership charter",
+    "url": "https://www.mfa.am/en/press-releases/2026/05/26/Armenia_USA/13973"
+   },
+   {
+    "title": "Armenian Defence Ministry — Eagle Partner participants",
+    "url": "https://www.mil.am/en/news/13275"
+   },
+   {
+    "title": "Armenian Defence Ministry — Eagle Partner exercise completed",
+    "url": "https://www.mil.am/en/news/13287"
+   },
+   {
+    "title": "UN member states and admission dates",
+    "url": "https://www.un.org/sites/un2.un.org/files/member_states.pdf#page=1"
+   },
+   {
+    "title": "Armenian Foreign Ministry — Founding CSTO membership",
+    "url": "https://www.mfa.am/en/international-organisations/1"
+   },
+   {
+    "title": "Armenpress — Russia reports no formal withdrawal application",
+    "url": "https://armenpress.am/en/article/1265276"
+   },
+   {
+    "title": "Armenian Foreign Ministry — CIS history and participation",
+    "url": "https://www.mfa.am/en/international-organisations/2"
+   },
+   {
+    "title": "Armenian Foreign Ministry — EAEU accession",
+    "url": "https://www.mfa.am/en/international-organisations/6"
+   },
+   {
+    "title": "Council of Europe — Armenia's membership",
+    "url": "https://www.coe.int/en/web/yerevan/armenia-and-the-council-of-europe"
+   },
+   {
+    "title": "OSCE — Armenia",
+    "url": "https://www.osce.org/country/armenia"
+   },
+   {
+    "title": "NATO — Partnership for Peace signatures",
+    "url": "https://www.nato.int/en/what-we-do/partnerships-and-cooperation/signatures-of-partnership-for-peace-framework-document"
+   },
+   {
+    "title": "Armenian Foreign Ministry — EU partnership agreement",
+    "url": "https://www.mfa.am/en/press-releases/2026/03/26/Armenia_EU/13853"
+   },
+   {
+    "title": "European Commission — Armenia had not submitted a membership application",
+    "url": "https://redmapl3.europarl.europa.eu/RedmapFront/media/reds_iMaQp_Asw/E-10-2026-002467-ASW/E-10-2026-002467-ASW_en.pdf#page=1"
+   },
+   {
+    "title": "SCO — Observers and dialogue partners",
+    "url": "https://eng.sectsco.org/20260306/2185663.html"
+   },
+   {
+    "title": "BSEC — Founding countries and history",
+    "url": "https://www.bsec-organization.org/faq"
+   }
+  ]
+ },
+ "australia": {
+  "country": "Australia",
+  "checked": "2026-12-26",
+  "system": "Federal parliamentary constitutional monarchy",
+  "inPractice": "The governor-general performs most royal duties. The prime minister leads the government through parliamentary support.",
+  "leaders": [
+   {
+    "role": "King of Australia",
+    "name": "Charles III",
+    "since": "2022-09-08"
+   },
+   {
+    "role": "Prime Minister",
+    "name": "Anthony Albanese",
+    "since": "2022-05-23"
+   }
+  ],
+  "ruling": "Australian Labor Party",
+  "groups": [
+   {
+    "name": "Commonwealth of Nations",
+    "short": "Commonwealth",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Australia, New Zealand and United States Security Treaty",
+    "short": "ANZUS",
+    "status": "member",
+    "note": "Foundation of Australia's US defence alliance."
+   },
+   {
+    "name": "Australia–United Kingdom–United States security partnership",
+    "short": "AUKUS",
+    "status": "member",
+    "note": "Nuclear-powered submarines and advanced defence technology."
+   },
+   {
+    "name": "Five Eyes intelligence partnership",
+    "short": "FVEY",
+    "status": "member",
+    "note": "Australia formally joined the underlying intelligence agreement in 1956."
+   },
+   {
+    "name": "Five Power Defence Arrangements",
+    "short": "FPDA",
+    "status": "member",
+    "note": "With Britain, Malaysia, New Zealand and Singapore."
+   },
+   {
+    "name": "Quadrilateral Security Dialogue",
+    "short": "Quad",
+    "status": "member",
+    "note": "Diplomatic partnership with India, Japan and America. Revived in 2017."
+   },
+   {
+    "name": "North Atlantic Treaty Organization",
+    "short": "NATO",
+    "status": "partner",
+    "note": "Indo-Pacific partner. No NATO collective defence guarantee."
+   },
+   {
+    "name": "Organisation for Economic Co-operation and Development",
+    "short": "OECD",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Group of Twenty",
+    "short": "G20",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Pacific Islands Forum",
+    "short": "PIF",
+    "status": "member",
+    "note": "Regional political cooperation forum."
+   },
+   {
+    "name": "Asia-Pacific Economic Cooperation",
+    "short": "APEC",
+    "status": "member",
+    "note": "Founding economy."
+   }
+  ],
+  "ties": [
+   {
+    "with": "United States",
+    "strength": "strong",
+    "treaty": true,
+    "reason": "The ANZUS treaty underpins defence cooperation. US Marines have rotated through northern Australia annually since 2012."
+   },
+   {
+    "with": "Japan",
+    "strength": "strong",
+    "treaty": true,
+    "reason": "A reciprocal access treaty in force since 2023 facilitates joint military exercises and disaster response."
+   },
+   {
+    "with": "Papua New Guinea",
+    "strength": "strong",
+    "treaty": true,
+    "reason": "The Pukpuk treaty entered into force in 2026, creating a mutual defence alliance and closer military integration."
+   }
+  ],
+  "election": {
+   "date": "2025-05-03",
+   "type": "Federal general election and partial Senate election",
+   "result": "Labor won 94 of 150 lower-house seats and 16 of 40 contested Senate seats. The Liberal–National Coalition won 43 lower-house seats.",
+   "previous": "Labor won 77 of 151 lower-house seats in 2022.",
+   "trend": "The centre-left Labor government gained 17 lower-house seats, substantially increasing its majority.",
+   "whyNoTrend": null,
+   "observers": null
+  },
+  "next": {
+   "date": null,
+   "what": "Next ordinary combined federal election expected between 7 August 2027 and 20 May 2028. Polling day remains unset."
+  },
+  "sources": [
+   {
+    "title": "Parliamentary Education Office — Australia's system of government",
+    "url": "https://peo.gov.au/understand-our-parliament/how-parliament-works/system-of-government/introducing-system-of-government"
+   },
+   {
+    "title": "Royal Household — Accession of Charles III",
+    "url": "https://www.royal.uk/the-king"
+   },
+   {
+    "title": "Australian government — Anthony Albanese's biography",
+    "url": "https://www.pm.gov.au/about-prime-minister"
+   },
+   {
+    "title": "Australian prime minister — Christmas Day interview",
+    "url": "https://www.pm.gov.au/media/radio-interview-abc-radio-1"
+   },
+   {
+    "title": "Australian Electoral Commission — 2025 federal election report",
+    "url": "https://aec.gov.au/Elections/federal_elections/2025/2025-Federal-Election-Report.pdf#page=9"
+   },
+   {
+    "title": "ABC — 2025 federal election results",
+    "url": "https://www.abc.net.au/news/elections/federal/2025/results"
+   },
+   {
+    "title": "ABC — 2022 federal election results",
+    "url": "https://www.abc.net.au/news/elections/federal/2022/results"
+   },
+   {
+    "title": "Australian Parliamentary Budget Office — Next election window",
+    "url": "https://www.pbo.gov.au/sites/default/files/2026-05/PBO%20Activity%20Report%20-%202025-26%20Quarter%203.pdf#page=17"
+   },
+   {
+    "title": "IPU — Expected parliamentary election dates",
+    "url": "https://data.ipu.org/elections/?order=Country&sort=asc"
+   },
+   {
+    "title": "Australian Foreign Ministry — US defence alliance",
+    "url": "https://www.dfat.gov.au/geo/united-states-of-america/united-states-of-america-country-brief"
+   },
+   {
+    "title": "Australian Defence Ministry — US Marines begin Darwin rotation",
+    "url": "https://www.defence.gov.au/news-events/news/2026-05-15/us-marines-begin-darwin-rotation"
+   },
+   {
+    "title": "Australian Foreign Ministry — Japan defence cooperation and reciprocal access",
+    "url": "https://www.dfat.gov.au/geo/japan/japan-country-brief"
+   },
+   {
+    "title": "Australian government — Papua New Guinea alliance enters into force",
+    "url": "https://www.pm.gov.au/media/alliance-papua-new-guinea-enters-force"
+   },
+   {
+    "title": "UN member states and admission dates",
+    "url": "https://www.un.org/sites/un2.un.org/files/member_states.pdf#page=1"
+   },
+   {
+    "title": "Commonwealth — Australia",
+    "url": "https://thecommonwealth.org/our-member-countries/australia"
+   },
+   {
+    "title": "Australian Defence Ministry — AUKUS launch",
+    "url": "https://www.minister.defence.gov.au/statements/2021-09-16/joint-media-statement-australia-pursue-nuclear-powered-submarines-through-new-trilateral-enhanced-security-partnership"
+   },
+   {
+    "title": "AUKUS defence ministers' joint statement",
+    "url": "https://www.minister.defence.gov.au/statements/2026-05-30/joint-statement-aukus-defence-ministers-meeting"
+   },
+   {
+    "title": "Australian Signals Directorate — Intelligence partnerships",
+    "url": "https://www.asd.gov.au/about/history/asd-stories/2022-03-16-intelligence-partnerships"
+   },
+   {
+    "title": "Australian Defence Ministry — Five Power Defence Arrangements",
+    "url": "https://www.defence.gov.au/news-events/releases/2026-04-14/australia-strengthens-relationships-through-exercise-bersama-shield"
+   },
+   {
+    "title": "Japanese Foreign Ministry — Quad meetings and history",
+    "url": "https://www.mofa.go.jp/fp/nsp/page1e_000396.html"
+   },
+   {
+    "title": "NATO — Relations with Australia",
+    "url": "https://www.nato.int/en/what-we-do/partnerships-and-cooperation/relations-with-australia"
+   },
+   {
+    "title": "OECD — Convention and membership dates",
+    "url": "https://www.oecd.org/en/about/legal.html"
+   },
+   {
+    "title": "Australian Foreign Ministry — G20 membership and history",
+    "url": "https://www.dfat.gov.au/trade/organisations/g20"
+   },
+   {
+    "title": "Australian Foreign Ministry — Pacific regional organisations",
+    "url": "https://www.dfat.gov.au/international-relations/regional-architecture/pacific-islands/pacific-islands-regional-organisation"
+   },
+   {
+    "title": "APEC — Member economies and accession dates",
+    "url": "https://www.apec.org/who-we-are/our-members"
+   }
+  ]
+ },
+ "austria": {
+  "country": "Austria",
+  "checked": "2026-12-26",
+  "system": "Federal parliamentary republic",
+  "inPractice": null,
+  "leaders": [
+   {
+    "role": "Federal President",
+    "name": "Alexander Van der Bellen",
+    "since": "2017-01-26"
+   },
+   {
+    "role": "Federal Chancellor",
+    "name": "Christian Stocker",
+    "since": "2025-03-03"
+   }
+  ],
+  "ruling": "People's Party (ÖVP), Social Democrats (SPÖ) and NEOS",
+  "groups": [
+   {
+    "name": "European Union",
+    "short": "EU",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "North Atlantic Treaty Organization",
+    "short": "NATO",
+    "status": "partner",
+    "note": "Permanently neutral since 1955. Partnership for Peace participant."
+   },
+   {
+    "name": "Council of Europe",
+    "short": "CoE",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Organization for Security and Co-operation in Europe",
+    "short": "OSCE",
+    "status": "member",
+    "note": "Original participant. Vienna hosts the secretariat."
+   },
+   {
+    "name": "Organisation for Economic Co-operation and Development",
+    "short": "OECD",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "European Sky Shield Initiative",
+    "short": "ESSI",
+    "status": "member",
+    "note": "Joint air-defence purchasing programme with a neutrality safeguard."
+   }
+  ],
+  "ties": [
+   {
+    "with": "Germany",
+    "strength": "some",
+    "treaty": false,
+    "reason": "Austria signed an agreement with Germany to purchase air-defence equipment jointly through the German-led European Sky Shield Initiative."
+   }
+  ],
+  "election": {
+   "date": "2024-09-29",
+   "type": "National Council election",
+   "result": "The far-right Freedom Party won 57 of 183 seats, ÖVP 51, SPÖ 41, NEOS 18 and Greens 16. The Freedom Party remained outside government.",
+   "previous": "In 2019, ÖVP won 71 seats, SPÖ 40, Freedom Party 31, Greens 26 and NEOS 15.",
+   "trend": "A substantial shift right. The Freedom Party gained 26 seats and became the largest party for the first time.",
+   "whyNoTrend": null,
+   "observers": null
+  },
+  "next": {
+   "date": "2028",
+   "what": "Presidential election. Van der Bellen cannot seek a third consecutive term."
+  },
+  "sources": [
+   {
+    "title": "European Union — Austria's political system",
+    "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/austria_en"
+   },
+   {
+    "title": "Austrian presidency — Van der Bellen's biography",
+    "url": "https://www.bundespraesident.at/aktuelles/detail/lebenslauf-alexander-van-der-bellen"
+   },
+   {
+    "title": "Austrian Federal Chancellery — Christian Stocker",
+    "url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/bundeskanzler-christian-stocker.html"
+   },
+   {
+    "title": "Austrian Federal Chancellery — Government and coalition composition",
+    "url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/geschichte/regierungen-seit-1945"
+   },
+   {
+    "title": "Federal Chancellery — Chancellor Stocker's government programme",
+    "url": "https://www.bundeskanzleramt.gv.at/bundeskanzleramt/nachrichten-der-bundesregierung/2026/12/bundeskanzler-stocker-leistungsfaehigen-und-guten-staat-noch-besser-machen.html"
+   },
+   {
+    "title": "Austrian Parliament — National Council election seat totals",
+    "url": "https://www.parlament.gv.at/recherchieren/statistiken/personen-statistiken/zusammensetzung-nr/index.html"
+   },
+   {
+    "title": "IPU — Austria's 2024 election and previous results",
+    "url": "https://data.ipu.org/parliament/AT/AT-LC01/election/AT-LC01-E20240929/"
+   },
+   {
+    "title": "Austrian Youth Portal — Next presidential election and term limits",
+    "url": "https://www.jugendportal.at/alle-themen/demokratie-gesellschaft/bundespraesidentschaft/"
+   },
+   {
+    "title": "Austrian Defence Ministry — German-Austrian air-defence agreement",
+    "url": "https://www.bmlv.gv.at/cms/artikel.php?ID=12017"
+   },
+   {
+    "title": "Federal Chancellery — German initiative and Austrian participation",
+    "url": "https://www.bundeskanzleramt.gv.at/dam/jcr%3A3158f819-3329-4bd6-9c26-f9c40762f9c5/77_11_mrv.pdf#page=1"
+   },
+   {
+    "title": "UN member states and admission dates",
+    "url": "https://www.un.org/sites/un2.un.org/files/member_states.pdf#page=1"
+   },
+   {
+    "title": "NATO — Relations with Austria",
+    "url": "https://www.nato.int/en/what-we-do/partnerships-and-cooperation/relations-with-austria"
+   },
+   {
+    "title": "NATO — Partnership for Peace signatures",
+    "url": "https://www.nato.int/en/what-we-do/partnerships-and-cooperation/signatures-of-partnership-for-peace-framework-document"
+   },
+   {
+    "title": "Austrian Parliament — Constitutional declaration of permanent neutrality",
+    "url": "https://www.parlament.gv.at/dokument/unterlagen/Broschuere-80-70-30-final_BF.pdf#page=22"
+   },
+   {
+    "title": "UN Treaty Collection — Statute of the Council of Europe",
+    "url": "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=0800000280156b2e"
+   },
+   {
+    "title": "OSCE — Austria",
+    "url": "https://www.osce.org/country/austria"
+   },
+   {
+    "title": "OECD — Convention and membership dates",
+    "url": "https://www.oecd.org/en/about/legal.html"
+   }
+  ]
+ },
+ "azerbaijan": {
+  "country": "Azerbaijan",
+  "checked": "2026-12-26",
+  "system": "Unitary presidential republic",
+  "inPractice": "President Aliyev dominates government. Parliament rarely opposes government proposals, and restrictions on opposition and independent media limit political competition.",
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Ilham Aliyev",
+    "since": "2003-10-31"
+   },
+   {
+    "role": "Prime Minister",
+    "name": "Ali Asadov",
+    "since": "2019-10-08"
+   }
+  ],
+  "ruling": "New Azerbaijan Party (YAP)",
+  "groups": [
+   {
+    "name": "Commonwealth of Independent States",
+    "short": "CIS",
+    "status": "member",
+    "note": "Selected as a co-chair for 2027."
+   },
+   {
+    "name": "Council of Europe",
+    "short": "CoE",
+    "status": "member, absent",
+    "note": "Its delegation has stayed away from the assembly since a 2024 dispute."
+   },
+   {
+    "name": "Organization for Security and Co-operation in Europe",
+    "short": "OSCE",
+    "status": "member",
+    "note": "Formally called a participating State."
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Organization of Islamic Cooperation",
+    "short": "OIC",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Organization of Turkic States",
+    "short": "OTS",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "North Atlantic Treaty Organization",
+    "short": "NATO",
+    "status": "partner",
+    "note": "Partnership for Peace participant."
+   },
+   {
+    "name": "Collective Security Treaty",
+    "short": "CST",
+    "status": "left",
+    "note": "Did not renew the treaty. Never joined the subsequent CSTO."
+   },
+   {
+    "name": "OPEC and cooperating oil producers",
+    "short": "OPEC+",
+    "status": "partner",
+    "note": "Participating oil producer outside OPEC itself."
+   },
+   {
+    "name": "Shanghai Cooperation Organisation",
+    "short": "SCO",
+    "status": "partner",
+    "note": "Dialogue partner. Memorandum signed in 2016."
+   },
+   {
+    "name": "Organization for Democracy and Economic Development",
+    "short": "GUAM",
+    "status": "member",
+    "note": "Founding participant with Georgia, Ukraine and Moldova."
+   },
+   {
+    "name": "Organization of the Black Sea Economic Cooperation",
+    "short": "BSEC",
+    "status": "member",
+    "note": "Founding participant."
+   },
+   {
+    "name": "BRICS",
+    "short": "BRICS",
+    "status": "applied",
+    "note": "Applied in 2024. The outcome is unconfirmed."
+   }
+  ],
+  "ties": [
+   {
+    "with": "Turkey",
+    "strength": "strong",
+    "treaty": true,
+    "reason": "A mutual assistance treaty and the Shusha Declaration provide for security support, military training and joint defence projects."
+   },
+   {
+    "with": "Israel",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "Aliyev reported Israeli defence contracts worth $4.85 billion by 2016, establishing a substantial arms relationship."
+   },
+   {
+    "with": "United States",
+    "strength": "some",
+    "treaty": false,
+    "reason": "A strategic partnership charter signed on 1 December 2026 says both intend to expand defence sales, training and consultations."
+   }
+  ],
+  "election": {
+   "date": "2024-09-01",
+   "type": "Early parliamentary election",
+   "result": "The ruling New Azerbaijan Party won 68 of 125 seats. Independent candidates won 44 and ten other parties shared 13.",
+   "previous": null,
+   "trend": null,
+   "whyNoTrend": "Restrictions on opposition activity and independent media prevented genuine competition, making seat changes an unreliable measure of voter preferences.",
+   "observers": "OSCE observers found no genuine political alternatives and serious restrictions on freedoms and media, despite efficient election preparations."
+  },
+  "next": {
+   "date": "2029-11-04",
+   "what": "Expected regular parliamentary election, subject to an earlier election."
+  },
+  "sources": [
+   {
+    "title": "Constitution of Azerbaijan — Presidential and cabinet powers",
+    "url": "https://president.az/en/pages/view/azerbaijan/constitution/"
+   },
+   {
+    "title": "Australian Foreign Ministry — Azerbaijan's heads of state and government",
+    "url": "https://www.dfat.gov.au/geo/heads-of-government/azerbaijan"
+   },
+   {
+    "title": "Report.az — Aliyev's first inauguration",
+    "url": "https://report.az/en/domestic-politics/president-of-the-republic-of-azerbaijan-celebrates-his-birthday"
+   },
+   {
+    "title": "Azerbaijani Cabinet — Prime Minister Asadov's appointments",
+    "url": "https://nk.gov.az/az/rehberlik/azerbaycan-respublikasinin-bash-naziri"
+   },
+   {
+    "title": "Azerbaijani Cabinet — Asadov attends CIS meeting",
+    "url": "https://nk.gov.az/en/xeberler/matbuat-xidmatinin-malumati/bas-nazir-eli-esedov-moskvada-mdb-hokumet-bascilar-3593"
+   },
+   {
+    "title": "Azerbaijani presidency — Aliyev's presidential engagements",
+    "url": "https://president.az/en/articles/view/75422"
+   },
+   {
+    "title": "OSCE/ODIHR — Presidential powers, ruling party and parliamentary dissent",
+    "url": "https://odihr.osce.org/sites/default/files/f/documents/0/6/586281_0.pdf#page=7"
+   },
+   {
+    "title": "Council of Europe Parliamentary Assembly — Political freedoms in Azerbaijan",
+    "url": "https://pace.coe.int/en/files/36229/html"
+   },
+   {
+    "title": "OSCE/ODIHR — Final parliamentary election report and seat totals",
+    "url": "https://cdn.osce.org/sites/default/files/f/documents/3/f/586290.pdf#page=31"
+   },
+   {
+    "title": "OSCE — International observers find no genuine electoral competition",
+    "url": "https://odihr.osce.org/odihr/elections/575509"
+   },
+   {
+    "title": "OSCE/ODIHR — Azerbaijan parliamentary election final report",
+    "url": "https://odihr.osce.org/odihr/586290"
+   },
+   {
+    "title": "IPU — Azerbaijan's expected parliamentary election date",
+    "url": "https://data.ipu.org/elections/?order=Country&sort=asc"
+   },
+   {
+    "title": "Shusha Declaration on Azerbaijani–Turkish allied relations",
+    "url": "https://president.az/en/articles/view/52122/print"
+   },
+   {
+    "title": "Aliyev's statement on Israeli defence equipment purchases",
+    "url": "https://president.az/en/articles/view/22148"
+   },
+   {
+    "title": "Azerbaijani presidency — US strategic partnership signing ceremony",
+    "url": "https://president.az/en/articles/view/74890"
+   },
+   {
+    "title": "Azerbaijan–US comprehensive strategic partnership charter",
+    "url": "https://president.az/en/articles/view/74891"
+   },
+   {
+    "title": "UN member states and admission dates",
+    "url": "https://www.un.org/sites/un2.un.org/files/member_states.pdf#page=1"
+   },
+   {
+    "title": "Azerbaijani Foreign Ministry — CIS membership",
+    "url": "https://mfa.gov.az/en/category/regional-organisations/azerbaycan-musteqil-dovletler-birliyi-munasibetleri"
+   },
+   {
+    "title": "UN Treaty Collection — Council of Europe accession",
+    "url": "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=0800000280156b2e"
+   },
+   {
+    "title": "OSCE — Azerbaijan",
+    "url": "https://www.osce.org/country/azerbaijan"
+   },
+   {
+    "title": "Azerbaijani Foreign Ministry — Non-Aligned Movement membership",
+    "url": "https://www.mfa.gov.az/en/category/international-organisations/non-aligned-movement-nam"
+   },
+   {
+    "title": "Azerbaijani Foreign Ministry — OIC membership anniversary",
+    "url": "https://www.mfa.gov.az/index.php/en/news/no50021"
+   },
+   {
+    "title": "Azerbaijani Foreign Ministry — Organization of Turkic States",
+    "url": "https://mfa.gov.az/en/category/regional-teskilatlar/azerbaycan-turkdilli-dovletlerin-emekdasliq-surasi-tdes-munasibetleri"
+   },
+   {
+    "title": "NATO — Partnership for Peace signatures",
+    "url": "https://www.nato.int/en/what-we-do/partnerships-and-cooperation/signatures-of-partnership-for-peace-framework-document"
+   },
+   {
+    "title": "Armenian Foreign Ministry — Collective Security Treaty membership history",
+    "url": "https://www.mfa.am/en/international-organisations/1"
+   },
+   {
+    "title": "Azerbaijani Energy Ministry — Ten years of OPEC+ cooperation",
+    "url": "https://minenergy.gov.az/en/xeberler-arxivi/00974"
+   },
+   {
+    "title": "OPEC — Declaration of Cooperation framework",
+    "url": "https://www.opec.org/pr-detail/605-7-june-2026.html"
+   },
+   {
+    "title": "SCO — Observers and dialogue partners",
+    "url": "https://eng.sectsco.org/20260306/2185663.html"
+   },
+   {
+    "title": "GUAM — History and membership",
+    "url": "https://guam-organization.org/about-the-organization-for-democracy-and-economic-development-guam/"
+   },
+   {
+    "title": "BSEC — Founding countries and history",
+    "url": "https://www.bsec-organization.org/faq"
+   },
+   {
+    "title": "Report.az — Foreign Ministry confirms BRICS application",
+    "url": "https://report.az/en/foreign-politics/azerbaijan-officially-applies-for-brics-membership"
+   }
+  ]
+ }
+}

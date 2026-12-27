@@ -70,3 +70,9 @@ A printable one-page sheet for each country, in alphabetical order. Sheet #001 i
 - Print first, screen second: if a future country's extras can't fit the one printed page, keep the printed sheet clean and put the overflow in the HTML gallery, and note the choice here.
 
 
+
+## Political climate card
+
+`politics.json` holds one entry per country, keyed like `maptap_drills.json` (`albania`, `antigua-and-barbuda`). `apply_cotd_chrome.py` turns it into the "Political climate" card between the printed sheet and the photos, on every country page and on `index.html`. For a new country, add its entry before running the script; it names any published country that has none. The card is screen-only, because the printed sheet is full.
+
+Official memberships go in `groups`, with a `status` other than `member` for candidates, partners, observers, frozen or former members. Alignments outside those groups go in `ties`, each with a `reason` and a `strength` of `strong`, `some` or `disputed`; set `treaty` when a binding treaty backs it. Update `checked` whenever the facts are checked again, and after an election or a change of leader.
