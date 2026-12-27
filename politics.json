@@ -2138,5 +2138,1732 @@
     "url": "https://report.az/en/foreign-politics/azerbaijan-officially-applies-for-brics-membership"
    }
   ]
+ },
+ "bahamas": {
+  "country": "The Bahamas",
+  "checked": "2026-12-26",
+  "system": "Parliamentary constitutional monarchy",
+  "inPractice": null,
+  "leaders": [
+   {
+    "role": "King",
+    "name": "Charles III",
+    "since": "2022-09-08"
+   },
+   {
+    "role": "Prime Minister",
+    "name": "Philip Davis",
+    "since": "2021-09-17"
+   }
+  ],
+  "ruling": "Progressive Liberal Party (PLP)",
+  "groups": [
+   {
+    "name": "Commonwealth of Nations",
+    "short": "Commonwealth",
+    "status": "member",
+    "note": "Also a Commonwealth realm."
+   },
+   {
+    "name": "Caribbean Community",
+    "short": "CARICOM",
+    "status": "member",
+    "note": "Outside the Caribbean common market."
+   },
+   {
+    "name": "Organization of American States",
+    "short": "OAS",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Association of Caribbean States",
+    "short": "ACS",
+    "status": "member",
+    "note": "Founding signatory."
+   },
+   {
+    "name": "Community of Latin American and Caribbean States",
+    "short": "CELAC",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": null
+   }
+  ],
+  "ties": [
+   {
+    "with": "United States",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "The US Coast Guard assists coastal defence and drug interdiction through the joint Operation Bahamas, Turks and Caicos."
+   },
+   {
+    "with": "China",
+    "strength": "some",
+    "treaty": false,
+    "reason": "China agreed to provide a concessional loan for the New Providence specialty hospital."
+   }
+  ],
+  "election": {
+   "date": "2026-05-12",
+   "type": "House of Assembly general election",
+   "result": "The governing PLP won 33 of 41 seats. The opposition Free National Movement won eight.",
+   "previous": "16 September 2021: PLP 32 of 39 seats, Free National Movement seven.",
+   "trend": "PLP retained its large majority, although its seat share slipped from 82.1% to 80.5%.",
+   "whyNoTrend": null,
+   "observers": "CARICOM judged the election peaceful and broadly credible, while recommending greater independence for election administration."
+  },
+  "next": {
+   "date": "2031",
+   "what": "Next general election under the normal five-year parliamentary cycle. An earlier election is possible."
+  },
+  "sources": [
+   {
+    "title": "Royal Household – The King",
+    "url": "https://www.royal.uk/the-king"
+   },
+   {
+    "title": "Royal Household – The King's visit to The Bahamas",
+    "url": "https://www.royal.uk/news-and-activity/2026-08-26/announcement-the-king-and-queens-autumn-tour"
+   },
+   {
+    "title": "Royal Household – Coronation Day",
+    "url": "https://www.royal.uk/coronation-guide"
+   },
+   {
+    "title": "Prime Minister's Office – Davis sworn in",
+    "url": "https://opm.gov.bs/prime-minister-hon-philip-davis-pledges-to-govern-in-the-interests-of-all-bahamians/"
+   },
+   {
+    "title": "ZNS Bahamas – Prime Minister sworn in for second term",
+    "url": "https://znsbahamas.com/prime-minister-sworn-in/"
+   },
+   {
+    "title": "Prime Minister Davis's remarks at the Chabad Bahamas opening",
+    "url": "https://opm.gov.bs/prime-minister-davis-chabad-bahamas-jewish-center-opening/"
+   },
+   {
+    "title": "Commonwealth – The Bahamas General Election",
+    "url": "https://comsec-web-static.s3.eu-west-1.amazonaws.com/s3fs-public/2026-09/The%20Bahamas%20General%20Election_UPDF_0.pdf?VersionId=Rf7zV1RFqs5sCTz8hwqLDQXj6QU_myQY"
+   },
+   {
+    "title": "CARICOM election observation mission – The Bahamas",
+    "url": "https://znsbahamas.com/wp-content/uploads/2026/08/Report_of_the_CEOM_to_The_Bahamas_2026_.pdf#page=12"
+   },
+   {
+    "title": "Commonwealth – The Bahamas General Election",
+    "url": "https://thecommonwealth.org/publications/bahamas-general-election"
+   },
+   {
+    "title": "IFES – Bahamas House of Assembly election",
+    "url": "https://electionguide.herokuapp.com/elections/id/3820/"
+   },
+   {
+    "title": "Constitution of The Bahamas – Parliamentary duration and elections",
+    "url": "https://cdn.bahamas.gov.bs/tenant/tenanttgotb/documents/All%20Documents/Chap5Parliament-20240202175134.pdf#page=15"
+   },
+   {
+    "title": "State opening of Parliament",
+    "url": "https://opm.gov.bs/speech-from-the-throne-delivered-at-the-state-opening-of-parliament-2026/"
+   },
+   {
+    "title": "US State Department – Relations with The Bahamas",
+    "url": "https://2021-2025.state.gov/u-s-relations-with-the-bahamas/"
+   },
+   {
+    "title": "Prime Minister's Office – China-Bahamas hospital loan agreement",
+    "url": "https://opm.gov.bs/prime-minister-davis-framework-agreement-concessional-loan-new-providence-specialty-hospital/"
+   },
+   {
+    "title": "UN – Current member states and admission dates",
+    "url": "https://research.un.org/en/unmembers/currentmembers"
+   },
+   {
+    "title": "Commonwealth – Our history",
+    "url": "https://thecommonwealth.org/history"
+   },
+   {
+    "title": "CARICOM – Caribbean integration history",
+    "url": "https://www.caricomstats.org/E-CISTAR/2021/07/04/caricoms-integration-journey-not-all-gloom-and-doom/"
+   },
+   {
+    "title": "OAS – Annual audit, member states",
+    "url": "https://scm.oas.org/pdfs/2025/CP51607E.pdf#page=12"
+   },
+   {
+    "title": "ACS – Founding convention",
+    "url": "https://www.acs-aec.org/en/basic/convention-establishing-association-caribbean-states"
+   },
+   {
+    "title": "ASEAN Secretariat – CELAC membership and history",
+    "url": "https://asean.org/wp-content/uploads/2023/07/Overview-of-ASEAN-CELAC-Relations-as-of-July-2023.pdf#page=1"
+   },
+   {
+    "title": "NAM – Kampala summit membership list",
+    "url": "https://www.nam.go.ug/sites/default/files/2024-02/Kampala%20Final%20Outcome%20Document.pdf#page=282"
+   },
+   {
+    "title": "Non-Aligned Movement membership chronology",
+    "url": "https://bootcampmilitaryfitnessinstitute.com/2023/08/07/an-overview-of-the-non-aligned-movement/"
+   }
+  ]
+ },
+ "bahrain": {
+  "country": "Bahrain",
+  "checked": "2026-12-26",
+  "system": "Hereditary constitutional monarchy",
+  "inPractice": "The king controls government appointments and the upper chamber. Major opposition organisations are banned, sharply limiting electoral competition.",
+  "leaders": [
+   {
+    "role": "King, formerly Emir",
+    "name": "Hamad bin Isa Al Khalifa",
+    "since": "1999-03-06"
+   },
+   {
+    "role": "Crown Prince and Prime Minister",
+    "name": "Salman bin Hamad Al Khalifa",
+    "since": "2020-11-11"
+   }
+  ],
+  "ruling": "Al Khalifa royal family. Political parties are prohibited.",
+  "groups": [
+   {
+    "name": "United Nations Security Council",
+    "short": "UNSC",
+    "status": "member",
+    "note": "Non-permanent seat through 2027."
+   },
+   {
+    "name": "Gulf Cooperation Council",
+    "short": "GCC",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "League of Arab States",
+    "short": "Arab League",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Organisation of Islamic Cooperation",
+    "short": "OIC",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "North Atlantic Treaty Organization",
+    "short": "NATO",
+    "status": "partner",
+    "note": "Istanbul Cooperation Initiative participant, without NATO membership."
+   },
+   {
+    "name": "Shanghai Cooperation Organisation",
+    "short": "SCO",
+    "status": "partner",
+    "note": "Dialogue partner. Memorandum signed 14 July 2023."
+   },
+   {
+    "name": "OPEC and participating oil producers",
+    "short": "OPEC+",
+    "status": "partner",
+    "note": "Participating oil producer outside OPEC itself."
+   },
+   {
+    "name": "Board of Peace",
+    "short": "BoP",
+    "status": "member",
+    "note": "Founding charter signatory."
+   }
+  ],
+  "ties": [
+   {
+    "with": "United States",
+    "strength": "strong",
+    "treaty": true,
+    "reason": "Washington designated Bahrain a major non-NATO ally. A 2023 security treaty provides for consultations and coordinated responses to external aggression."
+   },
+   {
+    "with": "Saudi Arabia",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "Saudi security forces have stayed in Bahrain since 2011, and the two countries share the revenue of an offshore oilfield."
+   },
+   {
+    "with": "United Kingdom",
+    "strength": "strong",
+    "treaty": true,
+    "reason": "Britain established a naval support facility and joined the US-Bahrain security treaty in 2025."
+   }
+  ],
+  "election": {
+   "date": "2022-11-12",
+   "type": "Council of Representatives election, with runoffs on 19 November 2022",
+   "result": "Independents won most of the 40 elected seats. Eight women were elected. Six seats were decided in the first round.",
+   "previous": null,
+   "trend": null,
+   "whyNoTrend": "Major opposition groups were barred, political parties prohibited and the equally sized upper chamber appointed by the king.",
+   "observers": "Freedom House judged the election uncompetitive. Bertelsmann assessed Bahrain's elections as neither free nor fair."
+  },
+  "next": {
+   "date": "2027",
+   "what": "Parliamentary election expected. A royal order extended the current term by a year, to December 2027."
+  },
+  "sources": [
+   {
+    "title": "Constitution of Bahrain",
+    "url": "https://www.constituteproject.org/constitution/Bahrain_2017"
+   },
+   {
+    "title": "Bahrain's diplomatic academy – Advancing a Nation",
+    "url": "https://www.mbma.gov.bh/diplomatichistory/advancing-a-nation/"
+   },
+   {
+    "title": "Al Jazeera – Bahrain country profile",
+    "url": "https://www.aljazeera.com/amp/news/2005/5/7/bahrain-country-profile"
+   },
+   {
+    "title": "IFES – Bahrain country profile",
+    "url": "https://www.electionguide.org/countries/id/18/"
+   },
+   {
+    "title": "UK Government – Call with Bahrain's Prime Minister",
+    "url": "https://www.gov.uk/government/news/pm-call-with-the-crown-prince-of-bahrain-30-july-2026"
+   },
+   {
+    "title": "Freedom House – Bahrain",
+    "url": "https://freedomhouse.org/country/bahrain/freedom-world/2023"
+   },
+   {
+    "title": "Bertelsmann Transformation Index – Bahrain",
+    "url": "https://bti-project.org/en/reports/country-report/BHR"
+   },
+   {
+    "title": "Institute of Studies for Politics and Democracy – Bahrain elections",
+    "url": "https://ispd.org.cy/bahrain-2/"
+   },
+   {
+    "title": "International IDEA – Royal order postpones parliamentary elections",
+    "url": "https://www.idea.int/democracytracker/report/bahrain/april-2026"
+   },
+   {
+    "title": "US State Department – Comprehensive Security Integration and Prosperity Agreement",
+    "url": "https://2021-2025.state.gov/comprehensive-security-integration-and-prosperity-agreement/"
+   },
+   {
+    "title": "UK Treaty Series – Security agreement, Article II",
+    "url": "https://assets.publishing.service.gov.uk/media/6a8ec795f5b35599aec18ddd/TS_38.2026_Comprehensive_Security_Integration_and_Prosperity_Agreement.pdf#page=3"
+   },
+   {
+    "title": "Congressional Research Service – Bahrain and US policy",
+    "url": "https://www.everycrsreport.com/files/2023-03-24_95-1013_e7f8357039ec41c0714a4d55258603fc672fbab5.pdf#page=7"
+   },
+   {
+    "title": "UK Government – Trilateral defence working group",
+    "url": "https://www.gov.uk/government/news/joint-statement-from-the-kingdom-of-bahrain-united-kingdom-and-united-states-defence-working-group"
+   },
+   {
+    "title": "UN – Current member states and admission dates",
+    "url": "https://research.un.org/en/unmembers/currentmembers"
+   },
+   {
+    "title": "UN Security Council – Countries elected members",
+    "url": "https://main.un.org/securitycouncil/en/content/countries-elected-members"
+   },
+   {
+    "title": "GCC – Founding charter",
+    "url": "https://www.gcc-sg.org/en/AboutUs/Pages/Primarylaw.aspx"
+   },
+   {
+    "title": "Bahrain's diplomatic academy – Accomplishing Objectives",
+    "url": "https://www.mbma.gov.bh/diplomatichistory/accomplishing-objectives/"
+   },
+   {
+    "title": "OIC – Member states",
+    "url": "https://www.oic-oci.org/en/members"
+   },
+   {
+    "title": "NAM – Kampala summit membership list",
+    "url": "https://www.nam.go.ug/sites/default/files/2024-02/Kampala%20Final%20Outcome%20Document.pdf#page=282"
+   },
+   {
+    "title": "Non-Aligned Movement membership chronology",
+    "url": "https://bootcampmilitaryfitnessinstitute.com/2023/08/07/an-overview-of-the-non-aligned-movement/"
+   },
+   {
+    "title": "NATO – Istanbul Cooperation Initiative",
+    "url": "https://www.nato.int/en/what-we-do/partnerships-and-cooperation/istanbul-cooperation-initiative"
+   },
+   {
+    "title": "SCO – Observers and dialogue partners",
+    "url": "https://eng.sectsco.org/20260306/2185663.html"
+   },
+   {
+    "title": "OPEC – Declaration of Cooperation",
+    "url": "https://opec.org/pr-detail/457-10-dec-2016.html"
+   },
+   {
+    "title": "TASS – Board of Peace founding participants",
+    "url": "https://tass.com/world/2078079/amp"
+   }
+  ]
+ },
+ "bangladesh": {
+  "country": "Bangladesh",
+  "checked": "2026-12-26",
+  "system": "Parliamentary republic",
+  "inPractice": "The elected government returned to office after interim rule. The former governing Awami League was excluded from the parliamentary election.",
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Mirza Fakhrul Islam Alamgir",
+    "since": "2026-08-21"
+   },
+   {
+    "role": "Prime Minister",
+    "name": "Tarique Rahman",
+    "since": "2026-02-17"
+   }
+  ],
+  "ruling": "Bangladesh Nationalist Party (BNP)-led government",
+  "groups": [
+   {
+    "name": "Commonwealth of Nations",
+    "short": "Commonwealth",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Organisation of Islamic Cooperation",
+    "short": "OIC",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "South Asian Association for Regional Cooperation",
+    "short": "SAARC",
+    "status": "member",
+    "note": "Founding member and host of the first summit."
+   },
+   {
+    "name": "Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation",
+    "short": "BIMSTEC",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Developing Eight Organization for Economic Cooperation",
+    "short": "D-8",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "New Development Bank",
+    "short": "NDB",
+    "status": "member",
+    "note": "Bank membership is separate from BRICS membership."
+   }
+  ],
+  "ties": [
+   {
+    "with": "China",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "China supplied 73% of Bangladesh's arms imports during 2019–2023 and pledged over $2 billion in investments, loans and grants in 2025."
+   },
+   {
+    "with": "India",
+    "strength": "some",
+    "treaty": false,
+    "reason": "Despite political tensions, Bangladesh imports about 1,200 megawatts of electricity from India's Adani power station alone."
+   },
+   {
+    "with": "Russia",
+    "strength": "some",
+    "treaty": false,
+    "reason": "A Russian contractor is commissioning the Rooppur nuclear power plant, whose first unit began trial generation in 2026-11."
+   }
+  ],
+  "election": {
+   "date": "2026-02-12",
+   "type": "Parliamentary election",
+   "result": "The BNP won 209 seats and Jamaat-e-Islami 68. In August the new parliament elected Mirza Fakhrul as president.",
+   "previous": "In January 2024 the Awami League won 222 seats while the BNP boycotted.",
+   "trend": "Power shifted from the Awami League to the BNP. The Awami League was banned from taking part.",
+   "whyNoTrend": null,
+   "observers": "EU observers judged the vote credible and competitive, despite violence and the Awami League's exclusion."
+  },
+  "next": {
+   "date": "2031",
+   "what": "Next parliamentary election under the normal five-year cycle, unless Parliament dissolves earlier or constitutional rules change."
+  },
+  "sources": [
+   {
+    "title": "Constitution of Bangladesh",
+    "url": "https://www.constituteproject.org/constitution/Bangladesh_2018"
+   },
+   {
+    "title": "Prothom Alo – Mirza Fakhrul sworn in as president",
+    "url": "https://en.prothomalo.com/bangladesh/government/whhn66sqaq"
+   },
+   {
+    "title": "EU election observation mission – Bangladesh final report",
+    "url": "https://www.eeas.europa.eu/sites/default/files/2026/documents/EU%20EOM%20Bangladesh%202026%20FR%20COMPLETE.pdf"
+   },
+   {
+    "title": "Dhaka Tribune – Tarique at the helm",
+    "url": "https://www.dhakatribune.com/bangladesh/428511/a-year-after-homecoming-tarique-at-the-helm"
+   },
+   {
+    "title": "Dhaka Tribune – President calls for national unity",
+    "url": "https://www.dhakatribune.com/bangladesh/428546/president-calls-for-communal-harmony-national"
+   },
+   {
+    "title": "Prothom Alo – Previous presidents and elections",
+    "url": "https://en.prothomalo.com/amp/story/bangladesh/politics/96syjefjgn"
+   },
+   {
+    "title": "EU – Parliamentary election results and assessment",
+    "url": "https://www.eeas.europa.eu/sites/default/files/2026/documents/EU%20EOM%20Bangladesh%202026%20FR%20COMPLETE.pdf#page=44"
+   },
+   {
+    "title": "Dhaka Tribune – Election Commission announces 2024 results",
+    "url": "https://www.dhakatribune.com/bangladesh/election/336211/election-commission-announces-results-of-298-seats"
+   },
+   {
+    "title": "Dhaka Tribune – First sitting of the 13th Parliament",
+    "url": "https://www.dhakatribune.com/amp/bangladesh/parliament/405294/inaugural-sitting-of-13th-parliament-begins"
+   },
+   {
+    "title": "Congressional Research Service – Recent political developments in Bangladesh",
+    "url": "https://www.everycrsreport.com/reports/R48975.html"
+   },
+   {
+    "title": "Dhaka Tribune – Dependence on Indian electricity imports",
+    "url": "https://www.dhakatribune.com/amp/bangladesh/power-energy/426529/rooppur-plant-may-ease-bangladesh%E2%80%99s-reliance-on"
+   },
+   {
+    "title": "UN – Current member states and admission dates",
+    "url": "https://research.un.org/en/unmembers/currentmembers"
+   },
+   {
+    "title": "Commonwealth – Our history",
+    "url": "https://thecommonwealth.org/history"
+   },
+   {
+    "title": "OIC – Member states",
+    "url": "https://www.oic-oci.org/en/members"
+   },
+   {
+    "title": "NAM – Kampala summit membership list",
+    "url": "https://www.nam.go.ug/sites/default/files/2024-02/Kampala%20Final%20Outcome%20Document.pdf#page=282"
+   },
+   {
+    "title": "Non-Aligned Movement membership chronology",
+    "url": "https://bootcampmilitaryfitnessinstitute.com/2023/08/07/an-overview-of-the-non-aligned-movement/"
+   },
+   {
+    "title": "Dhaka Tribune – Bangladesh reaffirms SAARC commitment",
+    "url": "https://www.dhakatribune.com/bangladesh/foreign-affairs/403982/dhaka-committed-to-working-with-saarc-countries"
+   },
+   {
+    "title": "BIMSTEC – History",
+    "url": "https://bimstec.org/history"
+   },
+   {
+    "title": "D-8 – Establishment and founding members",
+    "url": "https://developing8.org/image/Booklet/6th-D-8-Summit.pdf#page=17"
+   },
+   {
+    "title": "New Development Bank – Members",
+    "url": "https://www.ndb.int/about-ndb/members/"
+   }
+  ]
+ },
+ "barbados": {
+  "country": "Barbados",
+  "checked": "2026-12-26",
+  "system": "Parliamentary republic",
+  "inPractice": null,
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Jeffrey Bostic",
+    "since": "2025-11-30"
+   },
+   {
+    "role": "Prime Minister",
+    "name": "Mia Mottley",
+    "since": "2018-05-25"
+   }
+  ],
+  "ruling": "Barbados Labour Party (BLP)",
+  "groups": [
+   {
+    "name": "Commonwealth of Nations",
+    "short": "Commonwealth",
+    "status": "member",
+    "note": "Remained a member after becoming a republic in 2021."
+   },
+   {
+    "name": "Caribbean Community",
+    "short": "CARICOM",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Regional Security System",
+    "short": "RSS",
+    "status": "member",
+    "note": "Founding participant in the Caribbean mutual security arrangement."
+   },
+   {
+    "name": "Organization of American States",
+    "short": "OAS",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Association of Caribbean States",
+    "short": "ACS",
+    "status": "member",
+    "note": "Founding signatory."
+   },
+   {
+    "name": "Community of Latin American and Caribbean States",
+    "short": "CELAC",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": null
+   }
+  ],
+  "ties": [
+   {
+    "with": "United States",
+    "strength": "some",
+    "treaty": false,
+    "reason": "The United States donated a $750,000 patrol vessel to the Barbados Defence Force for maritime security operations."
+   },
+   {
+    "with": "China",
+    "strength": "some",
+    "treaty": false,
+    "reason": "China provided grant funding worth 80 million Barbados dollars to rebuild the national stadium."
+   }
+  ],
+  "election": {
+   "date": "2026-02-11",
+   "type": "House of Assembly general election",
+   "result": "Mottley's BLP won all 30 seats with 69.83% of the vote. The Democratic Labour Party won none.",
+   "previous": "19 January 2022: BLP won all 30 seats with 69.26% of the vote.",
+   "trend": "No seat change. The BLP increased its vote share by 0.57 percentage points.",
+   "whyNoTrend": null,
+   "observers": "Commonwealth observers found the election credible, transparent and peaceful, with genuine competition."
+  },
+  "next": {
+   "date": "2029",
+   "what": "President Bostic's initial four-year term expires in 2029-11. A renewed term or parliamentary selection is possible."
+  },
+  "sources": [
+   {
+    "title": "Parliament Library – President of Barbados",
+    "url": "https://library.barbadosparliament-laws.com/president-of-barbados.html"
+   },
+   {
+    "title": "Government of Barbados – Prime Minister Mottley biography",
+    "url": "https://energy.gov.bb/staff/honourable-mia-amor-mottley-q-c-m-p/"
+   },
+   {
+    "title": "Reuters – Mottley wins third term",
+    "url": "https://www.investing.com/news/world-news/barbados-pm-mia-mottley-wins-third-election-with-a-clean-sweep-4501827"
+   },
+   {
+    "title": "Barbados Today – Prime Minister's independence address",
+    "url": "https://barbadostoday.bb/2026/11/30/pm-mottley-calls-for-renewed-national-commitment/"
+   },
+   {
+    "title": "Commonwealth – Barbados General Election",
+    "url": "https://comsec-web-static.s3.eu-west-1.amazonaws.com/s3fs-public/2026-06/Barbados%202026%20General%20Election%20Report.pdf"
+   },
+   {
+    "title": "Commonwealth – Election results and historical comparison",
+    "url": "https://comsec-web-static.s3.eu-west-1.amazonaws.com/s3fs-public/2026-06/Barbados%202026%20General%20Election%20Report.pdf?VersionId=iFpopQIWl1ZD5Qr1.vDnVwZjLikSJVsm#page=33"
+   },
+   {
+    "title": "Constitution of Barbados – Sections 32 and 34",
+    "url": "https://www.constituteproject.org/constitution/Barbados_2026?lang=en"
+   },
+   {
+    "title": "Barbados Today – US donates patrol vessel",
+    "url": "https://barbadostoday.bb/2025/12/19/us-donates-patrol-vessel-to-enhance-bdf-maritime-security/"
+   },
+   {
+    "title": "Barbados Ministry of Youth and Sports – National stadium redevelopment",
+    "url": "https://www.mysce.gov.bb/new_detail/79"
+   },
+   {
+    "title": "UN – Current member states and admission dates",
+    "url": "https://research.un.org/en/unmembers/currentmembers"
+   },
+   {
+    "title": "Commonwealth – Our history",
+    "url": "https://thecommonwealth.org/history"
+   },
+   {
+    "title": "Commonwealth Secretary-General – Barbados election statement",
+    "url": "https://thecommonwealth.org/news/statement-commonwealth-secretary-general-2026-general-election-barbados"
+   },
+   {
+    "title": "CARICOM – Caribbean integration history",
+    "url": "https://www.caricomstats.org/E-CISTAR/2021/07/04/caricoms-integration-journey-not-all-gloom-and-doom/"
+   },
+   {
+    "title": "Regional Security System – About us",
+    "url": "https://www.rss.org.bb/about"
+   },
+   {
+    "title": "OAS – Annual audit, member states",
+    "url": "https://scm.oas.org/pdfs/2025/CP51607E.pdf#page=12"
+   },
+   {
+    "title": "ACS – Founding convention",
+    "url": "https://www.acs-aec.org/en/basic/convention-establishing-association-caribbean-states"
+   },
+   {
+    "title": "ASEAN Secretariat – CELAC membership and history",
+    "url": "https://asean.org/wp-content/uploads/2023/07/Overview-of-ASEAN-CELAC-Relations-as-of-July-2023.pdf#page=1"
+   },
+   {
+    "title": "NAM – Kampala summit membership list",
+    "url": "https://www.nam.go.ug/sites/default/files/2024-02/Kampala%20Final%20Outcome%20Document.pdf#page=282"
+   },
+   {
+    "title": "Non-Aligned Movement membership chronology",
+    "url": "https://bootcampmilitaryfitnessinstitute.com/2023/08/07/an-overview-of-the-non-aligned-movement/"
+   }
+  ]
+ },
+ "belarus": {
+  "country": "Belarus",
+  "checked": "2026-12-26",
+  "system": "Presidential republic",
+  "inPractice": "Lukashenko dominates state institutions. Authorities suppress independent opposition, restrict media and prevent genuinely competitive national elections.",
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Alexander Lukashenko",
+    "since": "1994-07-20"
+   },
+   {
+    "role": "Prime Minister",
+    "name": "Alexander Turchin",
+    "since": "2025-03-10"
+   }
+  ],
+  "ruling": "Lukashenko-led presidential administration, supported by pro-government parties",
+  "groups": [
+   {
+    "name": "Collective Security Treaty Organization",
+    "short": "CSTO",
+    "status": "member",
+    "note": "Joined the underlying defence treaty in 1993-12."
+   },
+   {
+    "name": "Commonwealth of Independent States",
+    "short": "CIS",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Union State of Russia and Belarus",
+    "short": "Union State",
+    "status": "member",
+    "note": "Bilateral union with Russia."
+   },
+   {
+    "name": "Eurasian Economic Union",
+    "short": "EAEU",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Shanghai Cooperation Organisation",
+    "short": "SCO",
+    "status": "member",
+    "note": "Full member."
+   },
+   {
+    "name": "BRICS",
+    "short": "BRICS",
+    "status": "partner",
+    "note": "Partner country, without full membership."
+   },
+   {
+    "name": "New Development Bank",
+    "short": "NDB",
+    "status": "candidate",
+    "note": "Listed as prospective, pending formal accession."
+   },
+   {
+    "name": "Organization for Security and Co-operation in Europe",
+    "short": "OSCE",
+    "status": "member",
+    "note": "Official designation is participating State."
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": "Membership coexists with its Russian-led defence alliance."
+   },
+   {
+    "name": "NATO Partnership for Peace",
+    "short": "PfP",
+    "status": "suspended",
+    "note": "Practical cooperation suspended. Belarus never joined NATO."
+   },
+   {
+    "name": "European Union Eastern Partnership",
+    "short": "EaP",
+    "status": "suspended",
+    "note": "Belarus suspended participation. It is outside the EU."
+   },
+   {
+    "name": "Council of Europe cooperation",
+    "short": "CoE",
+    "status": "suspended",
+    "note": "Government participation suspended. Belarus never held full membership."
+   },
+   {
+    "name": "Board of Peace",
+    "short": "BoP",
+    "status": "member",
+    "note": "Listed among founding participants."
+   }
+  ],
+  "ties": [
+   {
+    "with": "Russia",
+    "strength": "strong",
+    "treaty": true,
+    "reason": "A bilateral security treaty provides mutual support against threats. Russia also supplies subsidised energy, and its forces used Belarus to invade Ukraine."
+   },
+   {
+    "with": "China",
+    "strength": "some",
+    "treaty": false,
+    "reason": "China maintains a comprehensive strategic partnership with Belarus, and their troops exercised together during Russia's Center-2026 drills."
+   }
+  ],
+  "election": {
+   "date": "2025-01-26",
+   "type": "Direct presidential election",
+   "result": "The election commission declared Lukashenko elected for a seventh term with 86.82%. Sergey Syrankov received 3.21%.",
+   "previous": null,
+   "trend": null,
+   "whyNoTrend": "Authorities excluded genuine opposition candidates and restricted independent media, preventing a meaningful comparison of popular support.",
+   "observers": "International IDEA documented repression. The OSCE could not observe properly because its invitation came too late."
+  },
+  "next": {
+   "date": "2029-02-25",
+   "what": "Next combined parliamentary and local elections, according to the election commission chair."
+  },
+  "sources": [
+   {
+    "title": "CSTO – Republic of Belarus government structure",
+    "url": "https://en.odkb-csto.org/countries/belarus/"
+   },
+   {
+    "title": "RFE/RL – Belarus before Lukashenko's inauguration",
+    "url": "https://www.rferl.org/a/belarus-independence-before-lukashenka-1991-1994/33034042.html"
+   },
+   {
+    "title": "Interfax – Turchin appointed prime minister",
+    "url": "https://interfax.com/newsroom/top-stories/110254/"
+   },
+   {
+    "title": "Chinese Foreign Ministry – Meeting with Prime Minister Turchin",
+    "url": "https://www.mfa.gov.cn/mfa_eng./xw/zyxw/202610/t20261031_12050711.html"
+   },
+   {
+    "title": "Congressional Research Service – Belarus overview",
+    "url": "https://www.everycrsreport.com/reports/IF10814.html"
+   },
+   {
+    "title": "International IDEA – Belarus presidential election",
+    "url": "https://www.idea.int/democracytracker/report/belarus/january-2025"
+   },
+   {
+    "title": "TASS – Election commission confirms final results",
+    "url": "https://tass.com/world/1907961/amp"
+   },
+   {
+    "title": "OSCE ODIHR – No election observation mission in Belarus",
+    "url": "https://odihr.osce.org/odihr/elections/584445"
+   },
+   {
+    "title": "EU and partners – Joint assessment of presidential election",
+    "url": "https://www.eeas.europa.eu/eeas/belarus-joint-statement-eu-australia-canada-new-zealand-and-uk-sham-presidential-elections_en"
+   },
+   {
+    "title": "Sputnik Belarus – Election commission chair announces next voting date",
+    "url": "https://sputnik.by/20261127/karpenko-nazval-datu-sleduyuschego-edinogo-dnya-golosovaniya-v-belarusi-1113166052.html"
+   },
+   {
+    "title": "Belarusian Yearbook – Constitutional changes to parliamentary terms",
+    "url": "https://nmn.media/yearbook/get/yearbook2022en.pdf#page=28"
+   },
+   {
+    "title": "Congressional Research Service – European election calendar",
+    "url": "https://www.everycrsreport.com/reports/R46858.html"
+   },
+   {
+    "title": "TASS – Russia ratifies security guarantees treaty with Belarus",
+    "url": "https://tass.com/defense/1920757"
+   },
+   {
+    "title": "Global Times – Chinese participation in Center-2026 exercises",
+    "url": "https://www.globaltimes.cn/page/202610/1371667.shtml"
+   },
+   {
+    "title": "UN – Current member states and admission dates",
+    "url": "https://research.un.org/en/unmembers/currentmembers"
+   },
+   {
+    "title": "CSTO – Charter entry into force and membership",
+    "url": "https://en.odkb-csto.org/news/news_odkb/dogovoru-o-kollektivnoy-bezopasnosti-30-let-odkb-20/"
+   },
+   {
+    "title": "TASS – Founding agreement of the CIS",
+    "url": "https://tass.com/society/1372631"
+   },
+   {
+    "title": "TASS – History and establishment of the Union State",
+    "url": "https://tass.com/society/2110955"
+   },
+   {
+    "title": "TASS – Eurasian Economic Union founding treaty",
+    "url": "https://tass.com/economy/812690"
+   },
+   {
+    "title": "SCO – Belarus becomes a full member",
+    "url": "https://eng.sectsco.org/20240706/1446016.html"
+   },
+   {
+    "title": "Russian Foreign Ministry announcement of BRICS partner countries",
+    "url": "https://tass.com/politics/1894443"
+   },
+   {
+    "title": "New Development Bank – Prospective members",
+    "url": "https://www.ndb.int/about-ndb/members/"
+   },
+   {
+    "title": "NDB – Supplemental prospectus",
+    "url": "https://www.ndb.int/wp-content/uploads/2026/11/NDB-Supplemental-Prospectus-November-2026.pdf#page=27"
+   },
+   {
+    "title": "OSCE – Belarus",
+    "url": "https://www.osce.org/country/belarus"
+   },
+   {
+    "title": "NAM – Kampala summit membership list",
+    "url": "https://www.nam.go.ug/sites/default/files/2024-02/Kampala%20Final%20Outcome%20Document.pdf#page=282"
+   },
+   {
+    "title": "Non-Aligned Movement membership chronology",
+    "url": "https://bootcampmilitaryfitnessinstitute.com/2023/08/07/an-overview-of-the-non-aligned-movement/"
+   },
+   {
+    "title": "NATO – Relations with Belarus",
+    "url": "https://www.nato.int/en/what-we-do/partnerships-and-cooperation/relations-with-belarus"
+   },
+   {
+    "title": "European Council – Eastern Partnership",
+    "url": "https://www.consilium.europa.eu/en/policies/eastern-partnership/"
+   },
+   {
+    "title": "Council of Europe – Relations with Belarusian authorities suspended",
+    "url": "https://www.coe.int/en/web/portal/-/committee-of-ministers-suspends-all-relations-with-the-belarusian-authorities"
+   },
+   {
+    "title": "TASS – Board of Peace founding participants",
+    "url": "https://tass.com/world/2078079/amp"
+   }
+  ]
+ },
+ "belgium": {
+  "country": "Belgium",
+  "checked": "2026-12-26",
+  "system": "Federal parliamentary constitutional monarchy",
+  "inPractice": "Power is shared between federal, regional and community governments. The federal cabinet is handling current affairs after failing to agree a budget.",
+  "leaders": [
+   {
+    "role": "King",
+    "name": "Philippe",
+    "since": "2013-07-21"
+   },
+   {
+    "role": "Caretaker Prime Minister",
+    "name": "Bart De Wever",
+    "since": "2025-02-03"
+   }
+  ],
+  "ruling": "Caretaker coalition of N-VA, MR, Les Engagés, Vooruit and CD&V",
+  "groups": [
+   {
+    "name": "European Union",
+    "short": "EU",
+    "status": "member",
+    "note": "Founding member, also in the euro area and Schengen."
+   },
+   {
+    "name": "North Atlantic Treaty Organization",
+    "short": "NATO",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Council of Europe",
+    "short": "CoE",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Organisation for Economic Co-operation and Development",
+    "short": "OECD",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Benelux Union",
+    "short": "Benelux",
+    "status": "member",
+    "note": "Economic union with Luxembourg and the Netherlands."
+   },
+   {
+    "name": "Organization for Security and Co-operation in Europe",
+    "short": "OSCE",
+    "status": "member",
+    "note": "Official designation is participating State."
+   },
+   {
+    "name": "International Organisation of La Francophonie",
+    "short": "OIF",
+    "status": "member",
+    "note": null
+   }
+  ],
+  "ties": [
+   {
+    "with": "United States",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "The US Army maintains a garrison at Chièvres Air Base, supporting American military operations in Europe."
+   },
+   {
+    "with": "Netherlands",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "The two navies share an operational command in both peacetime and wartime under their longstanding defence arrangements."
+   },
+   {
+    "with": "France",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "Belgium and France agreed a bilateral framework for closer cooperation on nuclear deterrence while retaining independent national decision-making."
+   }
+  ],
+  "election": {
+   "date": "2024-06-09",
+   "type": "Federal parliamentary, Chamber of Representatives",
+   "result": "N-VA remained largest with 24 of 150 seats. Vlaams Belang and MR each won 20. The eventual five-party coalition held 81.",
+   "previous": "26 May 2019: N-VA won 25 seats, Vlaams Belang 18 and MR 14. The two green parties held 21.",
+   "trend": "Rightward shift. MR gained six seats, Vlaams Belang gained two and the green parties fell from 21 to nine.",
+   "whyNoTrend": null,
+   "observers": null
+  },
+  "next": {
+   "date": null,
+   "what": "An early election is possible after the government's resignation on 12 December 2026, but no date is set. The regular one is due in 2029."
+  },
+  "sources": [
+   {
+    "title": "European Union – Belgium's political system",
+    "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/belgium_en"
+   },
+   {
+    "title": "Belgian Monarchy – Royal succession",
+    "url": "https://www.monarchie.be/en/for-children/history"
+   },
+   {
+    "title": "Prime Minister – Bart De Wever biography",
+    "url": "https://premier.be/en/biography"
+   },
+   {
+    "title": "IPU – Belgian election and government formation",
+    "url": "https://data.ipu.org/fr/parliament/BE/BE-LC01/election/BE-LC01-E20240609/"
+   },
+   {
+    "title": "Brussels Times – King accepts government resignation",
+    "url": "https://www.brusselstimes.com/belgium/2447454/whats-next-now-that-de-wevers-government-has-resigned"
+   },
+   {
+    "title": "Belgian Monarchy – King's Christmas address on the political crisis",
+    "url": "https://www.monarchie.be/fr/agenda/discours-de-sa-majeste-le-roi-a-loccasion-de-noel-et-du-nouvel-an-2"
+   },
+   {
+    "title": "Belgian Chamber – Federal election results 2024",
+    "url": "https://www.lachambre.be/kvvcr/pdf_sections/pri/fiche/en_09_02.pdf"
+   },
+   {
+    "title": "Belgian Chamber – Federal election results 2019",
+    "url": "https://www.dekamer.be/kvvcr/pdf_sections/pri/fiche/nl_09_03.pdf"
+   },
+   {
+    "title": "OSCE/ODIHR – Belgium election needs assessment",
+    "url": "https://odihr.osce.org/sites/default/files/f/documents/7/1/569376.pdf"
+   },
+   {
+    "title": "Belgian government – Regular election timetable",
+    "url": "https://news.belgium.be/fr/elections-application-martine-de-transmission-dinformation-et-de-totalisation-des-resultats"
+   },
+   {
+    "title": "Brussels Times – Opposition to proposed early elections",
+    "url": "https://www.brusselstimes.com/belgium/2460534/francophone-parties-reject-de-wevers-path-to-belgian-elections"
+   },
+   {
+    "title": "US Army – Change of command at Chièvres Air Base",
+    "url": "https://www.army.mil/article/293787/passing_the_guidon_a_new_chapter_for_usag_benelux"
+   },
+   {
+    "title": "Dutch Defence Ministry – Dutch and Belgian navies under one command",
+    "url": "https://www.defensie.nl/onderwerpen/i/internationale-samenwerking/maritiem-en-amfibisch/belgisch-en-nederlandse-marine-onder-1-bevel"
+   },
+   {
+    "title": "Belgian Prime Minister – Joint statement on Franco-Belgian nuclear deterrence cooperation",
+    "url": "https://premier.be/en/joint-statement-strengthening-franco-belgian-cooperation-forward-deterrence"
+   },
+   {
+    "title": "NATO – Member countries and accession history",
+    "url": "https://nato.int/en/about-us/organization/nato-member-countries"
+   },
+   {
+    "title": "Council of Europe – Belgium",
+    "url": "https://www.coe.int/en/web/portal/belgium"
+   },
+   {
+    "title": "OECD – Convention and membership dates",
+    "url": "https://www.oecd.org/en/about/legal.html"
+   },
+   {
+    "title": "Belgian Foreign Ministry – History of Benelux",
+    "url": "https://diplomatie.belgium.be/sites/default/files/downloads/2024/Op-ed%20Benelux%20Day%20-%20EN.pdf"
+   },
+   {
+    "title": "Benelux – Renewed treaty entered into force",
+    "url": "https://www.benelux.int/en/information-for-citizens/benelux-union/about-us/benelux-treaty/"
+   },
+   {
+    "title": "OSCE – Belgium",
+    "url": "https://www.osce.org/country/belgium"
+   },
+   {
+    "title": "OIF – Membership status and accession dates",
+    "url": "https://www.francophonie.org/sites/default/files/2019-09/Statut%20et%20adhesion.pdf"
+   },
+   {
+    "title": "United Nations – Member states and admission dates",
+    "url": "https://digitallibrary.un.org/record/169119/files/ST_CS_SER-F_345-EN.pdf#page=100"
+   }
+  ]
+ },
+ "belize": {
+  "country": "Belize",
+  "checked": "2026-12-26",
+  "system": "Parliamentary constitutional monarchy",
+  "inPractice": "Governor-General Froyla Tzalam represents the king. The elected parliamentary majority and prime minister direct government policy.",
+  "leaders": [
+   {
+    "role": "King of Belize",
+    "name": "Charles III",
+    "since": "2022-09-08"
+   },
+   {
+    "role": "Prime Minister",
+    "name": "John Briceño",
+    "since": "2020-11-12"
+   }
+  ],
+  "ruling": "People's United Party (PUP)",
+  "groups": [
+   {
+    "name": "Commonwealth of Nations",
+    "short": "Commonwealth",
+    "status": "member",
+    "note": "Also a Commonwealth realm sharing the British monarch."
+   },
+   {
+    "name": "Caribbean Community",
+    "short": "CARICOM",
+    "status": "member",
+    "note": "Joined before independence."
+   },
+   {
+    "name": "Organization of American States",
+    "short": "OAS",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Central American Integration System",
+    "short": "SICA",
+    "status": "member",
+    "note": "Previously an observer."
+   },
+   {
+    "name": "Association of Caribbean States",
+    "short": "ACS",
+    "status": "member",
+    "note": "Founding signatory in 1994."
+   },
+   {
+    "name": "Community of Latin American and Caribbean States",
+    "short": "CELAC",
+    "status": "member",
+    "note": "Regional political dialogue and cooperation."
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": null
+   }
+  ],
+  "ties": [
+   {
+    "with": "United Kingdom",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "Britain maintains a permanent army training unit in Belize and regularly conducts jungle warfare exercises there."
+   },
+   {
+    "with": "Taiwan",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "Taiwan provides development finance, including signed loans for employment programmes and improvements to the Philip Goldson Highway."
+   },
+   {
+    "with": "United States",
+    "strength": "some",
+    "treaty": false,
+    "reason": "US Southern Command supports Belize's counterdrug operations through Coast Guard equipment donations and logistical assistance."
+   }
+  ],
+  "election": {
+   "date": "2025-03-12",
+   "type": "General election, House of Representatives",
+   "result": "The governing People's United Party won 26 of 31 seats. The United Democratic Party won five.",
+   "previous": "11 November 2020: PUP won 26 seats and UDP five. Turnout was 81.86%.",
+   "trend": "No change in party seat totals. Turnout fell to 64.97%, down 16.89 percentage points.",
+   "whyNoTrend": null,
+   "observers": "OAS observers praised peaceful voting but urged constituency boundary changes to give voters more equal representation."
+  },
+  "next": {
+   "date": "2030-03",
+   "what": "Next general election expected by the IPU. An earlier dissolution is possible."
+  },
+  "sources": [
+   {
+    "title": "Australian Foreign Ministry – Belize heads of state and government",
+    "url": "https://www.dfat.gov.au/geo/heads-of-government/belize"
+   },
+   {
+    "title": "Royal Family – Accession of Charles III",
+    "url": "https://www.royal.uk/the-king?ch=1"
+   },
+   {
+    "title": "Government of Belize – Parliamentary and constitutional arrangements",
+    "url": "https://met.gov.bz/wp-content/uploads/2020/09/BelizeNCRIP_final2013.pdf#page=59"
+   },
+   {
+    "title": "US State Department – Belize election and prime minister's inauguration",
+    "url": "https://2021-2025.state.gov/wp-content/uploads/2021/09/BELIZE-2020-HUMAN-RIGHTS-REPORT.pdf"
+   },
+   {
+    "title": "Belize Ministry of Finance – Prime Minister John Briceño",
+    "url": "https://mof.gov.bz/minister-profile/"
+   },
+   {
+    "title": "Statistical Institute of Belize – General election results, table 8.10",
+    "url": "https://sib.org.bz/wp-content/uploads/2025_Abstract_of_Statistics.pdf#page=136"
+   },
+   {
+    "title": "Belize Coast Guard – Governor-General Tzalam attends anniversary",
+    "url": "https://bcg.gov.bz/belize-bcg-news/belize-coast-guard-celebrates-21-years-of-service-to-belize/"
+   },
+   {
+    "title": "Belize Elections and Boundaries Department – General election results",
+    "url": "https://elections.gov.bz/general-election-results/"
+   },
+   {
+    "title": "OAS – Preliminary election observation report",
+    "url": "https://www.oas.org/ext/DesktopModules/MVC/OASDnnModules/Views/Item/Download.aspx?id=1040&lang=1&type=1#page=2"
+   },
+   {
+    "title": "OAS – Electoral boundaries and voting equality recommendations",
+    "url": "https://www.oas.org/fpdb/press/2025_MOE_BLZ_Generales_Preliminar_ENG.pdf#page=8"
+   },
+   {
+    "title": "IPU Parline – Expected parliamentary election dates",
+    "url": "https://data.ipu.org/elections/"
+   },
+   {
+    "title": "Belize – Previous parliamentary dissolution and election proclamation",
+    "url": "https://agm.gov.bz/uploads/laws/67fe89a988013_SI_No._24_of_2025_Proclamation_Appointing_a_Day_for_the_General_Election_of_Members_of_the_House_of_Representatives.pdf"
+   },
+   {
+    "title": "British Army – Training Support Unit Belize",
+    "url": "https://www.army.mod.uk/learn-and-explore/global-operations/belize/"
+   },
+   {
+    "title": "Taiwan government – TaiwanICDF signs development agreements with Belize",
+    "url": "https://investtaiwan.nat.gov.tw/newsPage62605eng?lang=eng&search=62605"
+   },
+   {
+    "title": "Belize Coast Guard – Security cooperation with US Southern Command",
+    "url": "https://bcg.gov.bz/wp-content/uploads/2024/07/bcg-watchstander-june-2024.pdf#page=6"
+   },
+   {
+    "title": "Commonwealth – Belize joins the Commonwealth",
+    "url": "https://thecommonwealth.org/node/3685"
+   },
+   {
+    "title": "UN Treaty Series – Treaty establishing the Caribbean Community",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%20946/v946.pdf#page=22"
+   },
+   {
+    "title": "Belize National Trade Policy – CARICOM membership",
+    "url": "https://www.dgft.gov.bz/wp-content/uploads/2019/03/National-Trade-Policy-2019-2030.pdf"
+   },
+   {
+    "title": "OAS – Belize treaty signatures and ratifications",
+    "url": "https://www.oas.org/dil/treaties_signatories_ratifications_member_states_belize.htm"
+   },
+   {
+    "title": "Belize National Trade Policy – SICA accession",
+    "url": "https://www.dgft.gov.bz/wp-content/uploads/2019/03/National-Trade-Policy-2019-2030.pdf#page=53"
+   },
+   {
+    "title": "News 5 Belize – Belize becomes full SICA member",
+    "url": "https://archive.channel5belize.com/archives/19866"
+   },
+   {
+    "title": "UN Treaty Series – Convention establishing the Association of Caribbean States",
+    "url": "https://treaties.un.org/doc/Publication/UNTS/Volume%201895/v1895.pdf#page=16"
+   },
+   {
+    "title": "ACS – Belize membership",
+    "url": "https://www.acs-aec.org/en/news-release/belize-celebrates-40th-independence-anniversary"
+   },
+   {
+    "title": "Latin American and Caribbean Economic System – CELAC establishment and members",
+    "url": "https://www.sela.org/celac/celac/"
+   },
+   {
+    "title": "Belize Foreign Ministry – Diplomatic briefing on CELAC participation",
+    "url": "https://mfa.gov.bz/wp-content/uploads/2024/09/Diplomatic-Briefing-2024-Speech-by-the-Hon.-Francis-Fonseca.pdf#page=12"
+   },
+   {
+    "title": "Non-Aligned Movement – Communiqué admitting Belize",
+    "url": "https://digitallibrary.un.org/nanna/record/77701/files/A_36_566_S_14713-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=3"
+   },
+   {
+    "title": "NAM – Kampala summit membership list",
+    "url": "https://www.nam.go.ug/sites/default/files/2024-02/Kampala%20Final%20Outcome%20Document.pdf#page=282"
+   },
+   {
+    "title": "UN General Assembly – Admission of Belize",
+    "url": "https://digitallibrary.un.org/nanna/record/24624/files/A_36_PV.13-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=5"
+   }
+  ]
+ },
+ "benin": {
+  "country": "Benin",
+  "checked": "2026-12-26",
+  "system": "Presidential republic",
+  "inPractice": "The president heads the government. His supporting parties hold every National Assembly seat, and constitutional rules restrict campaigning between election periods.",
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Romuald Wadagni",
+    "since": "2026-05-24"
+   }
+  ],
+  "ruling": "Union Progressiste le Renouveau (UP-R) and Bloc Républicain (BR)",
+  "groups": [
+   {
+    "name": "African Union",
+    "short": "AU",
+    "status": "member",
+    "note": "Founding member of the predecessor Organisation of African Unity."
+   },
+   {
+    "name": "Economic Community of West African States",
+    "short": "ECOWAS",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "West African Economic and Monetary Union",
+    "short": "WAEMU",
+    "status": "member",
+    "note": "Shares the West African CFA franc."
+   },
+   {
+    "name": "Accra Initiative",
+    "short": "AI",
+    "status": "member",
+    "note": "Regional counterterrorism cooperation, reported largely inactive in 2025."
+   },
+   {
+    "name": "Conseil de l'Entente",
+    "short": "CE",
+    "status": "member",
+    "note": "West African political and development cooperation."
+   },
+   {
+    "name": "Community of Sahel-Saharan States",
+    "short": "CEN-SAD",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Organisation of Islamic Cooperation",
+    "short": "OIC",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": "Joined under its former name, Dahomey."
+   },
+   {
+    "name": "International Organisation of La Francophonie",
+    "short": "OIF",
+    "status": "member",
+    "note": null
+   }
+  ],
+  "ties": [
+   {
+    "with": "Nigeria",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "At Benin's request, Nigeria deployed fighter aircraft and ground troops to help defeat the attempted military coup in December 2025."
+   },
+   {
+    "with": "France",
+    "strength": "some",
+    "treaty": false,
+    "reason": "The French presidency confirmed that France supplied intelligence and logistical assistance against the December 2025 coup attempt."
+   },
+   {
+    "with": "European Union",
+    "strength": "some",
+    "treaty": false,
+    "reason": "The EU approved €35 million in military assistance during 2024, including surveillance equipment and training support."
+   }
+  ],
+  "election": {
+   "date": "2026-04-12",
+   "type": "Presidential and vice-presidential election",
+   "result": "Governing coalition candidate Romuald Wadagni won 94.27% against Paul Hounkpè's 5.73%. Official turnout was 63.57%.",
+   "previous": "11 April 2021: Patrice Talon won 86.30% of valid votes. Turnout was 50.63%.",
+   "trend": "The governing camp gained 7.97 percentage points, although exclusion of the main opposition limited meaningful comparison.",
+   "whyNoTrend": null,
+   "observers": "ECOWAS reported uneven campaigning and local irregularities. The Centre for Democracy and Development found peaceful voting but seriously weakened political competition."
+  },
+  "next": {
+   "date": "2033-01",
+   "what": "National Assembly election expected. The next presidential election is also due in 2033 under the seven-year term."
+  },
+  "sources": [
+   {
+    "title": "Benin government – President and cabinet",
+    "url": "https://www.gouv.bj/membres/"
+   },
+   {
+    "title": "Benin Presidency – Government decree signed by President Wadagni",
+    "url": "https://sgg.gouv.bj/doc/decret-2026-1097/download"
+   },
+   {
+    "title": "Constitutional Court – Final presidential result and commencement of office",
+    "url": "https://courconstitutionnelle.bj/files/decisions/EP26-002_23_avril_2026.pdf"
+   },
+   {
+    "title": "La Nation – Wadagni's first months in office",
+    "url": "https://lanation.bj/index.php/actualites/septennat-2026-2033-les-premieres-empreintes-de-romuald-wadagni"
+   },
+   {
+    "title": "La Nation – UP-R wins 60 seats and BR wins 49",
+    "url": "https://lanation.bj/actualites/10e-legislature-les-109-deputes-installes-dimanche-8-fevrier-prochain"
+   },
+   {
+    "title": "La Nation – Constitutional restrictions on political campaigning",
+    "url": "https://lanation.bj/index.php/actualites/treve-politique-une-pause-electorale-pas-une-mise-en-veilleuse-de-la-democratie"
+   },
+   {
+    "title": "Constitutional Court – Official presidential vote totals and percentages",
+    "url": "https://courconstitutionnelle.bj/files/decisions/EP26-001_16_avril_2026.pdf#page=7"
+   },
+   {
+    "title": "Constitutional Court – 2021 presidential vote totals",
+    "url": "https://courconstitutionnelle.bj/files/documents/1678270105_proclamation_des.pdf#page=3"
+   },
+   {
+    "title": "ECOWAS – Preliminary presidential election observation declaration",
+    "url": "https://lematinal.bj/wp-content/uploads/2026/04/FR_DECLARATION-PRELIMINAIRE-DE-CEDEAO-AU-BENIN-2026.pdf"
+   },
+   {
+    "title": "Centre for Democracy and Development – Erosion of political competition in Benin",
+    "url": "https://www.cddwestafrica.org/reports/benin-s-2026-vote-insecurity-political-re-engineering-and-the-erosion-of-competition/"
+   },
+   {
+    "title": "African Press Agency – Inauguration and exclusion of Les Démocrates",
+    "url": "https://apanews.net/benin-installs-new-president-as-predecessor-bows-out/"
+   },
+   {
+    "title": "IPU Parline – Expected National Assembly election",
+    "url": "https://data.ipu.org/elections/"
+   },
+   {
+    "title": "Nigerian Presidency – Military intervention requested by Benin",
+    "url": "https://statehouse.gov.ng/president-tinubu-commends-nigerias-armed-forces-for-protecting-democracy-in-benin-republic/"
+   },
+   {
+    "title": "Reuters – France provided logistical support to Benin",
+    "url": "https://www.marketscreener.com/news/france-provided-logistical-support-to-benin-to-thwart-coup-elysee-says-ce7d51d3d888f326"
+   },
+   {
+    "title": "EU Council – European Peace Facility assistance to Benin",
+    "url": "https://www.consilium.europa.eu/en/press/press-releases/2024/07/15/european-peace-facility-council-adopts-assistance-measures-in-support-of-the-beninese-armed-forces/pdf/"
+   },
+   {
+    "title": "African Union – Member states and admission dates",
+    "url": "https://au.int/en/AU_Member_States"
+   },
+   {
+    "title": "ECOWAS – Founding treaty and members",
+    "url": "https://www.ecowas.int/creation-history/"
+   },
+   {
+    "title": "West African Central Bank – Establishment of WAEMU",
+    "url": "https://www.bceao.int/index.php/fr/content/dates-cles"
+   },
+   {
+    "title": "IMF – WAEMU member countries and common policies",
+    "url": "https://www.elibrary.imf.org/view/journals/002/2026/154/002.2026.issue-154-en.pdf#page=9"
+   },
+   {
+    "title": "Institute for Security Studies – Accra Initiative founding members",
+    "url": "https://issafrica.org/iss-today/can-the-accra-initiative-prevent-terrorism-in-west-african-coastal-states"
+   },
+   {
+    "title": "Institute for Security Studies – Regional security cooperation gaps",
+    "url": "https://issafrica.org/iss-today/could-old-alliances-bridge-west-africa-s-security-cooperation-gaps"
+   },
+   {
+    "title": "Conseil de l'Entente – Charter and founding date",
+    "url": "https://conseildelentente.org/images/pdf/charte/charte_du_conseil_de_lentente.pdf"
+   },
+   {
+    "title": "African Union – CEN-SAD membership list",
+    "url": "https://au.int/sites/default/files/newsevents/workingdocuments/42897-wd-Africa_Business_Directory_-_OK.pdf#page=48"
+   },
+   {
+    "title": "Georges Vivien Houngbonon – Benin's accession to CEN-SAD",
+    "url": "https://www.memoireonline.com/07/09/2254/Bilan-et-perspectives-des-echanges-exterieurs-du-Benin-avec-les-pays-de-la-Cen-.html"
+   },
+   {
+    "title": "OIC Standing Committee – Member states and accession years",
+    "url": "https://www.comcec.org/member-states/"
+   },
+   {
+    "title": "Singham – New members at the Cairo Non-Aligned Summit",
+    "url": "https://www.freedomarchives.org/Documents/Finder/Black%20Liberation%20Disk/Black%20Power%21/SugahData/Books/Singham.S.pdf#page=106"
+   },
+   {
+    "title": "NAM – Kampala summit membership list",
+    "url": "https://www.nam.go.ug/sites/default/files/2024-02/Kampala%20Final%20Outcome%20Document.pdf#page=282"
+   },
+   {
+    "title": "OIF – Membership status and accession dates",
+    "url": "https://www.francophonie.org/sites/default/files/2019-09/Statut%20et%20adhesion.pdf"
+   },
+   {
+    "title": "United Nations – Member states and admission dates",
+    "url": "https://digitallibrary.un.org/record/169119/files/ST_CS_SER-F_345-EN.pdf#page=100"
+   }
+  ]
+ },
+ "bhutan": {
+  "country": "Bhutan",
+  "checked": "2026-12-26",
+  "system": "Democratic constitutional monarchy",
+  "inPractice": "The elected government directs policy. The king generally acts on the prime minister's advice and retains constitutional appointment powers.",
+  "leaders": [
+   {
+    "role": "King",
+    "name": "Jigme Khesar Namgyel Wangchuck",
+    "since": "2006-12-09"
+   },
+   {
+    "role": "Prime Minister",
+    "name": "Tshering Tobgay",
+    "since": "2024-01-28"
+   }
+  ],
+  "ruling": "People's Democratic Party (PDP)",
+  "groups": [
+   {
+    "name": "South Asian Association for Regional Cooperation",
+    "short": "SAARC",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Bay of Bengal Initiative for Multi-Sectoral Technical and Economic Cooperation",
+    "short": "BIMSTEC",
+    "status": "member",
+    "note": "Regional economic and security cooperation."
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": "Non-aligned despite close security cooperation with India."
+   },
+   {
+    "name": "Asia Cooperation Dialogue",
+    "short": "ACD",
+    "status": "member",
+    "note": "Pan-Asian intergovernmental cooperation forum."
+   }
+  ],
+  "ties": [
+   {
+    "with": "India",
+    "strength": "strong",
+    "treaty": true,
+    "reason": "A bilateral friendship treaty requires security cooperation. India also committed 100 billion rupees to Bhutan's 2024–2029 development plan."
+   }
+  ],
+  "election": {
+   "date": "2024-01-09",
+   "type": "National Assembly general election, final round",
+   "result": "The People's Democratic Party won 30 of 47 seats. Bhutan Tendrel Party won 17. Turnout was 65.6%.",
+   "previous": "18 October 2018: Druk Nyamrup Tshogpa won 30 seats and Druk Phuensum Tshogpa 17. PDP was eliminated in the primary.",
+   "trend": "Complete change of governing party. PDP returned from zero seats to 30, while the outgoing governing party lost all 30.",
+   "whyNoTrend": null,
+   "observers": "Freedom House described the election as free and fair, with a credible transfer of power."
+  },
+  "next": {
+   "date": "2028-04",
+   "what": "National Council upper-house election expected. The next National Assembly election is expected in 2029-01."
+  },
+  "sources": [
+   {
+    "title": "Constitution of Bhutan – Article 1",
+    "url": "https://cms.parliament.gov.bt/uploads/Constitution_Dzongkha_n_english_1a63683445.pdf#page=14"
+   },
+   {
+    "title": "Bhutan government – Transfer of the throne",
+    "url": "https://www.doat.gov.bt/11th-coronation-anniversary/"
+   },
+   {
+    "title": "Bhutan Foreign Ministry – Prime minister and cabinet receive royal appointments",
+    "url": "https://www.mfa.gov.bt/his-majesty-the-king-conferred-dakyen-to-prime-minister-speaker-and-cabinet-ministers-on-28th-january-2024/"
+   },
+   {
+    "title": "IPU – Tobgay formally begins his second term",
+    "url": "https://data.ipu.org/fr/parliament/BT/BT-LC01/election/BT-LC01-E20240109/"
+   },
+   {
+    "title": "Bhutan Foreign Ministry – Official visit by Prime Minister Tobgay",
+    "url": "https://www.mfa.gov.bt/press-release-770/"
+   },
+   {
+    "title": "Freedom House – Bhutan's constitutional and political arrangements",
+    "url": "https://freedomhouse.org/country/bhutan/freedom-world/2025"
+   },
+   {
+    "title": "Election Commission of Bhutan – Declaration of National Assembly results",
+    "url": "https://www.ecb.bt/wp-content/uploads/2024/01/GE-Results-Eng-10012024.pdf"
+   },
+   {
+    "title": "IPU – Bhutan National Assembly election 2018",
+    "url": "https://data.ipu.org/parliament/BT/BT-LC01/election/BT-LC01-E20181018/"
+   },
+   {
+    "title": "Bhutan Parliament – Annual report and election results",
+    "url": "https://cms.parliament.gov.bt/uploads/AR_2023_to2024_Final_94797cace2.pdf"
+   },
+   {
+    "title": "IPU Parline – Bhutan parliamentary election calendar",
+    "url": "https://data.ipu.org/elections/"
+   },
+   {
+    "title": "India-Bhutan Friendship Treaty – Security and national interests",
+    "url": "https://www.mea.gov.in/Images/pdf/india-bhutan-treaty-07.pdf"
+   },
+   {
+    "title": "Bhutan Foreign Ministry – Fifth India-Bhutan development cooperation talks",
+    "url": "https://www.mfa.gov.bt/joint-press-release-4/"
+   },
+   {
+    "title": "Bhutan Foreign Ministry – Regional engagements and SAARC membership",
+    "url": "https://www.mfa.gov.bt/regional-engagements/"
+   },
+   {
+    "title": "BIMSTEC – Sixth ministerial meeting welcoming Bhutan's accession",
+    "url": "https://bimstec.org/images/content_page_pdf/1697872755_6th%20MM%20Report.pdf"
+   },
+   {
+    "title": "Bhutan Foreign Ministry – BIMSTEC membership",
+    "url": "https://www.mfa.gov.bt/press-release-645/"
+   },
+   {
+    "title": "Bhutan Foreign Ministry – Non-Aligned Movement accession",
+    "url": "https://www.mfa.gov.bt/list-of-un-related-organizations-intergovernmental-organizations-of-which-bhutan-is-a-member/"
+   },
+   {
+    "title": "United Nations – Member states and admission dates",
+    "url": "https://digitallibrary.un.org/record/169119/files/ST_CS_SER-F_345-EN.pdf#page=100"
+   }
+  ]
  }
 }
