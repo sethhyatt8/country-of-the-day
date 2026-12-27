@@ -1,0 +1,22 @@
+{
+  "country": "The Bahamas",
+  "official_languages": [
+    "English"
+  ],
+  "official_languages_source": "https://en.wikipedia.org/wiki/The_Bahamas",
+  "strip_note": "Country name and “welcome” in the official language — sources in footer.",
+  "sources": "English (country name), English Wiktionary (welcome)",
+  "samples": [
+    {
+      "language": "English",
+      "script": "Latin script, left to right",
+      "dir": "ltr",
+      "lang": "en",
+      "country_name": "The Bahamas",
+      "country_name_source": "https://en.wikipedia.org/wiki/The_Bahamas",
+      "welcome": "Welcome",
+      "welcome_transliteration": "welcome",
+      "welcome_source": "English Wiktionary, welcome: https://en.wiktionary.org/wiki/welcome"
+    }
+  ]
+}

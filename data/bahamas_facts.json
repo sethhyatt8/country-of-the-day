@@ -1,0 +1,576 @@
+{
+  "country": "Bahamas",
+  "slug": "bahamas",
+  "iso_a2": "BS",
+  "iso_a3": "BHS",
+  "prepared": "2026-12-17",
+  "facts": {
+    "capital": {
+      "source": "Wikipedia, The Bahamas",
+      "source_url": "https://en.wikipedia.org/wiki/The_Bahamas",
+      "value": "Nassau"
+    },
+    "population": {
+      "value": 403033,
+      "year": 2025,
+      "source": "World Bank SP.POP.TOTL",
+      "source_url": "https://api.worldbank.org/v2/country/BHS/indicator/SP.POP.TOTL?format=json"
+    },
+    "area_km2": {
+      "source": "Wikipedia, The Bahamas",
+      "source_url": "https://en.wikipedia.org/wiki/The_Bahamas",
+      "value": 13880,
+      "label": "13,880 km²"
+    },
+    "provinces": {
+      "source": "Wikipedia, The Bahamas",
+      "source_url": "https://en.wikipedia.org/wiki/The_Bahamas",
+      "count": 32,
+      "label": "32 districts"
+    },
+    "region": {
+      "source": "Wikipedia, The Bahamas",
+      "source_url": "https://en.wikipedia.org/wiki/The_Bahamas",
+      "value": "Lucayan Archipelago · Atlantic Ocean"
+    },
+    "highest_point": {
+      "source": "Wikipedia, Mount Alvernia",
+      "source_url": "https://en.wikipedia.org/wiki/Mount_Alvernia",
+      "name": "Mount Alvernia",
+      "elevation_m": 63,
+      "lat": 24.29417,
+      "lon": -75.40833
+    },
+    "official_languages": {
+      "source": "Wikipedia, The Bahamas",
+      "source_url": "https://en.wikipedia.org/wiki/The_Bahamas",
+      "value": [
+        "English"
+      ],
+      "details": {
+        "country": "The Bahamas",
+        "official_languages": [
+          "English"
+        ],
+        "official_languages_source": "https://en.wikipedia.org/wiki/The_Bahamas",
+        "strip_note": "Country name and “welcome” in the official language — sources in footer.",
+        "sources": "English (country name), English Wiktionary (welcome)",
+        "samples": [
+          {
+            "language": "English",
+            "script": "Latin script, left to right",
+            "dir": "ltr",
+            "lang": "en",
+            "country_name": "The Bahamas",
+            "country_name_source": "https://en.wikipedia.org/wiki/The_Bahamas",
+            "welcome": "Welcome",
+            "welcome_transliteration": "welcome",
+            "welcome_source": "English Wiktionary, welcome: https://en.wiktionary.org/wiki/welcome"
+          }
+        ]
+      }
+    }
+  },
+  "main_exports": {
+    "year": 2024,
+    "source": "OEC Bahamas annual exports 2024",
+    "source_short": "OEC",
+    "source_url": "https://oec.world/en/profile/country/bhs",
+    "items": [
+      {
+        "name": "Refined petroleum",
+        "value_usd": "1.61B"
+      },
+      {
+        "name": "Passenger & cargo ships",
+        "value_usd": "103M"
+      },
+      {
+        "name": "Title documents & stamps",
+        "value_usd": "95.2M"
+      },
+      {
+        "name": "Special-purpose ships",
+        "value_usd": "92M"
+      },
+      {
+        "name": "Other vessels",
+        "value_usd": "72.9M"
+      }
+    ],
+    "top_destinations": [
+      {
+        "name": "United States",
+        "value_usd": "987M"
+      },
+      {
+        "name": "Zimbabwe",
+        "value_usd": "732M"
+      },
+      {
+        "name": "Thailand",
+        "value_usd": "170M"
+      }
+    ]
+  },
+  "major_cities": {
+    "source": "Natural Earth 10m populated places, pop_max estimates",
+    "source_url": "https://www.naturalearthdata.com/",
+    "cities": [
+      {
+        "name": "Freeport",
+        "role": "City",
+        "province": "Grand Bahama",
+        "lat": 26.5332758,
+        "lon": -78.7000131,
+        "pop_max": 25383
+      },
+      {
+        "name": "Nassau",
+        "role": "Capital",
+        "province": "New Providence",
+        "lat": 25.0833901,
+        "lon": -77.3500438,
+        "pop_max": 227940
+      }
+    ]
+  },
+  "important_sites": {
+    "sites": [
+      {
+        "source": "Wikipedia, Lucayan National Park",
+        "source_url": "https://en.wikipedia.org/wiki/Lucayan_National_Park",
+        "name": "Lucayan National Park",
+        "kind": "National park",
+        "province": "Grand Bahama",
+        "lat": 26.6035,
+        "lon": -78.4017,
+        "blurb": "Underground caves and mangrove wetlands share this park on Grand Bahama."
+      },
+      {
+        "source": "Wikipedia, Elbow Reef Lighthouse",
+        "source_url": "https://en.wikipedia.org/wiki/Elbow_Reef_Lighthouse",
+        "name": "Elbow Reef Lighthouse",
+        "kind": "Lighthouse",
+        "province": "Abaco",
+        "lat": 26.53973,
+        "lon": -76.96209,
+        "blurb": "Red and white bands mark the lighthouse overlooking Hope Town on Elbow Cay."
+      },
+      {
+        "source": "Wikipedia, Great Isaac Lighthouse",
+        "source_url": "https://en.wikipedia.org/wiki/Great_Isaac_Lighthouse",
+        "name": "Great Isaac Lighthouse",
+        "kind": "Lighthouse",
+        "province": "Bimini",
+        "lat": 26.0283,
+        "lon": -79.0894,
+        "blurb": "This lighthouse stands on Great Isaac Cay, a small island north of Bimini."
+      },
+      {
+        "source": "Wikipedia, Pig Beach",
+        "source_url": "https://en.wikipedia.org/wiki/Pig_Beach",
+        "name": "Pig Beach",
+        "kind": "Beach",
+        "province": "Exuma",
+        "lat": 24.18361,
+        "lon": -76.45639,
+        "blurb": "Pigs swim out from the beach on Big Major Cay in the Exumas."
+      },
+      {
+        "source": "Wikipedia, Dean%27s Blue Hole",
+        "source_url": "https://en.wikipedia.org/wiki/Dean%27s_Blue_Hole",
+        "name": "Dean’s Blue Hole",
+        "kind": "Marine sinkhole",
+        "province": "Long Island",
+        "lat": 23.10639,
+        "lon": -75.00861,
+        "blurb": "A deep underwater sinkhole opens beside the beach near Clarence Town on Long Island."
+      },
+      {
+        "source": "Wikipedia, Harbour Island, Bahamas",
+        "source_url": "https://en.wikipedia.org/wiki/Harbour_Island,_Bahamas",
+        "name": "Harbour Island",
+        "kind": "Island",
+        "province": "Harbour Island",
+        "lat": 25.5,
+        "lon": -76.633,
+        "blurb": "Harbour Island lies off Eleuthera and is known for its pink sand beaches."
+      }
+    ]
+  },
+  "flag": {
+    "files": {
+      "current": {
+        "file": "bahamas_flag.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Bahamas.svg"
+      }
+    }
+  },
+  "sheet": {
+    "subtitle": "Twelfth alphabetically among UN member states",
+    "admin_plural": "Districts",
+    "admin_singular": "",
+    "viewport": [
+      -82.89,
+      -69.11,
+      27.59,
+      20.41
+    ],
+    "admin_labels": [
+      "East Grand Bahama",
+      "Central Abaco",
+      "North Andros",
+      "Central Eleuthera",
+      "Inagua",
+      "Exuma",
+      "Cat Island",
+      "Long Island",
+      "New Providence"
+    ],
+    "admin_display": {
+      "East Grand Bahama": "Grand Bahama",
+      "Central Abaco": "Abaco",
+      "North Andros": "Andros",
+      "Central Eleuthera": "Eleuthera",
+      "Inagua": "Great Inagua",
+      "Exuma": "Exuma",
+      "Cat Island": "Cat Island",
+      "Long Island": "Long Island",
+      "New Providence": "New Providence"
+    },
+    "neighbour_labels": {
+      "Cuba": [
+        -77.5,
+        21.25
+      ],
+      "Florida (USA)": [
+        -81.55,
+        26.4
+      ]
+    },
+    "site_leaders": true,
+    "sources": "Natural Earth 1:10m (boundaries and cities) · World Bank 2025 (population) · OEC 2024 (exports) · Wikipedia (geography, language and sites) · Wikimedia Commons (flag and photos).",
+    "map_note": "Brown labels name major islands and island groups. Dashed brown lines show district boundaries from Natural Earth. The Bahamas has no permanent rivers. Click a city for satellite views or a numbered diamond for a site photo.",
+    "label_tweaks": {
+      "East Grand Bahama": [
+        -16,
+        -20,
+        "middle",
+        true
+      ],
+      "Central Abaco": [
+        29,
+        21,
+        "middle",
+        true
+      ],
+      "North Andros": [
+        -25,
+        15,
+        "middle",
+        true
+      ],
+      "Central Eleuthera": [
+        33,
+        -6,
+        "middle",
+        true
+      ],
+      "Inagua": [
+        23,
+        -22,
+        "middle",
+        true
+      ],
+      "Exuma": [
+        -17,
+        6,
+        "middle",
+        true
+      ],
+      "Cat Island": [
+        -5,
+        -18,
+        "middle",
+        true
+      ],
+      "Long Island": [
+        36,
+        -7,
+        "middle",
+        true
+      ],
+      "New Providence": [
+        -20,
+        -37,
+        "middle",
+        true
+      ]
+    },
+    "city_tweaks": {
+      "Freeport": [
+        -11,
+        4,
+        "end"
+      ],
+      "Nassau": [
+        -11,
+        -5,
+        "end"
+      ]
+    },
+    "peak_label_tweak": [
+      20,
+      12,
+      "start"
+    ],
+    "site_tweaks": {}
+  },
+  "photo_sources": [
+    {
+      "commons_title": "File:Lucayan National Park (4495719058).jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Lucayan_National_Park_(4495719058).jpg",
+      "author": "katiebordner",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2010-04-01 10:30",
+      "commons_description": "Lucayan National Park",
+      "width": 1280,
+      "height": 850,
+      "id": "p0",
+      "group": "site",
+      "caption": "Lucayan National Park",
+      "file": "p0.jpg",
+      "thumb": "p0_thumb.jpg",
+      "credit_line": "katiebordner · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:Lighthouse Elbow cay.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Lighthouse_Elbow_cay.jpg",
+      "author": "Colombiano",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2006-06-25",
+      "commons_description": "Elbow Cay lighthouse in the Bahamas.",
+      "width": 530,
+      "height": 800,
+      "id": "p1",
+      "group": "site",
+      "caption": "Elbow Reef Lighthouse",
+      "file": "p1.jpg",
+      "thumb": "p1_thumb.jpg",
+      "credit_line": "Colombiano · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:Great Isaac Cay, Bahamas.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Great_Isaac_Cay,_Bahamas.jpg",
+      "author": "Michael S. King",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2017-05-09 11:47:14",
+      "commons_description": "Picture taken in May of 2017 from the north side of the island.",
+      "width": 1280,
+      "height": 720,
+      "id": "p2",
+      "group": "site",
+      "caption": "Great Isaac Lighthouse",
+      "file": "p2.jpg",
+      "thumb": "p2_thumb.jpg",
+      "credit_line": "Michael S. King · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:Vorobek Bahamas - swimming pigs.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Vorobek_Bahamas_-_swimming_pigs.jpg",
+      "author": "cdorobek",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "date": "2012-08-21 23:08:28",
+      "commons_description": "Bahamas 08.2012 on board M/Y Nina Lu \nThe Bahamas, pigs don't fly but they do swim\nSee the swimming pigs in the Bahamas - <a href=\"http://dallasne.ws/NsLLki\" rel=\"nofollow\">dallasne.ws/NsLLki</a>\nExuma, Bahamas \n\n(photos courtesy of Trent from the Nina Lu)",
+      "width": 1280,
+      "height": 1707,
+      "id": "p3",
+      "group": "site",
+      "caption": "Pig Beach",
+      "file": "p3.jpg",
+      "thumb": "p3_thumb.jpg",
+      "credit_line": "cdorobek · CC BY 2.0 · Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:Dean’s Blue Hole.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Dean%E2%80%99s_Blue_Hole.jpg",
+      "author": "Oceanwave77",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2025-01-24",
+      "commons_description": "Dean’s Blue Hole is magical.",
+      "width": 1280,
+      "height": 507,
+      "id": "p4",
+      "group": "site",
+      "caption": "Dean’s Blue Hole",
+      "file": "p4.jpg",
+      "thumb": "p4_thumb.jpg",
+      "credit_line": "Oceanwave77 · CC BY-SA 4.0 · Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:Islandhorses.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Islandhorses.jpg",
+      "author": "Larry Deack",
+      "license": "Public domain",
+      "license_url": "",
+      "date": "2007",
+      "commons_description": "Horses on pink sand beach on Harbour Island",
+      "width": 1280,
+      "height": 945,
+      "id": "p5",
+      "group": "site",
+      "caption": "Harbour Island",
+      "file": "p5.jpg",
+      "thumb": "p5_thumb.jpg",
+      "credit_line": "Larry Deack · Public domain · Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:Nassau, Bahamas aerial view (cropped).jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Nassau,_Bahamas_aerial_view_(cropped).jpg",
+      "author": "Quintin Soloviev",
+      "license": "CC BY 4.0",
+      "license_url": "https://creativecommons.org/licenses/by/4.0",
+      "date": "2026-05-18 13:40:55",
+      "commons_description": "Aerial view of downtown Nassau, Bahamas (pop. 292,522), the capital and largest city of The Bahamas.",
+      "width": 1280,
+      "height": 768,
+      "id": "p6",
+      "group": "city:Nassau",
+      "caption": "Nassau from the air",
+      "file": "p6.jpg",
+      "thumb": "p6_thumb.jpg",
+      "credit_line": "Quintin Soloviev · CC BY 4.0 · Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:Lucayan Harbor JonWorth.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Lucayan_Harbor_JonWorth.jpg",
+      "author": "Jon Worth",
+      "license": "CC BY-SA 2.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+      "date": "2008-01-28 11:37:58",
+      "commons_description": "Lucayan Harbor, Freeport, Bahamas",
+      "width": 1280,
+      "height": 853,
+      "id": "p7",
+      "group": "city:Freeport",
+      "caption": "Lucayan Harbor, Freeport",
+      "file": "p7.jpg",
+      "thumb": "p7_thumb.jpg",
+      "credit_line": "Jon Worth · CC BY-SA 2.0 · Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:The Hermitage, Cat Island, Bahamas.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:The_Hermitage,_Cat_Island,_Bahamas.jpg",
+      "author": "Shane.torgerson",
+      "license": "CC BY 3.0",
+      "license_url": "https://creativecommons.org/licenses/by/3.0",
+      "date": "",
+      "commons_description": "View of the Hermitage on the top of Mount Alvernia on Cat Island, Bahamas.",
+      "width": 1024,
+      "height": 683,
+      "id": "p8",
+      "group": "beauty",
+      "caption": "The Hermitage, Cat Island",
+      "file": "p8.jpg",
+      "thumb": "p8_thumb.jpg",
+      "credit_line": "Shane.torgerson · CC BY 3.0 · Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:Beachsunsetdog.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Beachsunsetdog.jpg",
+      "author": "Larry Deack",
+      "license": "Public domain",
+      "license_url": "",
+      "date": "2008",
+      "commons_description": "Sunset on the north part of pink sand beach, Harbour Island, Bahamas",
+      "width": 1280,
+      "height": 960,
+      "id": "p9",
+      "group": "beauty",
+      "caption": "Harbour Island at sunset",
+      "file": "p9.jpg",
+      "thumb": "p9_thumb.jpg",
+      "credit_line": "Larry Deack · Public domain · Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:GuardianBlueHole.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:GuardianBlueHole.jpg",
+      "author": "R Pollack at English Wikipedia",
+      "license": "Public domain",
+      "license_url": "",
+      "date": "10 August 2006 (original upload date)",
+      "commons_description": "Guardian Blue Hole on Andros Island in the Bahamas.",
+      "width": 1280,
+      "height": 867,
+      "id": "p10",
+      "group": "beauty",
+      "caption": "Guardian Blue Hole, Andros",
+      "file": "p10.jpg",
+      "thumb": "p10_thumb.jpg",
+      "credit_line": "R Pollack at English Wikipedia · Public domain · Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:Matthew Town, Great Inagua, Bahamas.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Matthew_Town,_Great_Inagua,_Bahamas.jpg",
+      "author": "Mark A. Wilson(Department of Geology, The College of Wooster)",
+      "license": "Public domain",
+      "license_url": "",
+      "date": "16 September 2007 (according to Exif data)",
+      "commons_description": "Matthew Town is the chief and only settlement on Great Inagua Island of the Bahamas",
+      "width": 1280,
+      "height": 960,
+      "id": "p11",
+      "group": "beauty",
+      "caption": "Matthew Town, Great Inagua",
+      "file": "p11.jpg",
+      "thumb": "p11_thumb.jpg",
+      "credit_line": "Mark A. Wilson(Department of Geology, The College of Wooster) · Public domain · Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:Flag of the Bahamas.svg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Bahamas.svg",
+      "author": "Government of Bahamas",
+      "license": "Public domain",
+      "license_url": "",
+      "date": "2009-05-22",
+      "commons_description": "Flag of the Bahamas",
+      "width": 1280,
+      "height": 640,
+      "id": "p12",
+      "group": "flag",
+      "caption": "Flag of The Bahamas",
+      "file": "p12.jpg",
+      "thumb": "p12_thumb.jpg",
+      "credit_line": "Government of Bahamas · Public domain · Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:Arrive Alive Grand Bahama Road Sign.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Arrive_Alive_Grand_Bahama_Road_Sign.jpg",
+      "author": "EgorovaSvetlana",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "date": "2012-04-09 10:41:05",
+      "commons_description": "Arrive Alive Grand Bahama Road Sign",
+      "width": 1280,
+      "height": 960,
+      "id": "p13",
+      "group": "sign",
+      "caption": "Arrive Alive road sign, Grand Bahama",
+      "file": "p13.jpg",
+      "thumb": "p13_thumb.jpg",
+      "credit_line": "EgorovaSvetlana · CC BY-SA 4.0 · Wikimedia Commons"
+    }
+  ],
+  "geography": [
+    "https://www.naturalearthdata.com/",
+    "https://en.wikipedia.org/wiki/Geography_of_the_Bahamas",
+    "https://en.wikipedia.org/wiki/List_of_islands_of_the_Bahamas",
+    "https://cloudless.eox.at/"
+  ]
+}
