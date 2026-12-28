@@ -1,0 +1,131 @@
+{
+ "note": "Wikimedia Commons",
+ "sites": [
+  {
+   "site_no": 1,
+   "site_name": "Bahrain Fort",
+   "photo": {
+    "commons_title": "File:Bahrain Fort March 2015.JPG",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Bahrain_Fort_March_2015.JPG",
+    "author": "Martin Falbisoner",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2015-03-11 11:09:01",
+    "commons_description": "Bahrain Fort (Qalʿat al-Bahrain), UNESCO World Heritage Site Ref. Number 1192.",
+    "width": 1280,
+    "height": 717,
+    "id": "fort",
+    "group": "site",
+    "caption": "Bahrain Fort",
+    "file": "fort.jpg",
+    "thumb": "fort_thumb.jpg",
+    "credit_line": "Martin Falbisoner · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 2,
+   "site_name": "Arad Fort",
+   "photo": {
+    "commons_title": "File:Arad Fort at Noon.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Arad_Fort_at_Noon.jpg",
+    "author": "WikiLover3000",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2020-05-19 16:40:43",
+    "commons_description": "Arad Fort",
+    "width": 1280,
+    "height": 842,
+    "id": "arad",
+    "group": "site",
+    "caption": "Arad Fort",
+    "file": "arad.jpg",
+    "thumb": "arad_thumb.jpg",
+    "credit_line": "WikiLover3000 · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 3,
+   "site_name": "Al Fateh Grand Mosque",
+   "photo": {
+    "commons_title": "File:AlFatehMosque.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:AlFatehMosque.jpg",
+    "author": "XIDME",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "date": "2025-08-28 12:31:41",
+    "commons_description": "The Al-Fateh Mosque, also known as the Al-Fateh Islamic Center and as the Al Fateh Grand Mosque, located in Manama, Bahrain",
+    "width": 1280,
+    "height": 853,
+    "id": "mosque",
+    "group": "site",
+    "caption": "Al Fateh Grand Mosque",
+    "file": "mosque.jpg",
+    "thumb": "mosque_thumb.jpg",
+    "credit_line": "XIDME · CC BY 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 4,
+   "site_name": "Riffa Fort",
+   "photo": {
+    "commons_title": "File:RiffaFort2.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:RiffaFort2.jpg",
+    "author": "The original uploader was Shijaz at English Wikipedia.",
+    "license": "Public domain",
+    "license_url": "",
+    "date": "10 February 2006 (original upload date)",
+    "commons_description": "Picture of Riffa Fort interior.\nPhotography: Shijaz Abdulla / Shijaz\n\nwww.shijaz.com",
+    "width": 1280,
+    "height": 960,
+    "id": "riffafort",
+    "group": "site",
+    "caption": "Riffa Fort",
+    "file": "riffafort.jpg",
+    "thumb": "riffafort_thumb.jpg",
+    "credit_line": "The original uploader was Shijaz at English Wikipedia. · Public domain · Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 5,
+   "site_name": "Bahrain International Circuit",
+   "photo": {
+    "commons_title": "File:Bahrain International Circuit, November 2, 2017 SkySat (cropped).jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Bahrain_International_Circuit,_November_2,_2017_SkySat_(cropped).jpg",
+    "author": "Planet Labs, Inc.",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2017-11-02",
+    "commons_description": "The Bahrain International Circuit, a motorsport  venue in Sakhir, Bahrain. Image taken on November 2, 2017, by a Planet Labs SkySat satellite.",
+    "width": 1280,
+    "height": 960,
+    "id": "circuit",
+    "group": "site",
+    "caption": "Bahrain International Circuit",
+    "file": "circuit.jpg",
+    "thumb": "circuit_thumb.jpg",
+    "credit_line": "Planet Labs, Inc. · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 6,
+   "site_name": "Tree of Life",
+   "photo": {
+    "commons_title": "File:Tree of Life in Bahrain.JPG",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Tree_of_Life_in_Bahrain.JPG",
+    "author": "CIA World Factbook",
+    "license": "Public domain",
+    "license_url": "",
+    "date": "2013-02-23 19:30:39",
+    "commons_description": "The Tree of Life is one of Bahrain's major tourist destinations; it is located in the middle of the desert and somehow has survived for hundreds of years with no obvious source of water.",
+    "width": 1280,
+    "height": 960,
+    "id": "tree",
+    "group": "site",
+    "caption": "Tree of Life",
+    "file": "tree.jpg",
+    "thumb": "tree_thumb.jpg",
+    "credit_line": "CIA World Factbook · Public domain · Wikimedia Commons"
+   }
+  }
+ ]
+}

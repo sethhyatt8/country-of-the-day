@@ -1,0 +1,22 @@
+{
+ "country": "Bahrain",
+ "official_languages": [
+  "Arabic"
+ ],
+ "official_languages_source": "https://en.wikipedia.org/wiki/Bahrain",
+ "strip_note": "Arabic is written from right to left.",
+ "sources": "Wikipedia and Wiktionary",
+ "samples": [
+  {
+   "language": "Arabic",
+   "script": "Arabic script, right to left",
+   "dir": "rtl",
+   "lang": "ar",
+   "country_name": "البحرين",
+   "welcome": "أهلاً وسهلاً",
+   "welcome_transliteration": "Ahlan wa-sahlan",
+   "country_name_source": "https://en.wikipedia.org/wiki/Bahrain",
+   "welcome_source": "https://en.wiktionary.org/wiki/أهلا_وسهلا"
+  }
+ ]
+}

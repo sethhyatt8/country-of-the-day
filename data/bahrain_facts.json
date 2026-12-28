@@ -1,0 +1,510 @@
+{
+ "country": "Bahrain",
+ "slug": "bahrain",
+ "iso_a2": "BH",
+ "iso_a3": "BHR",
+ "prepared": "2026-12-17",
+ "facts": {
+  "capital": {
+   "source": "Wikipedia, Bahrain",
+   "source_url": "https://en.wikipedia.org/wiki/Bahrain",
+   "value": "Manama"
+  },
+  "population": {
+   "value": 1603260,
+   "year": 2025,
+   "source": "World Bank SP.POP.TOTL",
+   "source_url": "https://api.worldbank.org/v2/country/BHR/indicator/SP.POP.TOTL?format=json"
+  },
+  "area_km2": {
+   "source": "Wikipedia, Geography of Bahrain",
+   "source_url": "https://en.wikipedia.org/wiki/Geography_of_Bahrain",
+   "value": 780,
+   "label": "780 km²"
+  },
+  "provinces": {
+   "source": "Wikipedia, Governorates of Bahrain",
+   "source_url": "https://en.wikipedia.org/wiki/Governorates_of_Bahrain",
+   "count": 4,
+   "label": "4 governorates"
+  },
+  "region": {
+   "source": "Wikipedia, Bahrain",
+   "source_url": "https://en.wikipedia.org/wiki/Bahrain",
+   "value": "Persian Gulf"
+  },
+  "highest_point": {
+   "source": "Wikipedia, Mountain of Smoke",
+   "source_url": "https://en.wikipedia.org/wiki/Mountain_of_Smoke",
+   "name": "Jabal al-Dukhan",
+   "elevation_m": 134,
+   "lat": 26.03889,
+   "lon": 50.54306
+  },
+  "official_languages": {
+   "source": "Wikipedia, Bahrain",
+   "source_url": "https://en.wikipedia.org/wiki/Bahrain",
+   "value": [
+    "Arabic"
+   ],
+   "details": {
+    "country": "Bahrain",
+    "official_languages": [
+     "Arabic"
+    ],
+    "official_languages_source": "https://en.wikipedia.org/wiki/Bahrain",
+    "strip_note": "Arabic is written from right to left.",
+    "sources": "Wikipedia and Wiktionary",
+    "samples": [
+     {
+      "language": "Arabic",
+      "script": "Arabic script, right to left",
+      "dir": "rtl",
+      "lang": "ar",
+      "country_name": "البحرين",
+      "welcome": "أهلاً وسهلاً",
+      "welcome_transliteration": "Ahlan wa-sahlan",
+      "country_name_source": "https://en.wikipedia.org/wiki/Bahrain",
+      "welcome_source": "https://en.wiktionary.org/wiki/أهلا_وسهلا"
+     }
+    ]
+   }
+  }
+ },
+ "main_exports": {
+  "year": 2024,
+  "source": "OEC Bahrain annual exports",
+  "source_short": "OEC",
+  "source_url": "https://oec.world/en/profile/country/bhr",
+  "items": [
+   {
+    "name": "Refined Petroleum",
+    "value_usd": "5.49B"
+   },
+   {
+    "name": "Raw Aluminium",
+    "value_usd": "3.56B"
+   },
+   {
+    "name": "Iron Ore",
+    "value_usd": "1.68B"
+   },
+   {
+    "name": "Aluminium Wire",
+    "value_usd": "642M"
+   },
+   {
+    "name": "Gas Turbines",
+    "value_usd": "551M"
+   }
+  ],
+  "top_destinations": [
+   {
+    "name": "Saudi Arabia",
+    "value_usd": "3.37B"
+   },
+   {
+    "name": "UAE",
+    "value_usd": "1.71B"
+   },
+   {
+    "name": "United States",
+    "value_usd": "1.19B"
+   }
+  ]
+ },
+ "major_cities": {
+  "source": "Natural Earth 10m pop_max for Manama and Wikipedia (2012) for Riffa",
+  "source_url": "https://www.naturalearthdata.com/",
+  "cities": [
+   {
+    "name": "Manama",
+    "province": "Capital",
+    "role": "Capital",
+    "lat": 26.2361,
+    "lon": 50.5831,
+    "pop_max": 563920
+   },
+   {
+    "source": "Wikipedia, Riffa",
+    "source_url": "https://en.wikipedia.org/wiki/Riffa",
+    "name": "Riffa",
+    "province": "Southern",
+    "role": "City",
+    "lat": 26.13,
+    "lon": 50.555,
+    "pop_max": 115495
+   }
+  ]
+ },
+ "important_sites": {
+  "sites": [
+   {
+    "source": "Wikipedia, Qal'at al-Bahrain",
+    "source_url": "https://en.wikipedia.org/wiki/Qal'at_al-Bahrain",
+    "name": "Bahrain Fort",
+    "kind": "Archaeological site",
+    "province": "Northern",
+    "blurb": "The fort stands on a mound built up over centuries of settlement at a port of ancient Dilmun.",
+    "lat": 26.23361,
+    "lon": 50.52056
+   },
+   {
+    "source": "Wikipedia, Arad Fort",
+    "source_url": "https://en.wikipedia.org/wiki/Arad_Fort",
+    "name": "Arad Fort",
+    "kind": "Fortress",
+    "province": "Muharraq",
+    "blurb": "A round tower guards each corner of this square fort on Muharraq Island.",
+    "lat": 26.2525,
+    "lon": 50.62694
+   },
+   {
+    "source": "Wikipedia, Al Fateh Grand Mosque",
+    "source_url": "https://en.wikipedia.org/wiki/Al_Fateh_Grand_Mosque",
+    "name": "Al Fateh Grand Mosque",
+    "kind": "Mosque",
+    "province": "Capital",
+    "blurb": "A large fibreglass dome covers the prayer hall of this mosque in Manama.",
+    "lat": 26.21889,
+    "lon": 50.59806
+   },
+   {
+    "source": "Wikipedia, Riffa Fort",
+    "source_url": "https://en.wikipedia.org/wiki/Riffa_Fort",
+    "name": "Riffa Fort",
+    "kind": "Fortress",
+    "province": "Southern",
+    "blurb": "The fort overlooks the Hunayniyah Valley from a ridge in Riffa.",
+    "lat": 26.11778,
+    "lon": 50.56278
+   },
+   {
+    "source": "Wikipedia, Bahrain International Circuit",
+    "source_url": "https://en.wikipedia.org/wiki/Bahrain_International_Circuit",
+    "name": "Bahrain International Circuit",
+    "kind": "Racing circuit",
+    "province": "Southern",
+    "blurb": "The track at Sakhir hosted the first Formula One Bahrain Grand Prix in 2004.",
+    "lat": 26.0325,
+    "lon": 50.51056
+   },
+   {
+    "source": "Wikipedia, Tree of Life (Bahrain)",
+    "source_url": "https://en.wikipedia.org/wiki/Tree_of_Life_(Bahrain)",
+    "name": "Tree of Life",
+    "kind": "Desert landmark",
+    "province": "Southern",
+    "blurb": "This lone mesquite tree spreads its branches over a sandy hill in the desert.",
+    "lat": 25.9940722,
+    "lon": 50.5832361
+   }
+  ]
+ },
+ "flag": {
+  "files": {
+   "current": {
+    "file": "bahrain_flag.png",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Bahrain.svg"
+   }
+  }
+ },
+ "sheet": {
+  "subtitle": "Thirteenth alphabetically among UN member states",
+  "admin_plural": "Governorates",
+  "admin_singular": "Governorate",
+  "viewport": [
+   49.71,
+   51.47,
+   26.39,
+   25.48
+  ],
+  "sources": "Natural Earth 1:10m · Governorates © OpenStreetMap contributors (ODbL) · World Bank 2025 · OEC 2024 · Wikipedia · Wikimedia Commons · Sentinel-2 cloudless 2024 by EOX (CC BY 4.0).",
+  "map_note": "Bahrain has no permanent rivers. Brown dashes mark governorates. Select a city for satellite views or a numbered diamond for a site photo.",
+  "neighbour_labels": {
+   "Saudi Arabia": [
+    49.96,
+    26.12
+   ],
+   "Qatar": [
+    51.18,
+    25.78
+   ]
+  },
+  "label_tweaks": {
+   "Northern": [
+    -49,
+    1,
+    "middle",
+    true
+   ],
+   "Southern": [
+    3,
+    98,
+    "middle",
+    false
+   ],
+   "Capital": [
+    81,
+    15,
+    "middle",
+    true
+   ],
+   "Muharraq": [
+    48,
+    -4,
+    "middle",
+    true
+   ]
+  },
+  "city_tweaks": {
+   "Manama": [
+    0,
+    -23,
+    "middle"
+   ],
+   "Riffa": [
+    -13,
+    5,
+    "end"
+   ]
+  },
+  "peak_label_tweak": [
+   -21,
+   -6,
+   "end"
+  ]
+ },
+ "photo_sources": [
+  {
+   "commons_title": "File:King Fahd Causeway Road Sign in Bahrain.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:King_Fahd_Causeway_Road_Sign_in_Bahrain.jpg",
+   "author": "أبو الشاي حليب",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-11-12",
+   "commons_description": "لوحة تشير إلى جسر الملك فهد في البحرين.",
+   "width": 454,
+   "height": 454,
+   "id": "sign",
+   "group": "sign",
+   "caption": "King Fahad Causeway",
+   "file": "sign.jpg",
+   "thumb": "sign_thumb.jpg",
+   "credit_line": "أبو الشاي حليب · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Manama, Bahrain Decembre 2014.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Manama,_Bahrain_Decembre_2014.jpg",
+   "author": "Wadiia",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2012-04-04 11:03:37",
+   "commons_description": "Manama",
+   "width": 1280,
+   "height": 854,
+   "id": "manama",
+   "group": "city:Manama",
+   "caption": "Manama skyline",
+   "file": "manama.jpg",
+   "thumb": "manama_thumb.jpg",
+   "credit_line": "Wadiia · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Riffa Bahrain Military Museum.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Riffa_Bahrain_Military_Museum.jpg",
+   "author": "Zairon",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-02-25 13:18:34",
+   "commons_description": "Bahrain Military Museum, Riffa, Bahrain",
+   "width": 1280,
+   "height": 477,
+   "id": "riffa",
+   "group": "city:Riffa",
+   "caption": "Bahrain Military Museum, Riffa",
+   "file": "riffa.jpg",
+   "thumb": "riffa_thumb.jpg",
+   "credit_line": "Zairon · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Jabal Ad Dukhan.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Jabal_Ad_Dukhan.jpg",
+   "author": "Eric Gilbertson",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016",
+   "commons_description": "Jabal Ad Dukhan in 2016",
+   "width": 1280,
+   "height": 960,
+   "id": "peak",
+   "group": "beauty",
+   "caption": "Mountain of Smoke",
+   "file": "peak.jpg",
+   "thumb": "peak_thumb.jpg",
+   "credit_line": "Eric Gilbertson · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Bahrain museum panorama.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Bahrain_museum_panorama.jpg",
+   "author": "Droodkin",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2013-07-07 11:28:46",
+   "commons_description": "Panorama of the Hall of Graves exhibit at the Bahrain National Museum in Manama, July 2013.",
+   "width": 1280,
+   "height": 193,
+   "id": "museum",
+   "group": "beauty",
+   "caption": "Bahrain National Museum",
+   "file": "museum.jpg",
+   "thumb": "museum_thumb.jpg",
+   "credit_line": "Droodkin · CC BY 3.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Barbar Temple.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Barbar_Temple.jpg",
+   "author": "Graeme",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2008-01-02 11:22:04",
+   "commons_description": "Remains of a prehistoric temple in the village of Barbar, Bahrain.",
+   "width": 1205,
+   "height": 1607,
+   "id": "temple",
+   "group": "beauty",
+   "caption": "Barbar Temple",
+   "file": "temple.jpg",
+   "thumb": "temple_thumb.jpg",
+   "credit_line": "Graeme · CC BY-SA 2.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:MainPrayerHallAlFatehMosque-sadoonsphotography.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:MainPrayerHallAlFatehMosque-sadoonsphotography.jpg",
+   "author": "Ahmed Sadoon (SadoonsPhotography)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-05-29 16:19:18",
+   "commons_description": "Main Prayer Hall of Grand Al-Fateh Mosque.",
+   "width": 1280,
+   "height": 853,
+   "id": "hall",
+   "group": "beauty",
+   "caption": "Al Fateh prayer hall",
+   "file": "hall.jpg",
+   "thumb": "hall_thumb.jpg",
+   "credit_line": "Ahmed Sadoon (SadoonsPhotography) · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Bahrain Fort March 2015.JPG",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Bahrain_Fort_March_2015.JPG",
+   "author": "Martin Falbisoner",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2015-03-11 11:09:01",
+   "commons_description": "Bahrain Fort (Qalʿat al-Bahrain), UNESCO World Heritage Site Ref. Number 1192.",
+   "width": 1280,
+   "height": 717,
+   "id": "fort",
+   "group": "site",
+   "caption": "Bahrain Fort",
+   "file": "fort.jpg",
+   "thumb": "fort_thumb.jpg",
+   "credit_line": "Martin Falbisoner · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Arad Fort at Noon.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Arad_Fort_at_Noon.jpg",
+   "author": "WikiLover3000",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2020-05-19 16:40:43",
+   "commons_description": "Arad Fort",
+   "width": 1280,
+   "height": 842,
+   "id": "arad",
+   "group": "site",
+   "caption": "Arad Fort",
+   "file": "arad.jpg",
+   "thumb": "arad_thumb.jpg",
+   "credit_line": "WikiLover3000 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:AlFatehMosque.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:AlFatehMosque.jpg",
+   "author": "XIDME",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2025-08-28 12:31:41",
+   "commons_description": "The Al-Fateh Mosque, also known as the Al-Fateh Islamic Center and as the Al Fateh Grand Mosque, located in Manama, Bahrain",
+   "width": 1280,
+   "height": 853,
+   "id": "mosque",
+   "group": "site",
+   "caption": "Al Fateh Grand Mosque",
+   "file": "mosque.jpg",
+   "thumb": "mosque_thumb.jpg",
+   "credit_line": "XIDME · CC BY 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:RiffaFort2.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:RiffaFort2.jpg",
+   "author": "The original uploader was Shijaz at English Wikipedia.",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "10 February 2006 (original upload date)",
+   "commons_description": "Picture of Riffa Fort interior.\nPhotography: Shijaz Abdulla / Shijaz\n\nwww.shijaz.com",
+   "width": 1280,
+   "height": 960,
+   "id": "riffafort",
+   "group": "site",
+   "caption": "Riffa Fort",
+   "file": "riffafort.jpg",
+   "thumb": "riffafort_thumb.jpg",
+   "credit_line": "The original uploader was Shijaz at English Wikipedia. · Public domain · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Bahrain International Circuit, November 2, 2017 SkySat (cropped).jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Bahrain_International_Circuit,_November_2,_2017_SkySat_(cropped).jpg",
+   "author": "Planet Labs, Inc.",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-11-02",
+   "commons_description": "The Bahrain International Circuit, a motorsport  venue in Sakhir, Bahrain. Image taken on November 2, 2017, by a Planet Labs SkySat satellite.",
+   "width": 1280,
+   "height": 960,
+   "id": "circuit",
+   "group": "site",
+   "caption": "Bahrain International Circuit",
+   "file": "circuit.jpg",
+   "thumb": "circuit_thumb.jpg",
+   "credit_line": "Planet Labs, Inc. · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Tree of Life in Bahrain.JPG",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Tree_of_Life_in_Bahrain.JPG",
+   "author": "CIA World Factbook",
+   "license": "Public domain",
+   "license_url": "",
+   "date": "2013-02-23 19:30:39",
+   "commons_description": "The Tree of Life is one of Bahrain's major tourist destinations; it is located in the middle of the desert and somehow has survived for hundreds of years with no obvious source of water.",
+   "width": 1280,
+   "height": 960,
+   "id": "tree",
+   "group": "site",
+   "caption": "Tree of Life",
+   "file": "tree.jpg",
+   "thumb": "tree_thumb.jpg",
+   "credit_line": "CIA World Factbook · Public domain · Wikimedia Commons"
+  }
+ ],
+ "geography": [
+  "https://www.naturalearthdata.com/",
+  "https://cloudless.eox.at/",
+  "https://en.wikipedia.org/wiki/Geography_of_Bahrain",
+  "https://www.openstreetmap.org/relation/2522303",
+  "https://www.openstreetmap.org/relation/2522430",
+  "https://www.openstreetmap.org/relation/3028094",
+  "https://www.openstreetmap.org/relation/3028095"
+ ]
+}
