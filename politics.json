@@ -5400,6 +5400,9 @@
     "title": "NATO – Member countries",
     "url": "https://www.nato.int/en/about-us/organization/nato-member-countries"
    }
+  ],
+  "aka": [
+   "cape-verde"
   ]
  },
  "cambodia": {
@@ -5544,6 +5547,2205 @@
     "title": "Cambodian government – Constitution, Article 53",
     "url": "https://pressocm.gov.kh/en/archives/9539"
    }
+  ]
+ },
+ "cameroon": {
+  "country": "Cameroon",
+  "checked": "2026-12-28",
+  "system": "Unitary presidential republic",
+  "inPractice": "President Biya and his party dominate political institutions, restrict opposition activity and concentrate executive power.",
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Paul Biya",
+    "since": "1982-11-06"
+   },
+   {
+    "role": "Prime Minister",
+    "name": "Joseph Dion Ngute",
+    "since": "2019-01-04"
+   }
+  ],
+  "ruling": "Cameroon People's Democratic Movement (CPDM) and allies",
+  "groups": [
+   {
+    "name": "African Union",
+    "short": "AU",
+    "status": "member",
+    "note": "Founding member of predecessor OAU."
+   },
+   {
+    "name": "Economic Community of Central African States",
+    "short": "ECCAS",
+    "status": "member",
+    "note": "Regional political, economic and security cooperation."
+   },
+   {
+    "name": "Central African Economic and Monetary Community",
+    "short": "CEMAC",
+    "status": "member",
+    "note": "Shared currency and regional economic institutions."
+   },
+   {
+    "name": "Lake Chad Basin Commission",
+    "short": "LCBC",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Multinational Joint Task Force",
+    "short": "MNJTF",
+    "status": "member",
+    "note": "Contributes troops against Boko Haram."
+   },
+   {
+    "name": "Commonwealth of Nations",
+    "short": "Commonwealth",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "International Organisation of La Francophonie",
+    "short": "OIF",
+    "status": "member",
+    "note": "Associate member from 1975."
+   },
+   {
+    "name": "Organisation of Islamic Cooperation",
+    "short": "OIC",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": null
+   }
+  ],
+  "ties": [
+   {
+    "with": "China",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "China Eximbank financed major infrastructure, including Kribi deep-water port, highways and the Memve'ele hydroelectric dam."
+   },
+   {
+    "with": "France",
+    "strength": "some",
+    "treaty": true,
+    "reason": "A bilateral defence treaty provides for military training, technical assistance and exchanges of security information."
+   },
+   {
+    "with": "Israel",
+    "strength": "some",
+    "treaty": false,
+    "reason": "The Institute for Security Studies reports that Israeli contractors supervise some Cameroonian security personnel and report directly to the president."
+   }
+  ],
+  "election": {
+   "date": "2025-10-12",
+   "type": "Presidential",
+   "result": "Official results gave Biya 53.66% and Issa Tchiroma Bakary 35.19%. Tchiroma rejected the result.",
+   "previous": "In 2018, Biya won 71.28%.",
+   "trend": "Biya retained power but lost 17.62 percentage points.",
+   "whyNoTrend": null,
+   "observers": "AU and ECCAS observers broadly accepted polling. Domestic monitors disagreed, and prominent opposition candidate Maurice Kamto was excluded."
+  },
+  "next": {
+   "date": "2027-02-07",
+   "what": "National Assembly and municipal elections, postponed twice."
+  },
+  "sources": [
+   {
+    "title": "Presidency – Organization of the State",
+    "url": "https://prc.cm/en/cameroon/organization-of-the-state"
+   },
+   {
+    "title": "UK government – Cameroon political system",
+    "url": "https://www.gov.uk/government/publications/cameroon-overseas-business-risk/cameroon-overseas-business-risks"
+   },
+   {
+    "title": "Presidency – Biography of Paul Biya",
+    "url": "https://www.prc.cm/en/news/1"
+   },
+   {
+    "title": "Presidential decree appointing Joseph Dion Ngute",
+    "url": "https://www.prc.cm/files/c8/dd/6f/a36f42f2ecbc2e88274e91d16a0b6619.pdf"
+   },
+   {
+    "title": "Prime Minister's Office – Current government",
+    "url": "https://spm.gov.cm/site/"
+   },
+   {
+    "title": "Freedom House – Cameroon 2026",
+    "url": "https://freedomhouse.org/country/cameroon/freedom-world/2026"
+   },
+   {
+    "title": "African Union – Election observation report and results",
+    "url": "https://amaniafrica-et.org/wp-content/uploads/1327-Rev1-Report-to-the-PSC-on-Elections-in-Africa-EN.pdf#page=20"
+   },
+   {
+    "title": "UN Secretary-General – Cameroon election and disputes",
+    "url": "https://documents.un.org/api/symbol/access?l=en&s=S%2F2025%2F772&t=pdf#page=3"
+   },
+   {
+    "title": "International IDEA – Cameroon presidential election",
+    "url": "https://www.idea.int/democracytracker/report/cameroon/october-2025?pid=8398"
+   },
+   {
+    "title": "UN Secretary-General – 2018 presidential result",
+    "url": "https://documents.un.org/api/symbol/access?l=en&s=S%2F2018%2F1065&t=pdf#page=2"
+   },
+   {
+    "title": "UN Secretary-General – Central African electoral calendar",
+    "url": "https://digitallibrary.un.org/record/4135705/files/S_2026_944-EN.pdf#page=4"
+   },
+   {
+    "title": "Cameroon sets parliamentary election date",
+    "url": "https://www.aljazeera.com/news/2026/11/10/cameroon-sets-date-for-twice-delayed-legislative-and-local-elections"
+   },
+   {
+    "title": "Cameroon Economy Ministry – China Eximbank cooperation",
+    "url": "https://minepat.gov.cm/2026/09/26/cooperation-china-eximbank-reaffirme-son-engagement-a-accompagner-le-cameroun-dans-sa-marche-vers-lemergence/"
+   },
+   {
+    "title": "French government – Cameroon defence partnership treaty",
+    "url": "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000026313866/"
+   },
+   {
+    "title": "ISS Africa – Cameroon's military command arrangements",
+    "url": "https://issafrica.org/iss-today/new-cameroonian-army-camps-alone-won-t-secure-lake-chad"
+   },
+   {
+    "title": "UN member states and admission dates",
+    "url": "https://www.un.org/sites/un2.un.org/files/member_states.pdf"
+   },
+   {
+    "title": "African Union – Member states",
+    "url": "https://www.au.int/en/member_states/countryprofiles2"
+   },
+   {
+    "title": "African Union Handbook – ECCAS",
+    "url": "https://au.int/sites/default/files/documents/31829-doc-African_Union_Handbook_2023_ENGLISH.pdf#page=152"
+   },
+   {
+    "title": "IMF – Central African monetary union",
+    "url": "https://www.imf.org/external/pubs/ft/wp/2007/wp0703.pdf#page=6"
+   },
+   {
+    "title": "Lake Chad Basin Commission – About us",
+    "url": "https://cblt.org/about-us/"
+   },
+   {
+    "title": "AU Peace and Security Council – MNJTF mandate",
+    "url": "https://www.peaceau.org/uploads/1382.comm-en.pdf#page=2"
+   },
+   {
+    "title": "AU – MNJTF operational headquarters inaugurated",
+    "url": "https://www.peaceau.org/en/article/inauguration-of-the-headquarters-of-the-multinational-joint-task-force-against-the-boko-haram-terrorist-group"
+   },
+   {
+    "title": "Commonwealth – Membership history",
+    "url": "https://thecommonwealth.org/history"
+   },
+   {
+    "title": "OIF – Cameroon country profile",
+    "url": "https://www.francophonie.org/node/943"
+   },
+   {
+    "title": "OIC – Member states",
+    "url": "https://www.oic-oci.org/en/members"
+   },
+   {
+    "title": "NAM Kampala summit – Membership annex",
+    "url": "https://www.nam.go.ug/sites/default/files/2024-02/Kampala%20Final%20Outcome%20Document.pdf#page=282"
+   }
+  ]
+ },
+ "canada": {
+  "country": "Canada",
+  "checked": "2026-12-28",
+  "system": "Federal parliamentary constitutional monarchy",
+  "inPractice": "The governor general represents the King. The prime minister governs with the confidence of the elected House of Commons.",
+  "leaders": [
+   {
+    "role": "King of Canada",
+    "name": "Charles III",
+    "since": "2022-09-08"
+   },
+   {
+    "role": "Prime Minister",
+    "name": "Mark Carney",
+    "since": "2025-03-14"
+   }
+  ],
+  "ruling": "Liberal Party of Canada, majority government",
+  "groups": [
+   {
+    "name": "North Atlantic Treaty Organization",
+    "short": "NATO",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Five Eyes",
+    "short": "FVEY",
+    "status": "member",
+    "note": "Intelligence-sharing partnership originating in the UKUSA agreement."
+   },
+   {
+    "name": "Commonwealth of Nations",
+    "short": "Commonwealth",
+    "status": "member",
+    "note": "Founding member of the modern Commonwealth."
+   },
+   {
+    "name": "Organisation for Economic Co-operation and Development",
+    "short": "OECD",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Group of Seven",
+    "short": "G7",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Group of Twenty",
+    "short": "G20",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Organization of American States",
+    "short": "OAS",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Organization for Security and Co-operation in Europe",
+    "short": "OSCE",
+    "status": "member",
+    "note": "Official designation is participating State."
+   },
+   {
+    "name": "Council of Europe",
+    "short": "CoE",
+    "status": "observer",
+    "note": null
+   },
+   {
+    "name": "European Union",
+    "short": "EU",
+    "status": "partner",
+    "note": "Security and defence partnership only."
+   },
+   {
+    "name": "Arctic Council",
+    "short": "AC",
+    "status": "member",
+    "note": "Founding member and first chair."
+   },
+   {
+    "name": "International Organisation of La Francophonie",
+    "short": "OIF",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Asia-Pacific Economic Cooperation",
+    "short": "APEC",
+    "status": "member",
+    "note": "Founding economy."
+   },
+   {
+    "name": "Pacific Alliance",
+    "short": "PA",
+    "status": "observer",
+    "note": null
+   },
+   {
+    "name": "Canada–United States–Mexico Agreement",
+    "short": "CUSMA",
+    "status": "member",
+    "note": "North American trade agreement replacing NAFTA."
+   },
+   {
+    "name": "Comprehensive and Progressive Agreement for Trans-Pacific Partnership",
+    "short": "CPTPP",
+    "status": "member",
+    "note": null
+   }
+  ],
+  "ties": [
+   {
+    "with": "United States",
+    "strength": "strong",
+    "treaty": true,
+    "reason": "The bilateral NORAD treaty integrates aerospace defence and maritime warning under a shared military command established in 1958."
+   },
+   {
+    "with": "Ukraine",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "Canada has committed billions in military assistance and trained over 47,000 Ukrainian security personnel through Operation UNIFIER."
+   },
+   {
+    "with": "European Union",
+    "strength": "some",
+    "treaty": false,
+    "reason": "Canada participates in the EU's SAFE defence procurement programme, allowing Canadian companies to supply European military equipment."
+   }
+  ],
+  "election": {
+   "date": "2025-04-28",
+   "type": "Federal House of Commons",
+   "result": "Liberals won 169 of 343 seats, Conservatives 144, Bloc Québécois 22, New Democrats 7 and Greens 1. Liberals initially formed a minority government.",
+   "previous": "In 2021, Liberals won 160 of 338 seats, Conservatives 119, Bloc 32, New Democrats 25 and Greens 2.",
+   "trend": "Liberals gained 9 seats and Conservatives gained 25. New Democrats lost 18. The Liberals reached a majority in April 2026 after by-elections and members switching parties.",
+   "whyNoTrend": null,
+   "observers": null
+  },
+  "next": {
+   "date": "2029-10-15",
+   "what": "Next fixed federal election date. An earlier election remains possible."
+  },
+  "sources": [
+   {
+    "title": "Carney clinches majority government, Global News",
+    "url": "https://globalnews.ca/news/11771450/carney-liberal-majority-government-explained/"
+   },
+   {
+    "title": "Government of Canada – Democracy in Canada",
+    "url": "https://www.canada.ca/en/democratic-institutions/services/democracy-canada.html"
+   },
+   {
+    "title": "Canadian Heritage – King Charles III",
+    "url": "https://www.canada.ca/en/canadian-heritage/services/royal-family/members-royal-family/king-charles-iii.html"
+   },
+   {
+    "title": "Prime Minister's Office – Swearing-in of the ministry",
+    "url": "https://www.pm.gc.ca/en/news/news-releases/2025/03/14/swearing-30th-canadian-ministry"
+   },
+   {
+    "title": "Prime Minister's Office – Mark Carney",
+    "url": "https://www.pm.gc.ca/en/about"
+   },
+   {
+    "title": "House of Commons – Party standings, 176 Liberals",
+    "url": "https://www.ourcommons.ca/Members/en/party-standings"
+   },
+   {
+    "title": "Elections Canada – 45th general election, Table 7",
+    "url": "https://elections.ca/content.aspx?dir=rep%2Foff%2Fsta_ge45&document=p2&lang=e&section=res"
+   },
+   {
+    "title": "Elections Canada – Official 2021 election results",
+    "url": "https://www.elections.ca/res/cir/maps2/images/ERMap_44.pdf"
+   },
+   {
+    "title": "Canadian Press – Kevin Vuong's independent status",
+    "url": "https://globalnews.ca/news/8676796/kevin-vuong-cooperating-with-navy-over-charge/"
+   },
+   {
+    "title": "Elections Canada – Next federal election date",
+    "url": "https://www.elections.ca/electofacts"
+   },
+   {
+    "title": "Canadian National Defence – NORAD history and agreement",
+    "url": "https://www.canada.ca/en/department-national-defence/news/2022/06/north-american-aerospace-defense-command-norad.html"
+   },
+   {
+    "title": "Canadian National Defence – NORAD responsibilities",
+    "url": "https://www.canada.ca/en/department-national-defence/corporate/organizational-structure/north-american-aerospace-defense-command.html?wbdisable=true"
+   },
+   {
+    "title": "Global Affairs Canada – Canada-Ukraine relations",
+    "url": "https://www.international.gc.ca/country-pays/ukraine/relations.aspx?lang=en"
+   },
+   {
+    "title": "Canadian National Defence – EU defence cooperation",
+    "url": "https://www.canada.ca/en/department-national-defence/news/2026/10/minister-mcguinty-strengthens-canada-eu-defence-and-industrial-cooperation-at-summit.html"
+   },
+   {
+    "title": "UN member states and admission dates",
+    "url": "https://www.un.org/sites/un2.un.org/files/member_states.pdf"
+   },
+   {
+    "title": "NATO – Member countries",
+    "url": "https://www.nato.int/en/about-us/organization/nato-member-countries"
+   },
+   {
+    "title": "UK Parliament – International intelligence partnerships",
+    "url": "https://isc.independent.gov.uk/wp-content/uploads/2023/12/ISC-International-Partnerships.pdf#page=61"
+   },
+   {
+    "title": "Canadian Communications Security Establishment – CANUSA",
+    "url": "https://www.cse-cst.gc.ca/en/culture-and-community/history/canusa"
+   },
+   {
+    "title": "Commonwealth – Membership history",
+    "url": "https://thecommonwealth.org/history"
+   },
+   {
+    "title": "OECD – Legal framework and accession dates",
+    "url": "https://www.oecd.org/en/about/legal.html"
+   },
+   {
+    "title": "Global Affairs Canada – Canada and the G7",
+    "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/g7/index.aspx?lang=eng"
+   },
+   {
+    "title": "Global Affairs Canada – Canada and the G20",
+    "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/g20/index.aspx?lang=eng"
+   },
+   {
+    "title": "Global Affairs Canada – Canada and the OAS",
+    "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/oas-oea/index.aspx?lang=eng"
+   },
+   {
+    "title": "OSCE – Canada",
+    "url": "https://www.osce.org/country/canada"
+   },
+   {
+    "title": "Council of Europe – Canada observer status",
+    "url": "https://www.coe.int/en/web/portal/canada"
+   },
+   {
+    "title": "European Council – EU-Canada summit",
+    "url": "https://www.consilium.europa.eu/en/meetings/international-summit/2025/06/23/"
+   },
+   {
+    "title": "Arctic Council – Canada",
+    "url": "https://arctic-council.org/about/states/canada/"
+   },
+   {
+    "title": "OIF – Canada country profile",
+    "url": "https://www.francophonie.org/node/944"
+   },
+   {
+    "title": "APEC – Member economies",
+    "url": "https://www.apec.org/who-we-are/our-members"
+   },
+   {
+    "title": "Global Affairs Canada – Pacific Alliance",
+    "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/pacific_alliance-alliance_pacifique/index.aspx?lang=eng"
+   },
+   {
+    "title": "Global Affairs Canada – CUSMA joint review",
+    "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cusma-aceum/joint-review-examen-conjoint.aspx?lang=eng"
+   },
+   {
+    "title": "Global Affairs Canada – About the CPTPP",
+    "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cptpp-ptpgp/backgrounder-document_information.aspx?lang=eng"
+   }
+  ]
+ },
+ "central-african-republic": {
+  "country": "Central African Republic",
+  "checked": "2026-12-28",
+  "system": "Semi-presidential republic",
+  "inPractice": "The president sets national priorities, dominates parliament through his party and allies, and faces no presidential term limit.",
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Faustin-Archange Touadéra",
+    "since": "2016-03-30"
+   },
+   {
+    "role": "Prime Minister",
+    "name": "Félix Moloua",
+    "since": "2022-02-07"
+   }
+  ],
+  "ruling": "United Hearts Movement (MCU) and allies",
+  "groups": [
+   {
+    "name": "African Union",
+    "short": "AU",
+    "status": "member",
+    "note": "OAU founder. Suspension lifted in 2016."
+   },
+   {
+    "name": "Economic Community of Central African States",
+    "short": "ECCAS",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Central African Economic and Monetary Community",
+    "short": "CEMAC",
+    "status": "member",
+    "note": "Shared currency and regional economic institutions."
+   },
+   {
+    "name": "Lake Chad Basin Commission",
+    "short": "LCBC",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "International Organisation of La Francophonie",
+    "short": "OIF",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Organisation of Islamic Cooperation",
+    "short": "OIC",
+    "status": "observer",
+    "note": null
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": null
+   }
+  ],
+  "ties": [
+   {
+    "with": "Russia",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "Russian military instructors operate alongside government forces. UN experts identify Russia as a major security and political partner."
+   },
+   {
+    "with": "Rwanda",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "Rwanda deploys troops under bilateral security arrangements alongside its separate contribution to the UN peacekeeping mission."
+   },
+   {
+    "with": "Chad",
+    "strength": "some",
+    "treaty": false,
+    "reason": "Chad helps secure the shared border through a joint force and mediates negotiations between the government and armed groups."
+   }
+  ],
+  "election": {
+   "date": "2025-12-28",
+   "type": "Presidential election",
+   "result": "Touadéra won a third term with 77.90%, according to the constitutional court.",
+   "previous": "In the previous election he won 53.16%.",
+   "trend": "The president's share rose 24.74 points, as several opposition parties boycotted.",
+   "whyNoTrend": null,
+   "observers": "Observers described voting as generally peaceful but reported intimidation, vote-buying and irregularities."
+  },
+  "next": {
+   "date": null,
+   "what": "Final parliamentary results are awaited after the last seats voted on 20 December 2026."
+  },
+  "sources": [
+   {
+    "title": "Court confirms third term for incumbent president, Jurist",
+    "url": "https://www.jurist.org/news/2026/01/central-african-republic-court-confirms-third-term-for-incumbent-president/"
+   },
+   {
+    "title": "Constitution of the Seventh Republic",
+    "url": "https://mjp.univ-perp.fr/constit/cf2023.htm"
+   },
+   {
+    "title": "UN Secretary-General – Touadéra's first inauguration",
+    "url": "https://documents.un.org/api/symbol/access?l=en&s=S%2F2016%2F482&t=pdf#page=4"
+   },
+   {
+    "title": "United Nations – Biography of Félix Moloua",
+    "url": "https://www.un.org/peacebuilding/sites/default/files/documents/6-_national_authorities_and_stakeholders_-_bios.pdf#page=2"
+   },
+   {
+    "title": "UN Secretary-General – New presidency, cabinet and parliament",
+    "url": "https://dppa.un.org/sites/default/files/2026-06/S_2026_494-EN.pdf#page=3"
+   },
+   {
+    "title": "Prime Minister's Office – Moloua meets MINUSCA chief",
+    "url": "https://primature.cf/2026/12/08/le-premier-ministre-felix-moloua-recoit-le-nouveau-representant-special-du-secretaire-general-des-nations-unies-chef-de-la-minusca/"
+   },
+   {
+    "title": "AP – Touadéra begins third presidential term",
+    "url": "https://apnews.com/article/4a2d44f1cc1b2a28952b781673b18e9e"
+   },
+   {
+    "title": "Radio Ndeke Luka – Electoral authority rejects unofficial December results",
+    "url": "https://www.radiondekeluka.org/110362-elections-residuelles-lane-dement-les-pretendus-resultats-diffuses-en-ligne"
+   },
+   {
+    "title": "UN Secretary-General – MCU wins 22 further seats",
+    "url": "https://digitallibrary.un.org/record/4130479/files/S_2026_812-EN.pdf#page=4"
+   },
+   {
+    "title": "UN Secretary-General – Completed 2021 parliamentary results",
+    "url": "https://documents.un.org/api/symbol/access?l=en&s=S%2F2021%2F867&t=pdf#page=2"
+   },
+   {
+    "title": "African Union – Final presidential results",
+    "url": "https://amaniafrica-et.org/wp-content/uploads/1327-Rev1-Report-to-the-PSC-on-Elections-in-Africa-EN.pdf"
+   },
+   {
+    "title": "UN Secretary-General – Previous presidential result",
+    "url": "https://documents.un.org/api/symbol/access?l=en&s=S%2F2021%2F146&t=pdf#page=2"
+   },
+   {
+    "title": "UN Secretary-General – Electoral observers and opposition boycott",
+    "url": "https://digitallibrary.un.org/record/4102997/files/S_2026_71-EN.pdf#page=2"
+   },
+   {
+    "title": "UN Panel of Experts – Russian instructors and security operations",
+    "url": "https://digitallibrary.un.org/record/4119527/files/S_2026_481-EN.pdf#page=18"
+   },
+   {
+    "title": "UN Panel of Experts – Russian relations",
+    "url": "https://digitallibrary.un.org/record/4119527/files/S_2026_481-EN.pdf#page=25"
+   },
+   {
+    "title": "UN Panel of Experts – Chadian security and mediation role",
+    "url": "https://digitallibrary.un.org/record/4119527/files/S_2026_481-EN.pdf"
+   },
+   {
+    "title": "UN member states and admission dates",
+    "url": "https://www.un.org/sites/un2.un.org/files/member_states.pdf"
+   },
+   {
+    "title": "African Union – Member states",
+    "url": "https://www.au.int/en/member_states/countryprofiles2"
+   },
+   {
+    "title": "AU Peace and Security Council – Suspension lifted",
+    "url": "https://archives.au.int/bitstream/handle/123456789/8210/2016%20586%20COMM%20C1_E.pdf?isAllowed=y&sequence=2#page=2"
+   },
+   {
+    "title": "African Union Handbook – ECCAS",
+    "url": "https://au.int/sites/default/files/documents/31829-doc-African_Union_Handbook_2023_ENGLISH.pdf#page=152"
+   },
+   {
+    "title": "IMF – Central African monetary union",
+    "url": "https://www.imf.org/external/pubs/ft/wp/2007/wp0703.pdf#page=6"
+   },
+   {
+    "title": "Lake Chad Basin Commission – About us",
+    "url": "https://cblt.org/about-us/"
+   },
+   {
+    "title": "OIF – Central African Republic profile",
+    "url": "https://www.francophonie.org/republique-centrafricaine-947"
+   },
+   {
+    "title": "OIC – Observer states",
+    "url": "https://www.oic-oci.org/en/page/27"
+   },
+   {
+    "title": "NAM Kampala summit – Membership annex",
+    "url": "https://www.nam.go.ug/sites/default/files/2024-02/Kampala%20Final%20Outcome%20Document.pdf#page=282"
+   }
+  ]
+ },
+ "chad": {
+  "country": "Chad",
+  "checked": "2026-12-28",
+  "system": "Unitary semi-presidential republic",
+  "inPractice": "Déby and his ruling party dominate both parliamentary chambers. Constitutional amendments removed presidential term limits in 2025.",
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Mahamat Idriss Déby Itno",
+    "since": "2024-05-23"
+   },
+   {
+    "role": "Prime Minister",
+    "name": "Allah-Maye Halina",
+    "since": "2024-05-24"
+   }
+  ],
+  "ruling": "Patriotic Salvation Movement (MPS)",
+  "groups": [
+   {
+    "name": "African Union",
+    "short": "AU",
+    "status": "member",
+    "note": "Founding member of predecessor OAU."
+   },
+   {
+    "name": "Economic Community of Central African States",
+    "short": "ECCAS",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Central African Economic and Monetary Community",
+    "short": "CEMAC",
+    "status": "member",
+    "note": "Shared currency and regional economic institutions."
+   },
+   {
+    "name": "Lake Chad Basin Commission",
+    "short": "LCBC",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Multinational Joint Task Force",
+    "short": "MNJTF",
+    "status": "member",
+    "note": "Contributes troops and hosts headquarters in N'Djamena."
+   },
+   {
+    "name": "Organisation of Islamic Cooperation",
+    "short": "OIC",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "International Organisation of La Francophonie",
+    "short": "OIF",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "International Criminal Court",
+    "short": "ICC",
+    "status": "member",
+    "note": "Withdrawal notified. Effective 27 July 2027."
+   },
+   {
+    "name": "G5 Sahel",
+    "short": "G5S",
+    "status": "left",
+    "note": "Joint military force dissolved after other members withdrew."
+   }
+  ],
+  "ties": [
+   {
+    "with": "France",
+    "strength": "some",
+    "treaty": false,
+    "reason": "Military cooperation resumed in 2026. Reuters sources reported approximately 50 French soldiers returning to N'Djamena in December."
+   },
+   {
+    "with": "Türkiye",
+    "strength": "some",
+    "treaty": false,
+    "reason": "Türkiye supplies drones, armoured vehicles, military training and technical assistance to Chad."
+   },
+   {
+    "with": "United Arab Emirates",
+    "strength": "some",
+    "treaty": false,
+    "reason": "The UAE has provided military vehicles, security equipment and training under cooperation arrangements agreed since 2021."
+   }
+  ],
+  "election": {
+   "date": "2024-12-29",
+   "type": "National Assembly election",
+   "result": "The ruling MPS won 124 of 188 seats.",
+   "previous": "The last parliamentary election was in 2011.",
+   "trend": "The ruling party kept a clear majority in the first parliamentary vote since 2011.",
+   "whyNoTrend": null,
+   "observers": "The main opposition boycotted, and opponents protested against the results."
+  },
+  "next": {
+   "date": "2027-07-27",
+   "what": "Withdrawal from the International Criminal Court takes effect. The next national election has no confirmed date."
+  },
+  "sources": [
+   {
+    "title": "Ruling party wins majority in controversial parliamentary election, Al Jazeera",
+    "url": "https://www.aljazeera.com/news/2025/1/12/chad-ruling-party-wins-majority-in-controversial-parliamentary-election"
+   },
+   {
+    "title": "Chadian presidency – Biography of Mahamat Déby",
+    "url": "https://presidence.td/wp-content/uploads/2024/05/BIOGRAPHIE-PR-MIDI-MAI-2024.pdf"
+   },
+   {
+    "title": "Chadian government – Installation of Allah-Maye Halina",
+    "url": "https://primature.gouv.td/le-premier-ministre-allah-maye-halina-installe-dans-ses-fonctions/"
+   },
+   {
+    "title": "Chadian Prime Minister's Office – Current activities",
+    "url": "https://primature.gouv.td/author/primature/"
+   },
+   {
+    "title": "Revised Chadian Constitution – Executive and legislative powers",
+    "url": "https://droit-et-politique-en-afrique.info/wp-content/uploads/2025/11/Constitution-revisee-du-Tchad-au-08-Octobre-2025.pdf#page=22"
+   },
+   {
+    "title": "Chadian Official Gazette – Constitutional amendments",
+    "url": "https://faolex.fao.org/docs/pdf/cha244205.pdf#page=7"
+   },
+   {
+    "title": "UN Secretary-General – Removal of presidential term limits",
+    "url": "https://documents.un.org/api/symbol/access?l=en&s=S%2F2025%2F772&t=pdf"
+   },
+   {
+    "title": "UN Secretary-General – Parliamentary composition",
+    "url": "https://digitallibrary.un.org/record/4082909/files/S_2025_342-EN.pdf#page=3"
+   },
+   {
+    "title": "Freedom House – Chad 2026",
+    "url": "https://freedomhouse.org/country/chad/freedom-world/2026"
+   },
+   {
+    "title": "International IDEA – First Chadian Senate elections",
+    "url": "https://www.idea.int/democracytracker/report/chad/february-2025?pid=7881"
+   },
+   {
+    "title": "Chadian human rights commission – Senate results",
+    "url": "https://cndh.td/fr/activites/le-prsident-de-la-cndh-assiste-la-proclamation-de-rsultats-dfinitifs-du-snatorial"
+   },
+   {
+    "title": "Revised Constitution – Article 126 parliamentary calendar",
+    "url": "https://droit-et-politique-en-afrique.info/wp-content/uploads/2025/11/Constitution-revisee-du-Tchad-au-08-Octobre-2025.pdf"
+   },
+   {
+    "title": "UN depositary notification – ICC withdrawal date",
+    "url": "https://treaties.un.org/doc/Publication/CN/2026/CN.291.2026-Eng.pdf"
+   },
+   {
+    "title": "Africanews – Reported return of French soldiers",
+    "url": "https://fr.africanews.com/amp/2026/12/15/tchad-une-cinquantaine-de-soldats-francais-de-retour-a-ndjamena/"
+   },
+   {
+    "title": "ISS Africa – Renewed French military cooperation",
+    "url": "https://issafrica.org/iss-today/chad-s-quiet-return-to-french-military-support"
+   },
+   {
+    "title": "UN member states and admission dates",
+    "url": "https://www.un.org/sites/un2.un.org/files/member_states.pdf"
+   },
+   {
+    "title": "African Union – Member states",
+    "url": "https://www.au.int/en/member_states/countryprofiles2"
+   },
+   {
+    "title": "African Union Handbook – ECCAS",
+    "url": "https://au.int/sites/default/files/documents/31829-doc-African_Union_Handbook_2023_ENGLISH.pdf#page=152"
+   },
+   {
+    "title": "IMF – Central African monetary union",
+    "url": "https://www.imf.org/external/pubs/ft/wp/2007/wp0703.pdf#page=6"
+   },
+   {
+    "title": "Lake Chad Basin Commission – About us",
+    "url": "https://cblt.org/about-us/"
+   },
+   {
+    "title": "AU Peace and Security Council – MNJTF mandate",
+    "url": "https://www.peaceau.org/uploads/1382.comm-en.pdf#page=2"
+   },
+   {
+    "title": "AU – MNJTF headquarters inaugurated",
+    "url": "https://www.peaceau.org/en/article/inauguration-of-the-headquarters-of-the-multinational-joint-task-force-against-the-boko-haram-terrorist-group"
+   },
+   {
+    "title": "OIC – Member states",
+    "url": "https://www.oic-oci.org/en/members"
+   },
+   {
+    "title": "OIF – Chad country profile",
+    "url": "https://www.francophonie.org/tchad-987"
+   },
+   {
+    "title": "NAM Kampala summit – Membership annex",
+    "url": "https://www.nam.go.ug/sites/default/files/2024-02/Kampala%20Final%20Outcome%20Document.pdf#page=282"
+   },
+   {
+    "title": "ICC Assembly of States Parties – Chad membership",
+    "url": "https://asp.icc-cpi.int/sites/asp/files/asp_docs/ASP12/ICC-ASP-12-34-ENG.pdf#page=1"
+   }
+  ]
+ },
+ "chile": {
+  "country": "Chile",
+  "checked": "2026-12-28",
+  "system": "Unitary presidential republic",
+  "inPractice": "Kast's right-wing government lacks a congressional majority and needs support from other legislators to pass its programme.",
+  "leaders": [
+   {
+    "role": "President",
+    "name": "José Antonio Kast",
+    "since": "2026-03-11"
+   }
+  ],
+  "ruling": "Republican Party-led government with right-wing and centre-right allies",
+  "groups": [
+   {
+    "name": "Organization of American States",
+    "short": "OAS",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Inter-American Treaty of Reciprocal Assistance",
+    "short": "TIAR",
+    "status": "member",
+    "note": "Rio Treaty collective defence arrangement."
+   },
+   {
+    "name": "Organisation for Economic Co-operation and Development",
+    "short": "OECD",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Southern Common Market",
+    "short": "Mercosur",
+    "status": "associate member",
+    "note": "Associate state without full membership."
+   },
+   {
+    "name": "Andean Community",
+    "short": "CAN",
+    "status": "associate member",
+    "note": "Founding member in 1969, withdrew in 1976."
+   },
+   {
+    "name": "Pacific Alliance",
+    "short": "PA",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Community of Latin American and Caribbean States",
+    "short": "CELAC",
+    "status": "member",
+    "note": "Founding member and first rotating chair."
+   },
+   {
+    "name": "Asia-Pacific Economic Cooperation",
+    "short": "APEC",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Comprehensive and Progressive Agreement for Trans-Pacific Partnership",
+    "short": "CPTPP",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": null
+   }
+  ],
+  "ties": [
+   {
+    "with": "United States",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "The countries conduct joint military exercises and have expanded cooperation on organised crime, regional security and critical minerals under Kast."
+   },
+   {
+    "with": "China",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "China is a major market for Chilean minerals, buying approximately US$29.8 billion of Chilean copper exports in 2025."
+   }
+  ],
+  "election": {
+   "date": "2025-12-14",
+   "type": "Presidential runoff",
+   "result": "José Antonio Kast won 58.17% against left-wing candidate Jeannette Jara's 41.83%.",
+   "previous": "In 2021, left-wing Gabriel Boric defeated Kast by 55.87% to 44.13%.",
+   "trend": "Clear shift right. Kast gained 14.04 percentage points and replaced the left-wing government.",
+   "whyNoTrend": null,
+   "observers": null
+  },
+  "next": {
+   "date": "2029-11-18",
+   "what": "Presidential first round and parliamentary elections under the constitutional timetable."
+  },
+  "sources": [
+   {
+    "title": "Chilean congressional library – Constitution, Articles 3 and 24–26",
+    "url": "https://www.bcn.cl/procesoconstituyente/comparadordeconstituciones/constitucion/chl"
+   },
+   {
+    "title": "Electoral tribunal – Presidential proclamation",
+    "url": "https://tricel.cl/wp-content/uploads/2026/01/Acta-de-proclamacion.pdf"
+   },
+   {
+    "title": "US Congressional Research Service – Chile in Brief",
+    "url": "https://www.everycrsreport.com/files/2026-09-01_R49328_db7859ee776e70353d5be1060f7b50f84d363a0f.pdf#page=6"
+   },
+   {
+    "title": "T13 – Republicans reject a formal governing coalition",
+    "url": "https://www.t13.cl/noticia/politica/secretario-general-republicanos-descarta-coalicion-del-oficialismo-15-12-2026"
+   },
+   {
+    "title": "Associated Press – Kast government and economic pressures",
+    "url": "https://apnews.com/article/7c6c66f2ce734040662c3ed5b5e20058"
+   },
+   {
+    "title": "Chilean Electoral Service – Certified Kast result",
+    "url": "https://www.servel.cl/Ch/app/servel-proclamacion-presidente-electo/noticias/"
+   },
+   {
+    "title": "Chilean Electoral Service – Certified Boric result",
+    "url": "https://www.servel.cl/Ch/app/tricel-proclamo-a-gabriel-boric-como-presidente-electo/noticias/"
+   },
+   {
+    "title": "Chilean congressional library – Presidential election timetable",
+    "url": "https://www.bcn.cl/api-leyfacil/servicio/ObtenerGuiaPublicadaHTML?uri=elecciones-presidenciales"
+   },
+   {
+    "title": "US Army – Southern Vanguard exercise in Chile",
+    "url": "https://www.army.mil/article/287808/southern_vanguard_25_kicks_off_in_chile_strengthening_regional_partnerships_and_readiness"
+   },
+   {
+    "title": "US Congressional Research Service – Chile-US relations",
+    "url": "https://www.everycrsreport.com/files/2026-09-01_R49328_db7859ee776e70353d5be1060f7b50f84d363a0f.pdf"
+   },
+   {
+    "title": "Chilean trade ministry – China trade statistics",
+    "url": "https://www.subrei.gob.cl/docs/default-source/fichas-pais/china-anual2025.pdf"
+   },
+   {
+    "title": "UN member states and admission dates",
+    "url": "https://www.un.org/sites/un2.un.org/files/member_states.pdf"
+   },
+   {
+    "title": "OAS – Original member states",
+    "url": "https://www.oas.org/ext/en/main/oas/who-we-are"
+   },
+   {
+    "title": "OAS – Rio Treaty ratifications and withdrawals",
+    "url": "https://www.oas.org/juridico/spanish/firmas/b-29.html"
+   },
+   {
+    "title": "OECD – Legal framework and accession dates",
+    "url": "https://www.oecd.org/en/about/legal.html"
+   },
+   {
+    "title": "Mercosur – Associated states",
+    "url": "https://www.mercosur.int/en/about-mercosur/countries"
+   },
+   {
+    "title": "Spanish government – Chile country report",
+    "url": "https://www.icex.es/content/dam/icex/centros/chile/documentos/2026/informe-pais-chile-17-12-2026.pdf#page=41"
+   },
+   {
+    "title": "Global Affairs Canada – Pacific Alliance members",
+    "url": "https://www.international.gc.ca/world-monde/international_relations-relations_internationales/pacific_alliance-alliance_pacifique/index.aspx?lang=eng"
+   },
+   {
+    "title": "Latin American and Caribbean Economic System – CELAC",
+    "url": "https://www.sela.org/celac/celac/"
+   },
+   {
+    "title": "APEC – Member economies",
+    "url": "https://www.apec.org/who-we-are/our-members"
+   },
+   {
+    "title": "Canada-Chile ministerial statement on CPTPP entry",
+    "url": "https://www.international.gc.ca/country_news-pays_nouvelles/2023-04-12-chile-chili.aspx?lang=eng"
+   },
+   {
+    "title": "NAM Kampala summit – Membership annex",
+    "url": "https://www.nam.go.ug/sites/default/files/2024-02/Kampala%20Final%20Outcome%20Document.pdf#page=282"
+   }
+  ]
+ },
+ "china": {
+  "country": "China",
+  "checked": "2026-12-28",
+  "system": "Socialist republic under Communist Party leadership",
+  "inPractice": "The Communist Party controls national appointments and policy. Xi Jinping has concentrated power as party leader, president and military chief.",
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Xi Jinping",
+    "since": "2013-03-14"
+   },
+   {
+    "role": "Premier",
+    "name": "Li Qiang",
+    "since": "2023-03-11"
+   }
+  ],
+  "ruling": "Communist Party of China (CPC)",
+  "groups": [
+   {
+    "name": "United Nations Security Council",
+    "short": "UNSC",
+    "status": "member",
+    "note": "Permanent seat with veto. Beijing assumed China's existing seat in 1971."
+   },
+   {
+    "name": "Shanghai Cooperation Organisation",
+    "short": "SCO",
+    "status": "member",
+    "note": "Founding member of the Eurasian security organisation."
+   },
+   {
+    "name": "BRICS",
+    "short": "BRICS",
+    "status": "member",
+    "note": "Founding participant. First leaders' summit in 2009."
+   },
+   {
+    "name": "Group of Twenty",
+    "short": "G20",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Asia-Pacific Economic Cooperation",
+    "short": "APEC",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Regional Comprehensive Economic Partnership",
+    "short": "RCEP",
+    "status": "member",
+    "note": "Founding party to the regional trade agreement."
+   },
+   {
+    "name": "Organisation for Economic Co-operation and Development",
+    "short": "OECD",
+    "status": "partner",
+    "note": "Key Partner without membership."
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "observer",
+    "note": null
+   },
+   {
+    "name": "Organization of American States",
+    "short": "OAS",
+    "status": "observer",
+    "note": "Permanent observer."
+   },
+   {
+    "name": "Comprehensive and Progressive Agreement for Trans-Pacific Partnership",
+    "short": "CPTPP",
+    "status": "candidate",
+    "note": "Application submitted. Formal accession negotiations remain unconfirmed."
+   }
+  ],
+  "ties": [
+   {
+    "with": "Russia",
+    "strength": "strong",
+    "treaty": true,
+    "reason": "Their friendship treaty requires consultations over security threats, and their militaries conducted another joint air patrol in 2026."
+   },
+   {
+    "with": "North Korea",
+    "strength": "strong",
+    "treaty": true,
+    "reason": "The 1961 mutual assistance treaty commits each country to military assistance if the other suffers an armed attack leading to war."
+   },
+   {
+    "with": "Pakistan",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "China supplies major military equipment, including a submarine delivered in 2026, and conducts joint air exercises with Pakistan."
+   }
+  ],
+  "election": {
+   "date": "2023-03-10",
+   "type": "Indirect presidential election",
+   "result": "The National People's Congress unanimously elected Xi Jinping to a third presidential term. All 2,952 deputies present supported him.",
+   "previous": null,
+   "trend": null,
+   "whyNoTrend": "Communist Party leaders determine national leadership appointments in advance, leaving no competitive choice for voters.",
+   "observers": "Freedom House finds no direct or competitive national executive elections."
+  },
+  "next": {
+   "date": "2027",
+   "what": "The Communist Party's 21st National Congress will meet in Beijing in the second half of 2027."
+  },
+  "sources": [
+   {
+    "title": "Constitution of the People's Republic of China",
+    "url": "https://en.moj.gov.cn/2021-06/22/c_634901.htm"
+   },
+   {
+    "title": "Xi Jinping elected Chinese president",
+    "url": "https://us.china-embassy.gov.cn/eng/unshown/2013lianghui/201303/t20130314_5096944.htm"
+   },
+   {
+    "title": "Presidential order appointing Li Qiang",
+    "url": "https://english.www.gov.cn/news/topnews/202303/11/content_WS640bf06cc6d0a757729e7fe3.html"
+   },
+   {
+    "title": "Premier Li Qiang attends regional leaders' meeting",
+    "url": "https://www.fmprc.gov.cn/eng/xw/zyxw/202612/t20261228_12087557.html"
+   },
+   {
+    "title": "Freedom in the World 2026 — China",
+    "url": "https://freedomhouse.org/country/china/freedom-world/2026"
+   },
+   {
+    "title": "Xi Jinping unanimously elected Chinese president",
+    "url": "https://english.www.gov.cn/news/topnews/202303/10/content_WS640a9f49c6d0a757729e7ee1.html"
+   },
+   {
+    "title": "Communiqué of the Communist Party's Fifth Plenary Session",
+    "url": "https://english.www.gov.cn/news/202610/29/content_WS6ae348a0c6d00ca5f9a0df80.html"
+   },
+   {
+    "title": "China-Russia friendship treaty, Article 9",
+    "url": "https://www.mfa.gov.cn/mfa_eng/zy/gb/202405/t20240531_11367098.html"
+   },
+   {
+    "title": "Xi and Putin agree to further extend treaty",
+    "url": "https://www.mfa.gov.cn/mfa_eng/xw/zyxw/202605/t20260520_11914648.html"
+   },
+   {
+    "title": "Chinese and Russian forces conduct eleventh joint air patrol",
+    "url": "https://english.news.cn/20260627/e2224e335f7447379cb99627533512ce/c.html"
+   },
+   {
+    "title": "China-North Korea mutual assistance treaty, Article 2",
+    "url": "https://treaty.mfa.gov.cn/tykfiles/20180718/1531876401726.pdf#page=2"
+   },
+   {
+    "title": "Xi and Kim mark treaty's 65th anniversary",
+    "url": "https://english.www.gov.cn/news/202607/11/content_WS6a51986ac6d00ca5f9a0c204.html"
+   },
+   {
+    "title": "China delivers newly built submarine to Pakistan",
+    "url": "https://la.china-embassy.gov.cn/eng/news/202605/t20260511_11908416.htm"
+   },
+   {
+    "title": "China and Pakistan hold joint air force exercise",
+    "url": "https://english.news.cn/20230828/c5ea6b6c5cf542599c1b575b0933cb58/c.html"
+   },
+   {
+    "title": "UN Security Council current members",
+    "url": "https://main.un.org/securitycouncil/en/content/current-members"
+   },
+   {
+    "title": "UN historical information on Chinese representation",
+    "url": "https://treaties.un.org/pages/HistoricalInfo.aspx"
+   },
+   {
+    "title": "About the Shanghai Cooperation Organisation",
+    "url": "https://eng.sectsco.org/20170109/192193.html"
+   },
+   {
+    "title": "BRICS countries and history",
+    "url": "https://brics2022.mfa.gov.cn/eng/gyjzgj/jzgjjj/"
+   },
+   {
+    "title": "Chinese Foreign Ministry overview of the G20",
+    "url": "https://www.mfa.gov.cn/web/wjb_673085/zzjg_673183/gjjjs_674249/gjzzyhygk_674253/wsgjt_674255/gk_674257/"
+   },
+   {
+    "title": "APEC member economies and entry dates",
+    "url": "https://www.apec.org/who-we-are/our-members"
+   },
+   {
+    "title": "RCEP ratifications and entry into force",
+    "url": "https://english.www.gov.cn/statecouncil/ministries/202111/04/content_WS61836e1ec6d0df57f98e4832.html"
+   },
+   {
+    "title": "RCEP enters into force",
+    "url": "https://english.www.gov.cn/statecouncil/ministries/202201/01/content_WS61cf9521c6d09c94e48a3037.html"
+   },
+   {
+    "title": "OECD relations with China",
+    "url": "https://www.oecd.org/en/countries/china-people-s-republic-of.html"
+   },
+   {
+    "title": "Chinese Foreign Ministry on NAM observer status",
+    "url": "https://www.mfa.gov.cn/wjb_673085/zzjg_673183/gjs_673893/gjzz_673897/bjmyd_673955/xgxw_673961/201105/t20110527_7659791.shtml"
+   },
+   {
+    "title": "NAM summit membership and observer list",
+    "url": "https://nam.go.ug/sites/default/files/2023-12/XIX%20NAM%20Summit%202024%20-%20Protocol%20Administrative%20Logistical%20Guidelines.pdf#page=2"
+   },
+   {
+    "title": "OAS accepts China as permanent observer",
+    "url": "https://www.mfa.gov.cn/gjhdq_676201/gjhdqzz_681964/lhg_683190/zwbd_683210/200405/t20040526_9390075.shtml"
+   },
+   {
+    "title": "China formally applies to join CPTPP",
+    "url": "https://www.mofcom.gov.cn/zwjg/sqfb/yz/art/2021/art_aee8947f8a9245bb8c04552c3a4219b7.html"
+   },
+   {
+    "title": "CPTPP accession negotiations and outstanding applications",
+    "url": "https://desk.sh.gov.cn/zxfw/jmyd/20261201/7caa22d0b94a4e6390d038017df57956.html"
+   }
+  ]
+ },
+ "colombia": {
+  "country": "Colombia",
+  "checked": "2026-12-28",
+  "system": "Unitary presidential republic",
+  "inPractice": null,
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Abelardo de la Espriella",
+    "since": "2026-08-07"
+   }
+  ],
+  "ruling": "Defensores de la Patria, Democratic Center, Conservatives and coalition partners",
+  "groups": [
+   {
+    "name": "United Nations Security Council",
+    "short": "UNSC",
+    "status": "member",
+    "note": "Elected member through 31 December 2027."
+   },
+   {
+    "name": "North Atlantic Treaty Organization",
+    "short": "NATO",
+    "status": "partner",
+    "note": "Global partner without NATO collective defence protection."
+   },
+   {
+    "name": "Organization of American States",
+    "short": "OAS",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Inter-American Treaty of Reciprocal Assistance",
+    "short": "TIAR",
+    "status": "member",
+    "note": "Party to the Rio Treaty on collective security."
+   },
+   {
+    "name": "Organisation for Economic Co-operation and Development",
+    "short": "OECD",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Andean Community",
+    "short": "CAN",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Southern Common Market",
+    "short": "Mercosur",
+    "status": "partner",
+    "note": "Associate state without full membership."
+   },
+   {
+    "name": "Pacific Alliance",
+    "short": "PA",
+    "status": "member",
+    "note": "Founding member. Framework agreement signed in 2012."
+   },
+   {
+    "name": "Community of Latin American and Caribbean States",
+    "short": "CELAC",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Union of South American Nations",
+    "short": "UNASUR",
+    "status": "member",
+    "note": "Rejoined after an earlier withdrawal."
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Shield of the Americas",
+    "short": "Shield of the Americas",
+    "status": "partner",
+    "note": "Participates in US-led regional security and diplomatic cooperation."
+   }
+  ],
+  "ties": [
+   {
+    "with": "United States",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "Washington designated Colombia a major non-NATO ally in 2022 and provides military assistance and support against armed groups."
+   },
+   {
+    "with": "China",
+    "strength": "some",
+    "treaty": false,
+    "reason": "China Harbour Engineering participates in Bogotá's first metro line, whose trains are manufactured in China."
+   }
+  ],
+  "election": {
+   "date": "2026-06-21",
+   "type": "Presidential runoff",
+   "result": "De la Espriella won 49.66% against Iván Cepeda's 48.70%. Blank ballots accounted for 1.64% of valid votes.",
+   "previous": "In 2022, left-wing Gustavo Petro won the runoff with 50.4%.",
+   "trend": "Shift right. The left's runoff share fell approximately 1.7 percentage points, costing it the presidency.",
+   "whyNoTrend": null,
+   "observers": "EU observers judged the elections transparent, peaceful and well organised, while recommending legal and campaign-finance reforms."
+  },
+  "next": {
+   "date": "2027-10-31",
+   "what": "Nationwide regional and municipal elections. The next congressional election is due in March 2030."
+  },
+  "sources": [
+   {
+    "title": "Colombian Constitution, Articles 1 and 115",
+    "url": "https://www.funcionpublica.gov.co/eva/gestornormativo/norma.php?i=4125"
+   },
+   {
+    "title": "De la Espriella sworn in as Colombian president",
+    "url": "https://efe.com/english/latest-news/2026-08-08/abelardo-de-la-espriella-sworn-in-as-president-of-colombia/"
+   },
+   {
+    "title": "UN Secretary-General's report on Colombia",
+    "url": "https://dppa.un.org/sites/default/files/2026-07/sp_n6290045.pdf#page=1"
+   },
+   {
+    "title": "Parties joining De la Espriella's governing coalition",
+    "url": "https://www.elespectador.com/politica/gobierno-de-la-espriella-partido-de-la-u-se-declaro-parte-de-la-coalicion-asi-estan-las-cargas-en-el-congreso/?outputType=amp"
+   },
+   {
+    "title": "Final national scrutiny and certified vote totals",
+    "url": "https://www.canalcapital.gov.co/actualidad/escrutinio-cne-declara-presidente-electo-abelardo-de-la-espriella/"
+   },
+   {
+    "title": "Registraduría review of Colombia's 2022 elections",
+    "url": "https://biblioteca.registraduria.gov.co/opac_css/doc_num.php?explnum_id=194#page=12"
+   },
+   {
+    "title": "Congressional Research Service analysis of Colombia's elections",
+    "url": "https://www.everycrsreport.com/files/2026-09-24_IN12689_14ab041d40b4f9327d7de3e1a03b73aff218e75b.pdf#page=1"
+   },
+   {
+    "title": "EU election observation mission's final assessment",
+    "url": "https://www.eeas.europa.eu/moe-colombia-2026/la-moe-ue-recomienda-transparencia-en-las-redes-sociales-y-en-la-financiacion-de-las-campanas_es"
+   },
+   {
+    "title": "Registraduría sets 2027 territorial election calendar",
+    "url": "https://registraduria.gov.co/Registraduria-Nacional-fijo-el-calendario-electoral-para-las-elecciones.html"
+   },
+   {
+    "title": "Congressional constitutional term 2026–2030",
+    "url": "https://www.camara.gov.co/el-congreso-de-la-republica-inicia-un-nuevo-periodo-constitucional-2026-2030-este-20-de-julio/"
+   },
+   {
+    "title": "Electoral Code, Article 207",
+    "url": "https://www1.funcionpublica.gov.co/eva/gestornormativo/norma_pdf.php?i=9029#page=27"
+   },
+   {
+    "title": "US designation of Colombia as a major non-NATO ally",
+    "url": "https://www.govinfo.gov/content/pkg/FR-2022-05-31/pdf/2022-11809.pdf#page=1"
+   },
+   {
+    "title": "Bogotá Metro identifies its construction consortium",
+    "url": "https://bogota.gov.co/mi-ciudad/movilidad/empresa-metro-de-bogota-se-pronuncia-por-presunto-hecho-de-corrupcion"
+   },
+   {
+    "title": "Bogotá receives its twenty-sixth metro train",
+    "url": "https://bogota.gov.co/mi-ciudad/movilidad/2026-12/bogota-celebra-la-llegada-del-tren-numero-26-de-la-linea-1-del-metro"
+   },
+   {
+    "title": "UN credentials for newly elected Security Council members",
+    "url": "https://digitallibrary.un.org/record/4098027/files/S_2025_863-EN.pdf#page=1"
+   },
+   {
+    "title": "Security Council current members",
+    "url": "https://main.un.org/securitycouncil/en/content/current-members"
+   },
+   {
+    "title": "NATO strengthening relations with Colombia",
+    "url": "https://www.nato.int/en/news-and-events/articles/news/2021/01/22/strengthening-relations-with-colombia?selectedLocale="
+   },
+   {
+    "title": "Colombia strengthens its relationship with NATO",
+    "url": "https://cancilleria.gov.co/sala-de-prensa/noticias/colombia-impulsa-su-relacion-con-la-otan-y-fortalece-la-cooperacion-con-la-union-europea-e-italia-contra-el-crimen-organizado"
+   },
+   {
+    "title": "OAS history and original members",
+    "url": "https://www.oas.org/ext/es/principal/oea/quienes-somos"
+   },
+   {
+    "title": "OAS Rio Treaty ratifications and entry into force",
+    "url": "https://www.oas.org/juridico/spanish/firmas/b-29.html"
+   },
+   {
+    "title": "OECD Colombia post-accession reporting",
+    "url": "https://one.oecd.org/document/DELSA/ELSA/ACS%282024%292/en/pdf#page=2"
+   },
+   {
+    "title": "Andean Community history and membership",
+    "url": "https://www.comunidadandina.org/quienes-somos/"
+   },
+   {
+    "title": "Mercosur Decision 44/04 granting Colombia associate status",
+    "url": "https://sim.mercosur.int/public/normativas/875"
+   },
+   {
+    "title": "Pacific Alliance official glossary and founding dates",
+    "url": "https://alianzapacifico.net/wp-content/uploads/Glosario_AP-1.pdf#page=2"
+   },
+   {
+    "title": "Pacific Alliance national coordinators' meeting",
+    "url": "https://alianzapacifico.net/impulso-a-la-adhesion-de-costa-rica-en-reunion-de-coordinadores-nacionales-de-la-alianza-del-pacifico/"
+   },
+   {
+    "title": "Colombian Foreign Ministry CELAC membership list",
+    "url": "https://cancilleria.gov.co/politica-exterior/mecanismos-de-concertacion-e-integracion-regionales/comunidad-de-estados-latinoamericanos-y-caribenos-celac"
+   },
+   {
+    "title": "Colombian Foreign Ministry confirms UNASUR re-entry",
+    "url": "https://cancilleria.gov.co/politica-exterior/mecanismos-de-concertacion-e-integracion-regionales/union-de-naciones-suramericanas-unasur"
+   },
+   {
+    "title": "Colombian Foreign Ministry on NAM membership",
+    "url": "https://cancilleria.gov.co/node/422"
+   },
+   {
+    "title": "NAM summit membership list",
+    "url": "https://nam.go.ug/sites/default/files/2023-12/XIX%20NAM%20Summit%202024%20-%20Protocol%20Administrative%20Logistical%20Guidelines.pdf#page=2"
+   },
+   {
+    "title": "Joint declaration by Shield of the Americas participants",
+    "url": "https://cr.usembassy.gov/es/declaracion-conjunta-relativa-a-la-defensa-de-la-soberania-en-el-hemisferio/"
+   }
+  ]
+ },
+ "comoros": {
+  "country": "Comoros",
+  "checked": "2026-12-28",
+  "system": "Presidential republic with autonomous islands",
+  "inPractice": "President Assoumani has concentrated authority since the 2018 constitutional changes, restricting opposition activity and press freedom.",
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Azali Assoumani",
+    "since": "2016-05-26"
+   }
+  ],
+  "ruling": "Convention for the Renewal of the Comoros (CRC)",
+  "groups": [
+   {
+    "name": "African Union",
+    "short": "AU",
+    "status": "member",
+    "note": "Original entry date includes predecessor organisation OAU."
+   },
+   {
+    "name": "League of Arab States",
+    "short": "Arab League",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Organisation of Islamic Cooperation",
+    "short": "OIC",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Southern African Development Community",
+    "short": "SADC",
+    "status": "member",
+    "note": "Admitted in 2017 and granted full membership in 2018."
+   },
+   {
+    "name": "Common Market for Eastern and Southern Africa",
+    "short": "COMESA",
+    "status": "member",
+    "note": "Regional economic integration organisation."
+   },
+   {
+    "name": "Indian Ocean Commission",
+    "short": "IOC",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "International Organisation of La Francophonie",
+    "short": "OIF",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": "Recorded as a member at the 1976 summit."
+   }
+  ],
+  "ties": [
+   {
+    "with": "France",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "France is a major aid donor, but the two dispute Mayotte, an island France governs and Comoros claims."
+   },
+   {
+    "with": "China",
+    "strength": "some",
+    "treaty": false,
+    "reason": "China supports road, hospital and telecommunications projects and supplied additional medical equipment in 2026."
+   },
+   {
+    "with": "Saudi Arabia",
+    "strength": "some",
+    "treaty": false,
+    "reason": "The Saudi development fund financed the Mutsamudu–Sima road rehabilitation through a concessional loan of approximately $17 million."
+   }
+  ],
+  "election": {
+   "date": "2025-02-16",
+   "type": "Assembly of the Union election, final round",
+   "result": "The ruling CRC won 31 of 33 seats. PARI and an independent each won one.",
+   "previous": "In 2020, the CRC won 20 of 24 seats in the smaller assembly.",
+   "trend": "The ruling party strengthened its majority from 83.3% to 93.9% of seats.",
+   "whyNoTrend": null,
+   "observers": "International IDEA documented late openings, ballot secrecy concerns and four annulled constituency results. The main opposition party boycotted."
+  },
+  "next": {
+   "date": "2029",
+   "what": "Presidential election due under the constitutional rotation system, with Anjouan next in line."
+  },
+  "sources": [
+   {
+    "title": "The president and France on sovereignty, allAfrica (in French)",
+    "url": "https://fr.allafrica.com/stories/202611240320.html"
+   },
+   {
+    "title": "Constitution of the Union of the Comoros",
+    "url": "https://extranet.who.int/cpcd/sites/default/files/public_file_repository/COM_Comoros_Constitution_2018.pdf#page=12"
+   },
+   {
+    "title": "French Foreign Ministry country profile — Comoros",
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/comores/presentation-des-comores"
+   },
+   {
+    "title": "Freedom in the World 2026 — Comoros",
+    "url": "https://freedomhouse.org/country/comoros/freedom-world/2026"
+   },
+   {
+    "title": "Assoumani sworn in for his latest term",
+    "url": "https://www.easfcom.org/~easfor5/index.php/en/media-watch/9-news/1686-the-president-of-the-union-comoros-swearing-in-ceremony"
+   },
+   {
+    "title": "International IDEA parliamentary election review",
+    "url": "https://www.idea.int/node/161383"
+   },
+   {
+    "title": "Comoros parliamentary elections and comparison with 2020",
+    "url": "https://www.mewc.org/index.php/tools/political-participation-a-election-monitroing/2025-elections-monitoring/12409-comoros-parliamentary-elections-2025"
+   },
+   {
+    "title": "Preparations for Comoros' 2029 elections",
+    "url": "https://www.mayottehebdo.com/actualite/politique/comores-fin-dun-seminaire-bilan-organise-pour-preparer-les-elections-de-2029/"
+   },
+   {
+    "title": "French Development Agency Comoros strategy 2023–2027",
+    "url": "https://evenements.afd.fr/sites/default/files/2026-03/strategie_pays_comores_2023-2027.pdf#page=9"
+   },
+   {
+    "title": "France-Comoros bilateral relations",
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/comores/relations-bilaterales"
+   },
+   {
+    "title": "Chinese medical equipment delivered to El Maarouf Hospital",
+    "url": "https://km.china-embassy.gov.cn/fra/zxdt/202610/t20261016_12041992.htm"
+   },
+   {
+    "title": "Saudi Fund for Development road project in Comoros",
+    "url": "https://www.sfd.gov.sa/en/n256"
+   },
+   {
+    "title": "African Union member states and joining dates",
+    "url": "https://www.au.int/en/member_states/countryprofiles2"
+   },
+   {
+    "title": "AU Comoros membership profile",
+    "url": "https://sportscouncil.au.int/en/member-states/comoros"
+   },
+   {
+    "title": "OAS profile of Arab League membership",
+    "url": "https://www.oas.org/en/ser/dia/institutional_relations/Documents/Profiles/League_of_Arab_States.pdf#page=1"
+   },
+   {
+    "title": "Library of Congress overview of Arab League members",
+    "url": "https://blogs.loc.gov/law/2025/07/falqs-80th-anniversary-of-the-arab-league/"
+   },
+   {
+    "title": "OIC member states and accession years",
+    "url": "https://www.oic-oci.org/en/members"
+   },
+   {
+    "title": "SADC membership profile — Comoros",
+    "url": "https://www.sadc.int/member-states/comoros"
+   },
+   {
+    "title": "African Union overview of COMESA membership",
+    "url": "https://au.int/sites/default/files/newsevents/workingdocuments/12553-wd-sia_english.pdf#page=66"
+   },
+   {
+    "title": "Indian Ocean Commission institutional history",
+    "url": "https://www.commissionoceanindien.org/wp-content/uploads/2025/04/COI-VemeSOMMET-OUVRAGE2025.pdf#page=13"
+   },
+   {
+    "title": "OIF membership status and accession dates",
+    "url": "https://www.francophonie.org/sites/default/files/2019-09/Statut%20et%20adhesion.pdf#page=1"
+   },
+   {
+    "title": "Fifth Non-Aligned Summit membership list",
+    "url": "https://www.ris.org.in/sites/default/files/NAM%20Summit-5-Colombo-%20Aug%2016-19%201976-FinalDocument-Colombo%20Declaration-min.pdf#page=5"
+   },
+   {
+    "title": "NAM summit membership list",
+    "url": "https://nam.go.ug/sites/default/files/2023-12/XIX%20NAM%20Summit%202024%20-%20Protocol%20Administrative%20Logistical%20Guidelines.pdf#page=2"
+   }
+  ]
+ },
+ "costa-rica": {
+  "country": "Costa Rica",
+  "checked": "2026-12-28",
+  "system": "Unitary presidential republic",
+  "inPractice": null,
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Laura Fernández Delgado",
+    "since": "2026-05-08"
+   }
+  ],
+  "ruling": "Sovereign People's Party (Partido Pueblo Soberano, PPSO)",
+  "groups": [
+   {
+    "name": "Organization of American States",
+    "short": "OAS",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Inter-American Treaty of Reciprocal Assistance",
+    "short": "TIAR",
+    "status": "member",
+    "note": "Party to the Rio Treaty despite having no standing army."
+   },
+   {
+    "name": "Permanent, active and unarmed neutrality",
+    "short": "Neutrality",
+    "status": "declared",
+    "note": "The constitution prohibits a permanent army."
+   },
+   {
+    "name": "Organisation for Economic Co-operation and Development",
+    "short": "OECD",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Central American Integration System",
+    "short": "SICA",
+    "status": "member",
+    "note": "Founding signatory of the Tegucigalpa Protocol."
+   },
+   {
+    "name": "Community of Latin American and Caribbean States",
+    "short": "CELAC",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Pacific Alliance",
+    "short": "PA",
+    "status": "candidate",
+    "note": "Accession remained under discussion in 2026."
+   },
+   {
+    "name": "Comprehensive and Progressive Agreement for Trans-Pacific Partnership",
+    "short": "CPTPP",
+    "status": "withdrawn",
+    "note": "Government shelved accession and declined to sign the negotiated protocol."
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "observer",
+    "note": null
+   },
+   {
+    "name": "International Organisation of La Francophonie",
+    "short": "OIF",
+    "status": "observer",
+    "note": null
+   },
+   {
+    "name": "Shield of the Americas",
+    "short": "Shield of the Americas",
+    "status": "partner",
+    "note": "Participates in US-led regional security and diplomatic cooperation."
+   }
+  ],
+  "ties": [
+   {
+    "with": "United States",
+    "strength": "strong",
+    "treaty": true,
+    "reason": "A bilateral treaty authorises coordinated maritime and aerial patrols against drug trafficking in Costa Rican waters."
+   },
+   {
+    "with": "El Salvador",
+    "strength": "some",
+    "treaty": false,
+    "reason": "Costa Rican ministers studied El Salvador's prison model, and President Bukele attended the groundbreaking for Costa Rica's new high-security prison."
+   },
+   {
+    "with": "China",
+    "strength": "some",
+    "treaty": false,
+    "reason": "China's Export-Import Bank provided credit for widening Route 32, the main road to the Caribbean port of Limón."
+   }
+  ],
+  "election": {
+   "date": "2026-02-01",
+   "type": "Presidential and legislative elections",
+   "result": "Laura Fernández won 48.53% in the first round. Her Sovereign People's Party won 31 of 57 legislative seats.",
+   "previous": "In 2022, Rodrigo Chaves received 16.78% in the first round. His Social Democratic Progress Party won 10 of 57 seats.",
+   "trend": "Continuity with stronger backing. Chaves's successor gained 31.75 percentage points and secured a legislative majority.",
+   "whyNoTrend": null,
+   "observers": null
+  },
+  "next": {
+   "date": "2028-02-06",
+   "what": "Nationwide municipal elections. Presidential and legislative elections are due in February 2030."
+  },
+  "sources": [
+   {
+    "title": "Political Constitution of Costa Rica",
+    "url": "https://tse.go.cr/pdf/normativa/constitucion.pdf"
+   },
+   {
+    "title": "Election tribunal formally declares Laura Fernández elected",
+    "url": "https://tse.go.cr/comunicado1168.html"
+   },
+   {
+    "title": "Laura Fernández assumes the presidency",
+    "url": "https://www.nacion.com/politica/laura-fernandez-asume-la-presidencia-de-costa-rica/6736DLFNDVGRNICAPG7DRKUM54/story/"
+   },
+   {
+    "title": "Spanish Foreign Ministry country profile — Costa Rica",
+    "url": "https://exteriores.gob.es/Documents/FichasPais/COSTARICA_FICHA%20PAIS.pdf#page=3"
+   },
+   {
+    "title": "UN protocol list of heads of state and government",
+    "url": "https://www.un.org/dgacm/sites/www.un.org.dgacm/files/Documents_Protocol/hspmfmlist.pdf#page=10"
+   },
+   {
+    "title": "French Foreign Ministry profile retaining the previous president",
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/costa-rica/presentation-du-costa-rica"
+   },
+   {
+    "title": "Supreme Electoral Tribunal's final legislative results",
+    "url": "https://www.tse.go.cr/comunicado1173.html"
+   },
+   {
+    "title": "University of Costa Rica analysis of 2022 first-round results",
+    "url": "https://www.asamblea.go.cr/sd/Documents/BIBLIOTECADIGITAL/AdC-Enero-Febrero2022.pdf#page=3"
+   },
+   {
+    "title": "Supreme Electoral Tribunal's 2022 legislative results",
+    "url": "https://ride.tse.go.cr/xmlui/bitstream/handle/123456789/12897/computovotos_febrero_abril2022.PDF?isAllowed=y&sequence=1#page=489"
+   },
+   {
+    "title": "Reuters on Fernández succeeding her political mentor Chaves",
+    "url": "https://www.investing.com/news/world-news/costa-ricans-vote-as-rightwing-populists-aim-to--extend-mandate-4477705"
+   },
+   {
+    "title": "Official 2028 municipal election calendar",
+    "url": "https://www.tse.go.cr/pdf/normativa/Cronograma-Electoral-para-Elecciones-Municipales-2028.pdf?zoom_highlight=per%EF%BF%BDodo+de+prueba#page=10"
+   },
+   {
+    "title": "Costa Rican Electoral Code, election scheduling rules",
+    "url": "https://tse.go.cr/pdf/normativa/codigoelectoral.pdf?zoom_highlight=2026#page=86"
+   },
+   {
+    "title": "Costa Rican Drug Institute assessment of joint US patrols",
+    "url": "https://www.icd.go.cr/PORTALICD/images/docs/uif/2026/EVALUACION_NACIONAL_DE_RIESGOS_V_III_2026-Final-28052026.pdf#page=49"
+   },
+   {
+    "title": "Official gazette, second protocol to the bilateral patrol agreement",
+    "url": "https://www.imprentanacional.go.cr/pub/2026/12/02/ALCA160_02_12_2026.pdf#page=34"
+   },
+   {
+    "title": "Costa Rican embassy report on bilateral security cooperation",
+    "url": "https://www.rree.go.cr/files/includes/files.php?id=3150&tipo=documentos#page=2"
+   },
+   {
+    "title": "Costa Rican security and justice ministers study Salvadoran prison policy",
+    "url": "https://www.infodefensa.com/texto-diario/mostrar/5892321/costa-rica-envia-funcionarios-estudiar-modelo-seguridad-salvador"
+   },
+   {
+    "title": "Costa Rica extends Chinese financing for Route 32",
+    "url": "https://www.mopt.go.cr/noticias/2024/ministerio-de-obras-publicas-y-transporte-logra-ampliacion-de-credito-para-ruta"
+   },
+   {
+    "title": "OAS history and original members",
+    "url": "https://www.oas.org/ext/es/principal/oea/quienes-somos"
+   },
+   {
+    "title": "OAS Rio Treaty ratifications and entry into force",
+    "url": "https://www.oas.org/juridico/spanish/firmas/b-29.html"
+   },
+   {
+    "title": "Costa Rica's neutrality proclamation transmitted to the UN",
+    "url": "https://digitallibrary.un.org/nanna/record/57701/files/A_C.1_38_10-EN.pdf?registerDownload=1&version=1&withMetadata=0&withWatermark=0#page=1"
+   },
+   {
+    "title": "Costa Rican Foreign Ministry confirms permanent neutrality",
+    "url": "https://www.rree.go.cr/?cat=prensa&cont=593&id=3386&sec=servicios"
+   },
+   {
+    "title": "OECD welcomes Costa Rica as its 38th member",
+    "url": "https://www.oecd.org/en/about/news/press-releases/2021/05/oecd-welcomes-costa-rica-as-its-38th-member.html"
+   },
+   {
+    "title": "Costa Rican trade ministry history of regional integration",
+    "url": "https://www.comex.go.cr/media/6614/informe-anual-estado-cumplimiento-acuerdos-comerciales-2010.pdf#page=68"
+   },
+   {
+    "title": "CELAC history and member states",
+    "url": "https://cancilleria.gov.co/politica-exterior/mecanismos-de-concertacion-e-integracion-regionales/comunidad-de-estados-latinoamericanos-y-caribenos-celac"
+   },
+   {
+    "title": "Pacific Alliance accepts Costa Rica's candidacy",
+    "url": "https://www.subrei.gob.cl/sala-de-prensa/noticias/detalle-noticias/2024/12/13/chile-traspasa-presidencia-pro-tempore-de-alianza-del-pac%C3%ADfico-a-colombia"
+   },
+   {
+    "title": "Pacific Alliance reviews Costa Rica's accession",
+    "url": "https://alianzapacifico.net/coordinadores-nacionales-de-la-alianza-del-pacifico-se-reunen-en-mexico-para-dar-seguimiento-a-agenda-de-trabajo-del-mecanismo/"
+   },
+   {
+    "title": "Costa Rica communicates decision against signing accession protocol",
+    "url": "https://www.nacion.com/economia/esta-es-la-carta-con-la-que-costa-rica-comunico/IQBJLELG7JBZXGAZE3T3CZQLXM/story/"
+   },
+   {
+    "title": "CPTPP ministers acknowledge Costa Rica's decision",
+    "url": "https://www.international.gc.ca/trade-commerce/trade-agreements-accords-commerciaux/agr-acc/cptpp-ptpgp/2026-11-26-cptpp-ptpgp.aspx?lang=eng"
+   },
+   {
+    "title": "NAM summit observer list",
+    "url": "https://nam.go.ug/sites/default/files/2023-12/XIX%20NAM%20Summit%202024%20-%20Protocol%20Administrative%20Logistical%20Guidelines.pdf#page=2"
+   },
+   {
+    "title": "OIF Costa Rica profile",
+    "url": "https://www.francophonie.org/node/1005"
+   },
+   {
+    "title": "OIF membership and observer accession dates",
+    "url": "https://www.francophonie.org/sites/default/files/2019-09/Statut%20et%20adhesion.pdf#page=1"
+   },
+   {
+    "title": "Joint declaration by Shield of the Americas participants",
+    "url": "https://cr.usembassy.gov/es/declaracion-conjunta-relativa-a-la-defensa-de-la-soberania-en-el-hemisferio/"
+   }
+  ]
+ },
+ "congo": {
+  "country": "Republic of the Congo",
+  "checked": "2026-12-28",
+  "system": "Semi-presidential republic",
+  "inPractice": "President Sassou Nguesso and his party dominate government and parliament. Opposition parties face restrictions and limited opportunities to challenge their control.",
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Denis Sassou Nguesso",
+    "since": "1997-10-25"
+   },
+   {
+    "role": "Prime Minister",
+    "name": "Anatole Collinet Makosso",
+    "since": "2021-05-12"
+   }
+  ],
+  "ruling": "Congolese Party of Labour (PCT) and allies",
+  "groups": [
+   {
+    "name": "African Union",
+    "short": "AU",
+    "status": "member",
+    "note": "Founding member of predecessor organisation OAU."
+   },
+   {
+    "name": "Organization of the Petroleum Exporting Countries",
+    "short": "OPEC",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Economic Community of Central African States",
+    "short": "ECCAS",
+    "status": "member",
+    "note": "Regional political, economic and security cooperation."
+   },
+   {
+    "name": "Economic and Monetary Community of Central Africa",
+    "short": "CEMAC",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "International Organisation of La Francophonie",
+    "short": "OIF",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": "Congo-Brazzaville participated in the 1964 summit."
+   }
+  ],
+  "ties": [
+   {
+    "with": "China",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "Debt owed to Chinese creditors equalled 11.1% of GDP in 2024, and Chinese contractors are building major transport infrastructure."
+   },
+   {
+    "with": "Russia",
+    "strength": "some",
+    "treaty": false,
+    "reason": "Congo ratified a bilateral treaty with Russia in 2025 to cooperate on building the Pointe-Noire–Maloukou-Tréchot oil pipeline."
+   },
+   {
+    "with": "France",
+    "strength": "some",
+    "treaty": false,
+    "reason": "France provides senior defence advisers, military training and support for Congo's regional military engineering school."
+   }
+  ],
+  "election": {
+   "date": "2026-03-15",
+   "type": "Presidential election",
+   "result": "Sassou Nguesso won 94.90% of valid votes. Runner-up Mabio Mavoungou-Zinga received 1.40%.",
+   "previous": "Sassou Nguesso won 88.40% in the 2021 presidential election.",
+   "trend": "The incumbent's official share rose 6.50 percentage points amid restricted competition.",
+   "whyNoTrend": null,
+   "observers": "AU observers called voting credible and transparent. The UN recorded nationwide communications restrictions and opposition objections to electoral conditions."
+  },
+  "next": {
+   "date": "2027",
+   "what": "National Assembly and local elections are expected. The electoral authorities have started preparations."
+  },
+  "sources": [
+   {
+    "title": "Constitution of the Republic of the Congo, Article 98",
+    "url": "https://www.sgg.cg/JO/2015/congo-jo-2015-08-sp.pdf#page=10"
+   },
+   {
+    "title": "Republic of the Congo political system overview",
+    "url": "https://international.groupecreditagricole.com/en/international-support/congo/economic-overview"
+   },
+   {
+    "title": "Republic of Congo country assessment and 1997 inauguration",
+    "url": "https://www.ecoi.net/en/file/local/1013388/1329_1200468854_2003-04-congo-country-assessment-april-2003.pdf#page=6"
+   },
+   {
+    "title": "Decree 2021-300 appointing Makosso prime minister",
+    "url": "https://www.sgg.cg/textes-officiels/decrets/2021/congo-decret-2021-300.pdf#page=1"
+   },
+   {
+    "title": "Decree 2026-175 reappointing Makosso",
+    "url": "https://sgg.cg/JO/2026/congo-jo-2026-18.pdf#page=3"
+   },
+   {
+    "title": "Bertelsmann Transformation Index 2026 — Republic of Congo",
+    "url": "https://bti-project.org/en/reports/country-report/COG"
+   },
+   {
+    "title": "UN protocol list of heads of state and government",
+    "url": "https://www.un.org/dgacm/sites/www.un.org.dgacm/files/Documents_Protocol/hspmfmlist.pdf#page=10"
+   },
+   {
+    "title": "Constitutional Court's final presidential election results",
+    "url": "https://sgg.cg/JO/2026/congo-jo-2026-5-4.pdf#page=8"
+   },
+   {
+    "title": "Constitutional Court's final 2021 presidential results",
+    "url": "https://www.sgg.cg/JO/2021/congo-jo-2021-01-sp.pdf#page=9"
+   },
+   {
+    "title": "African Union preliminary election observation statement",
+    "url": "https://w.peaceau.org/uploads/fr-version-prelim-signed.pdf#page=2"
+   },
+   {
+    "title": "UN Secretary-General's report on Central Africa",
+    "url": "https://unoca.unmissions.org/sites/default/files/2026-06/sg_report_on_unoca_s_2026.445_e.pdf.pdf#page=3"
+   },
+   {
+    "title": "Reuters reports tightly controlled election and provisional results",
+    "url": "https://www.marketscreener.com/news/congo-republic-president-sassou-nguesso-wins-re-election-state-tv-reports-ce7e5ed8d888f121"
+   },
+   {
+    "title": "UN Central Africa report and electoral calendar",
+    "url": "https://digitallibrary.un.org/record/4135705/files/S_2026_944-EN.pdf#page=3"
+   },
+   {
+    "title": "IMF Republic of Congo debt sustainability assessment",
+    "url": "https://www.imf.org/-/media/files/publications/cr/2026/english/1cogea2026001-source-pdf.pdf#page=49"
+   },
+   {
+    "title": "Chinese contractor begins Corridor 13 construction",
+    "url": "https://fr.enghunan.gov.cn/hnfrance/HunanNews/202603/t20260301_33923116.html"
+   },
+   {
+    "title": "Decree ratifying the Congo-Russia pipeline agreement",
+    "url": "https://www.sgg.cg/textes-officiels/decrets/2025/congo-decret-2025-159.pdf#page=1"
+   },
+   {
+    "title": "France-Congo bilateral defence cooperation",
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/congo/relations-bilaterales"
+   },
+   {
+    "title": "African Union member states and joining dates",
+    "url": "https://www.au.int/en/member_states/countryprofiles2"
+   },
+   {
+    "title": "OPEC statement on African membership and Congo's accession",
+    "url": "https://www.opec.org/speech-detail/10-16-december-2021.html"
+   },
+   {
+    "title": "ECCAS institutional history and member states",
+    "url": "https://www.ceeac-eccas.org/wp-content/uploads/2025/05/avis-de-manifestation-d-interet-signe.pdf#page=1"
+   },
+   {
+    "title": "CEMAC official history and member countries",
+    "url": "https://cemac.int/"
+   },
+   {
+    "title": "OIF membership status and accession dates",
+    "url": "https://www.francophonie.org/sites/default/files/2019-09/Statut%20et%20adhesion.pdf#page=1"
+   },
+   {
+    "title": "Second Non-Aligned Summit declaration and participants",
+    "url": "https://www.cypriots.org/wp-content/uploads/2024/10/Declaration-of-2nd-Summit-of-the-Non-Aligned-Movement-Cairo-1964.pdf#page=2"
+   },
+   {
+    "title": "NAM summit membership list distinguishing both Congos",
+    "url": "https://nam.go.ug/sites/default/files/2023-12/XIX%20NAM%20Summit%202024%20-%20Protocol%20Administrative%20Logistical%20Guidelines.pdf#page=2"
+   }
+  ],
+  "aka": [
+   "republic-of-the-congo",
+   "republic-of-congo",
+   "congo-brazzaville"
   ]
  }
 }
