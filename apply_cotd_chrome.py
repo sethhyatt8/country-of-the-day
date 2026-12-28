@@ -334,7 +334,10 @@ def load_politics():
     """Country slug -> political climate facts. Add a country to politics.json and its page gets the card."""
     if not POLITICS_FILE.exists():
         return {}
-    return json.loads(POLITICS_FILE.read_text(encoding='utf-8'))
+    facts = json.loads(POLITICS_FILE.read_text(encoding='utf-8'))
+    # "aka" lists other page names the same country might get, such as cape-verde for cabo-verde.
+    other_names = {name: entry for entry in facts.values() for name in entry.get('aka', [])}
+    return {**other_names, **facts}
 
 MONTHS = ('January February March April May June July August September October November December').split()
 
