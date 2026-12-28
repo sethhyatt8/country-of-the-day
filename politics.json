@@ -3865,5 +3865,1685 @@
     "url": "https://digitallibrary.un.org/record/169119/files/ST_CS_SER-F_345-EN.pdf#page=100"
    }
   ]
+ },
+ "bolivia": {
+  "country": "Bolivia",
+  "checked": "2026-12-28",
+  "system": "Presidential republic",
+  "inPractice": null,
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Rodrigo Paz Pereira",
+    "since": "2025-11-08"
+   }
+  ],
+  "ruling": "Christian Democratic Party (PDC), with presidential allies",
+  "groups": [
+   {
+    "name": "Organization of American States",
+    "short": "OAS",
+    "status": "member",
+    "note": "Founding signatory."
+   },
+   {
+    "name": "Andean Community",
+    "short": "CAN",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Southern Common Market",
+    "short": "Mercosur",
+    "status": "member",
+    "note": "Up to four years to adopt the bloc's rules."
+   },
+   {
+    "name": "BRICS",
+    "short": "BRICS",
+    "status": "partner",
+    "note": "Partner country without full membership."
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Community of Latin American and Caribbean States",
+    "short": "CELAC",
+    "status": "member",
+    "note": "Founding participant."
+   },
+   {
+    "name": "Union of South American Nations",
+    "short": "UNASUR",
+    "status": "member",
+    "note": "Founding signatory."
+   },
+   {
+    "name": "Bolivarian Alliance for the Peoples of Our America",
+    "short": "ALBA-TCP",
+    "status": "suspended",
+    "note": "Suspension applies to the Paz government."
+   },
+   {
+    "name": "Inter-American Treaty of Reciprocal Assistance",
+    "short": "TIAR",
+    "status": "withdrawn",
+    "note": "Left the regional mutual-defence treaty."
+   }
+  ],
+  "ties": [
+   {
+    "with": "United States",
+    "strength": "some",
+    "treaty": false,
+    "reason": "Bolivia announced renewed drug-intelligence cooperation with the US DEA, including plans for a La Paz office."
+   },
+   {
+    "with": "China",
+    "strength": "some",
+    "treaty": false,
+    "reason": "China was Bolivia's largest bilateral creditor, holding $1.07 billion of its public external debt in March 2026."
+   }
+  ],
+  "election": {
+   "date": "2025-10-19",
+   "type": "Presidential runoff",
+   "result": "Rodrigo Paz (PDC) won 54.96% against Jorge Quiroga (Libre), 45.04%.",
+   "previous": "In 2020, Luis Arce (MAS) won outright with 55.11% in the first round.",
+   "trend": "The governing left-wing MAS lost power, falling from 55.11% to 3.17% in first-round voting.",
+   "whyNoTrend": null,
+   "observers": "EU observers found a competitive campaign and assessed voting positively at the great majority of polling stations visited."
+  },
+  "next": {
+   "date": "2030",
+   "what": "Next regular presidential and legislative elections. Exact polling date unconfirmed."
+  },
+  "sources": [
+   {
+    "title": "CIDOB – World political leaders",
+    "url": "https://www.cidob.org/sites/default/files/2026-12/Dirigentes_15_12_26.pdf#page=4"
+   },
+   {
+    "title": "Bolivian Constitution, Articles 165–168",
+    "url": "https://www.segip.gob.bo/fuent/2025/09/Constitucion_Politica_del_Estado_Boliviano.pdf#page=41"
+   },
+   {
+    "title": "EFE – Paz contests regional elections through a different alliance",
+    "url": "https://efe.com/mundo/2026-03-21/rodrigo-paz-elecciones-bolivia-3/"
+   },
+   {
+    "title": "EFE – Official electoral tribunal runoff results",
+    "url": "https://efe.com/mundo/2025-10-27/resultados-oficiales-bolivia/"
+   },
+   {
+    "title": "EFE – Completed first-round count",
+    "url": "https://efe.com/mundo/2025-08-22/finalizado-computo-elecciones-bolivia-balotaje-paz-quiroga/"
+   },
+   {
+    "title": "Bolivian electoral authority – Official 2020 results",
+    "url": "https://www.oep.org.bo/wp-content/uploads/2020/10/Separata_Resultados_EG_2020.pdf#page=1"
+   },
+   {
+    "title": "EU Election Observation Mission – Bolivia final report",
+    "url": "https://www.eeas.europa.eu/sites/default/files/2025/documents/MOEUE_Bolivia_2025_Informe_Final.pdf#page=43"
+   },
+   {
+    "title": "Save Democracy – Bolivia electoral calendar",
+    "url": "https://savedemocracyal.org/bolivia/"
+   },
+   {
+    "title": "ANF – Bolivia announces DEA intelligence cooperation",
+    "url": "https://www.noticiasfides.com/nacional/seguridad/la-agencia-antidroga-dea-tendra-una-oficina-en-la-paz-pero-no-participara-en-operativos"
+   },
+   {
+    "title": "Central Bank of Bolivia – Public external debt",
+    "url": "https://www.bcb.gob.bo/webdocs/informes_deudaexterna/DEPEX%20mar26%20%281%29.pdf#page=9"
+   },
+   {
+    "title": "Americas Society – OAS founding members",
+    "url": "https://www.as-coa.org/articles/explainer-what-oas"
+   },
+   {
+    "title": "Andean Community – Founding agreement and membership",
+    "url": "https://www.comunidadandina.org/notas-de-prensa/comunidad-andina-conmemora-hoy-su-40-aniversario/"
+   },
+   {
+    "title": "Mercosur – Bolivia's accession entered into force",
+    "url": "https://www.mercosur.int/mercosur-celebra-34-anos-conmemorando-hoy-la-historica-firma-del-tratado-de-asuncion"
+   },
+   {
+    "title": "Brazilian government – BRICS partner countries",
+    "url": "https://www7.serpro.gov.br/menu/noticias/noticias-2025/serpro-fornece-tecnologia-para-os-eventos-do-brics"
+   },
+   {
+    "title": "Bolivian Foreign Ministry – Accession to NAM",
+    "url": "https://bolivianembassy.ca/wp-content/uploads/2017/09/El-apoyo-internacional-a-la-demanda-maritima-Boliviana.pdf#page=76"
+   },
+   {
+    "title": "NAM – Member and observer states",
+    "url": "https://www.nam.go.ug/sites/default/files/2024-01/XIX%20NAM%20Summit%202024%20-%20Protocol%2C%20Administrative%2C%20Logistical%20Guidelines%20%28final%29.pdf#page=3"
+   },
+   {
+    "title": "Argentine Foreign Ministry – CELAC membership and launch",
+    "url": "https://cancilleria.gob.ar/es/politica-exterior/celac-argentina-2022"
+   },
+   {
+    "title": "Bolivian Foreign Ministry – Regional integration",
+    "url": "https://cancilleria.gob.bo/mre/regional/"
+   },
+   {
+    "title": "EFE – ALBA announces suspension of Bolivia's incoming government",
+    "url": "https://efe.com/mundo/2025-10-24/alianza-bolivariana-alba-suspension-bolivia-rodrigo-paz-imperialista/"
+   },
+   {
+    "title": "ALBA-TCP – Country listing",
+    "url": "https://www.albatcp.org/"
+   },
+   {
+    "title": "OAS – Rio Treaty signatures and withdrawals",
+    "url": "https://www.oas.org/juridico/english/sigs/b-29.html"
+   }
+  ]
+ },
+ "bosnia-and-herzegovina": {
+  "country": "Bosnia and Herzegovina",
+  "checked": "2026-12-28",
+  "system": "Decentralised parliamentary republic with collective presidency",
+  "inPractice": "Ethnic power-sharing divides authority. The international High Representative has powers to impose laws and remove officials.",
+  "leaders": [
+   {
+    "role": "Collective Presidency, chaired by Željka Cvijanović",
+    "name": "Željka Cvijanović, Denis Bećirović and Darijana Filipović",
+    "since": "2026-11-16"
+   },
+   {
+    "role": "Chairwoman of the Council of Ministers, caretaker",
+    "name": "Borjana Krišto",
+    "since": "2023-01-25"
+   }
+  ],
+  "ruling": "Krišto's caretaker cabinet; new coalition negotiations unresolved",
+  "groups": [
+   {
+    "name": "European Union",
+    "short": "EU",
+    "status": "candidate",
+    "note": "Accession negotiations remain conditional on reforms."
+   },
+   {
+    "name": "North Atlantic Treaty Organization",
+    "short": "NATO",
+    "status": "partner",
+    "note": "Invited into the Membership Action Plan in 2010."
+   },
+   {
+    "name": "Council of Europe",
+    "short": "CoE",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Organization for Security and Co-operation in Europe",
+    "short": "OSCE",
+    "status": "member",
+    "note": "Officially termed a participating State."
+   },
+   {
+    "name": "Organisation of Islamic Cooperation",
+    "short": "OIC",
+    "status": "observer",
+    "note": null
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "observer",
+    "note": null
+   }
+  ],
+  "ties": [
+   {
+    "with": "Serbia",
+    "strength": "strong",
+    "treaty": true,
+    "reason": "Serbia has a special relations agreement with Republika Srpska, the Serb-run half of Bosnia, signed in 2006."
+   },
+   {
+    "with": "European Union",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "EUFOR maintains an armed peacekeeping force in Bosnia, with its UN mandate renewed for another year in October 2026."
+   },
+   {
+    "with": "Russia",
+    "strength": "some",
+    "treaty": false,
+    "reason": "Russia supplies all imported natural gas, although gas accounts for only 3% of Bosnia's energy supply."
+   }
+  ],
+  "election": {
+   "date": "2026-10-04",
+   "type": "General elections, including Presidency and House of Representatives",
+   "result": "SDA won 9 of 42 seats, SNSD 6 and SDP 5. Cvijanović, Bećirović and Filipović won the three presidency seats.",
+   "previous": "In 2022, SDA won 9 seats, SNSD 6 and SDP 5. Željko Komšić held the Croat presidency seat.",
+   "trend": "The three largest parties kept their seat totals. Turnout fell from 51.5% to 41.5%. Filipović replaced Komšić.",
+   "whyNoTrend": null,
+   "observers": "OSCE observers found genuine competition, continuing ethnic and residence-based voting restrictions, and election administration problems."
+  },
+  "next": {
+   "date": "2027-07",
+   "what": "Scheduled rotation of the Presidency chair after Cvijanović's eight-month term."
+  },
+  "sources": [
+   {
+    "title": "Agreement on special parallel relations, Government of Serbia",
+    "url": "https://www.srbija.gov.rs/vest/en/26992/serbia-republika-srpska-sign-agreement-on-establishing-special-parallel-relations.php"
+   },
+   {
+    "title": "CIDOB – Current heads of state and government",
+    "url": "https://www.cidob.org/sites/default/files/2026-12/Dirigentes_15_12_26.pdf#page=4"
+   },
+   {
+    "title": "Anadolu – New three-member Presidency takes office",
+    "url": "https://www.aa.com.tr/en/europe/bosnias-new-three-member-presidency-takes-office-cvijanovic-assumes-rotating-chairmanship/4127057"
+   },
+   {
+    "title": "HRT – Government formation deadline passes without agreement",
+    "url": "https://vijesti.hrt.hr/svijet/bih-jos-bez-dogovora-o-novoj-vlasti-istekao-rok-za-imenovanje-mandatara-13065692"
+   },
+   {
+    "title": "UK House of Commons Library – Dayton agreement and political system",
+    "url": "https://researchbriefings.files.parliament.uk/documents/CBP-10434/CBP-10434.pdf"
+   },
+   {
+    "title": "Council of Ministers – Cabinet appointments",
+    "url": "https://www.vijeceministara.gov.ba/pdf_doc/sazivi%20bos%2021-8-2023.pdf#page=14"
+   },
+   {
+    "title": "Central Election Commission – Confirmed general election results",
+    "url": "https://www.izbori.ba/?CategoryID=183&Id=6246&Lang=6"
+   },
+   {
+    "title": "International IDEA – General election results and turnout",
+    "url": "https://www.idea.int/democracytracker/report/bosnia-and-herzegovina/october-2026"
+   },
+   {
+    "title": "Parliamentary Assembly – 2022 seat distribution",
+    "url": "https://www.parlament.ba/Publication/Read/20677?pageId=0&title=bilten-psbih---broj-04-%2F-2022#page=4"
+   },
+   {
+    "title": "OSCE/ODIHR – International observers' preliminary assessment",
+    "url": "https://odihr.osce.org/odihr/668244"
+   },
+   {
+    "title": "EUFOR – Operation Althea factsheet",
+    "url": "https://www.euforbih.org/images/pdfs/missionFactsheet.pdf#page=1"
+   },
+   {
+    "title": "N1 – UN Security Council renews EUFOR mandate",
+    "url": "https://n1info.ba/english/news/un-security-council-unanimously-extends-eufor-althea-mission-mandate-in-bih/"
+   },
+   {
+    "title": "European Commission – Bosnia and Herzegovina Report",
+    "url": "https://www.ecoi.net/en/file/local/2147482/bosnia-and-herzegovina-report-2026.pdf#page=91"
+   },
+   {
+    "title": "Council of the EU – Bosnia and Herzegovina accession",
+    "url": "https://www.consilium.europa.eu/en/policies/bosnia-herzegovina/"
+   },
+   {
+    "title": "NATO – Relations with Bosnia and Herzegovina",
+    "url": "https://www.nato.int/en/what-we-do/partnerships-and-cooperation/relations-with-bosnia-and-herzegovina"
+   },
+   {
+    "title": "Council of Europe – Bosnia and Herzegovina",
+    "url": "https://www.coe.int/en/web/portal/bosnia-and-herzegovina"
+   },
+   {
+    "title": "OSCE – Bosnia and Herzegovina",
+    "url": "https://www.osce.org/country/bosnia-and-herzegovina"
+   },
+   {
+    "title": "OIC – Observer states",
+    "url": "https://www.oic-oci.org/en/page/27"
+   },
+   {
+    "title": "NAM – Member and observer states",
+    "url": "https://www.nam.go.ug/sites/default/files/2024-01/XIX%20NAM%20Summit%202024%20-%20Protocol%2C%20Administrative%2C%20Logistical%20Guidelines%20%28final%29.pdf#page=3"
+   }
+  ]
+ },
+ "botswana": {
+  "country": "Botswana",
+  "checked": "2026-12-28",
+  "system": "Parliamentary republic with executive presidency",
+  "inPractice": "The presidential candidate backed by a majority of elected constituency representatives becomes president.",
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Duma Gideon Boko",
+    "since": "2024-11-01"
+   }
+  ],
+  "ruling": "Umbrella for Democratic Change (UDC) coalition",
+  "groups": [
+   {
+    "name": "African Union",
+    "short": "AU",
+    "status": "member",
+    "note": "Joined predecessor Organisation of African Unity."
+   },
+   {
+    "name": "Southern African Development Community",
+    "short": "SADC",
+    "status": "member",
+    "note": "Also founded predecessor SADCC in 1980."
+   },
+   {
+    "name": "Southern African Customs Union",
+    "short": "SACU",
+    "status": "member",
+    "note": "Membership under the post-independence agreement."
+   },
+   {
+    "name": "Commonwealth of Nations",
+    "short": "Commonwealth",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": null
+   }
+  ],
+  "ties": [
+   {
+    "with": "South Africa",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "South Africa supplied 57.9% of Botswana's merchandise imports in September 2026, creating substantial economic dependence."
+   },
+   {
+    "with": "United States",
+    "strength": "some",
+    "treaty": false,
+    "reason": "Botswana and US forces conduct recurring military training, including Exercise Southern Accord in August 2026."
+   }
+  ],
+  "election": {
+   "date": "2024-10-30",
+   "type": "National Assembly general election",
+   "result": "UDC won 36 of 61 elected seats, BCP 15, BPF 5, governing BDP 4 and an independent 1.",
+   "previous": "In 2019, the Botswana Democratic Party (BDP) won 38 of 57 elected seats and UDC won 15.",
+   "trend": "First governing-party change since independence. UDC rose from 15 to 36 seats; BDP fell from 38 to 4.",
+   "whyNoTrend": null,
+   "observers": "Commonwealth observers found transparent polling but recommended improvements to electoral management, fairness and consistency."
+  },
+  "next": {
+   "date": "2029",
+   "what": "Next regular general election. Polling day unconfirmed."
+  },
+  "sources": [
+   {
+    "title": "CIDOB – Botswana's executive presidency",
+    "url": "https://www.cidob.org/sites/default/files/2026-12/Dirigentes_15_12_26.pdf#page=4"
+   },
+   {
+    "title": "SADC – Election procedure and presidential swearing-in",
+    "url": "https://www.sadc.int/sites/default/files/2026-12/SEOM%20Report%20-%202024%20-%20Botswana.pdf"
+   },
+   {
+    "title": "Mmegi – Membership of Botswana's governing coalition",
+    "url": "https://www.mmegi.bw/ampArticle/124751"
+   },
+   {
+    "title": "SADC – Official 2024 election results",
+    "url": "https://www.sadc.int/sites/default/files/2026-12/SEOM%20Report%20-%202024%20-%20Botswana.pdf#page=20"
+   },
+   {
+    "title": "Independent Electoral Commission – 2019 general elections report",
+    "url": "https://www.iec.gov.bw/images/Botswana_2019_General_Elections_REPORT%281%29.pdf#page=31"
+   },
+   {
+    "title": "International IDEA – Botswana's first change of governing party",
+    "url": "https://www.idea.int/democracytracker/report/botswana/october-2024?pid=7660"
+   },
+   {
+    "title": "Commonwealth – Final election observation assessment",
+    "url": "https://thecommonwealth.org/news/experts-encouraged-botswanas-handling-2024-elections"
+   },
+   {
+    "title": "Mmegi – Political preparations for the 2029 general election",
+    "url": "https://www.mmegi.bw/news/bcp-builds-momentum-ahead-of-2029-polls/news"
+   },
+   {
+    "title": "Statistics Botswana – International merchandise trade",
+    "url": "https://www.statsbots.org.bw/sites/default/files/International%20Merchandise%20Trade%20Statistics%20Monthly%20Digest-September%202026.pdf#page=23"
+   },
+   {
+    "title": "US Army – Southern Accord 2026",
+    "url": "https://www.army.mil/article/294537/north_carolina_guard_botswana_kick_off_southern_accord_2026"
+   },
+   {
+    "title": "African Union – Republic of Botswana",
+    "url": "https://amo.au.int/en/member-states/botswana"
+   },
+   {
+    "title": "SADC – Botswana country profile",
+    "url": "https://www.sadc.int/member-states/botswana"
+   },
+   {
+    "title": "SADC – Founding declaration and treaty",
+    "url": "https://www.sadc.int/document/declaration-treaty-sadc-1992"
+   },
+   {
+    "title": "South African government – SACU history",
+    "url": "https://www.thedtic.gov.za/sectors-and-services-2/1-4-2-trade-and-export/market-access/african-regional-integration/"
+   },
+   {
+    "title": "Commonwealth – Botswana joins",
+    "url": "https://thecommonwealth.org/history"
+   },
+   {
+    "title": "NAM – Member states",
+    "url": "https://www.nam.go.ug/sites/default/files/2024-01/XIX%20NAM%20Summit%202024%20-%20Protocol%2C%20Administrative%2C%20Logistical%20Guidelines%20%28final%29.pdf#page=3"
+   },
+   {
+    "title": "Jiwaji University – NAM accession chronology",
+    "url": "https://jiwaji.mygov.co.in/pdf/ecourse/political_science/M.A.POL.SC._IV_SEM_404_NON_ALIGNED_MOVEMENT-converted.pdf#page=12"
+   }
+  ]
+ },
+ "brazil": {
+  "country": "Brazil",
+  "checked": "2026-12-28",
+  "system": "Federal presidential republic",
+  "inPractice": null,
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Luiz Inácio Lula da Silva",
+    "since": "2023-01-01"
+   }
+  ],
+  "ruling": "Workers' Party (PT) and coalition partners",
+  "groups": [
+   {
+    "name": "Organization of American States",
+    "short": "OAS",
+    "status": "member",
+    "note": "Founding signatory."
+   },
+   {
+    "name": "Inter-American Treaty of Reciprocal Assistance",
+    "short": "TIAR",
+    "status": "member",
+    "note": "Regional mutual-defence treaty."
+   },
+   {
+    "name": "Southern Common Market",
+    "short": "Mercosur",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "BRICS",
+    "short": "BRICS",
+    "status": "member",
+    "note": "Founding member of the original BRIC grouping."
+   },
+   {
+    "name": "Group of Twenty",
+    "short": "G20",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Organisation for Economic Co-operation and Development",
+    "short": "OECD",
+    "status": "candidate",
+    "note": "Key Partner since 2007."
+   },
+   {
+    "name": "Community of Latin American and Caribbean States",
+    "short": "CELAC",
+    "status": "member",
+    "note": "Returned after suspending participation."
+   },
+   {
+    "name": "Union of South American Nations",
+    "short": "UNASUR",
+    "status": "member",
+    "note": "Rejoined the founding treaty."
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "observer",
+    "note": null
+   }
+  ],
+  "ties": [
+   {
+    "with": "United States",
+    "strength": "some",
+    "treaty": false,
+    "reason": "Washington designated Brazil a Major Non-NATO Ally in 2019, supporting military research, equipment cooperation and information sharing."
+   },
+   {
+    "with": "China",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "China bought $55.3 billion of Brazilian agricultural exports in 2025, accounting for 32.7% of the total."
+   },
+   {
+    "with": "France",
+    "strength": "some",
+    "treaty": false,
+    "reason": "France transfers submarine-building technology through Brazil's PROSUB naval programme, established under their 2008 strategic partnership."
+   }
+  ],
+  "election": {
+   "date": "2026-10-25",
+   "type": "Presidential runoff",
+   "result": "Lula (PT) won re-election with 51.79%, defeating Flávio Bolsonaro (PL) with 48.21%.",
+   "previous": "In the 2022 runoff, Lula defeated Jair Bolsonaro by 50.90% to 49.10%.",
+   "trend": "The centre-left incumbent strengthened slightly. Lula's winning margin increased from 1.80 to 3.58 percentage points.",
+   "whyNoTrend": null,
+   "observers": "International missions praised electoral administration, transparent procedures and the reliability of electronic voting, according to the electoral court. Flávio Bolsonaro refused to accept the result and said he would seek to annul it."
+  },
+  "next": {
+   "date": "2027-01-05",
+   "what": "Lula and Vice-President Geraldo Alckmin begin their new four-year term."
+  },
+  "sources": [
+   {
+    "title": "Lula holds off far right with victory in Brazil, Al Jazeera",
+    "url": "https://aljazeera.com/news/2026/10/26/lula-holds-off-far-right-with-victory-in-brazil-presidential-election"
+   },
+   {
+    "title": "Brazilian government – Presidents and terms of office",
+    "url": "https://www.gov.br/cti/pt-br/trajetoria-historica/presidentes-da-republica-desde-a-criacao-do-cti"
+   },
+   {
+    "title": "CIDOB – Brazilian presidency",
+    "url": "https://www.cidob.org/sites/default/files/2026-12/Dirigentes_15_12_26.pdf#page=4"
+   },
+   {
+    "title": "Superior Electoral Court – Certification of Lula and Alckmin",
+    "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Dezembro/tse-diploma-presidente-e-vice-presidente-da-republica-eleitos"
+   },
+   {
+    "title": "Superior Electoral Court – 2026 presidential runoff results",
+    "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/presidente-do-tse-anuncia-reeleicao-de-lula-e-faz-balanco-do-2o-turno-das-eleicoes-2026"
+   },
+   {
+    "title": "Superior Electoral Court – Certified 2022 results",
+    "url": "https://www.tse.jus.br/comunicacao/noticias/2022/Dezembro/tse-proclama-eleitos-presidente-e-vice-presidente-da-republica-luiz-inacio-lula-da-silva-e-geraldo-alckmin"
+   },
+   {
+    "title": "Superior Electoral Court – International observation reports",
+    "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/missoes-internacionais-destacam-organizacao-e-transparencia-das-eleicoes-2026"
+   },
+   {
+    "title": "US State Department – Defence relations with Brazil",
+    "url": "https://2021-2025.state.gov/u-s-relations-with-brazil/"
+   },
+   {
+    "title": "Brazilian government – Agricultural export destinations",
+    "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/01/exportacoes-do-agronegocio-brasileiro-atingem-recorde-de-us-169-bilhoes-em-2025"
+   },
+   {
+    "title": "Brazilian Navy – French cooperation in PROSUB",
+    "url": "https://www.marinha.mil.br/prosub/perguntas-frequentes"
+   },
+   {
+    "title": "Americas Society – OAS founding members",
+    "url": "https://www.as-coa.org/articles/explainer-what-oas"
+   },
+   {
+    "title": "OAS – Rio Treaty ratification and entry into force",
+    "url": "https://www.oas.org/juridico/english/sigs/b-29.html"
+   },
+   {
+    "title": "Mercosur – Treaty of Asunción anniversary",
+    "url": "https://www.mercosur.int/mercosur-celebra-34-anos-conmemorando-hoy-la-historica-firma-del-tratado-de-asuncion"
+   },
+   {
+    "title": "Brazilian Institute for Applied Economic Research – BRICS origins",
+    "url": "https://www.ipea.gov.br/forumbrics/en/learn-about-brics.html"
+   },
+   {
+    "title": "Brazilian government – BRICS membership",
+    "url": "https://www7.serpro.gov.br/menu/noticias/noticias-2025/serpro-fornece-tecnologia-para-os-eventos-do-brics"
+   },
+   {
+    "title": "Brazilian Securities Commission – G20 history and members",
+    "url": "https://conteudo.cvm.gov.br/menu/internacional/organizacoes/g_20.html"
+   },
+   {
+    "title": "OECD – Brazil's accession status",
+    "url": "https://www.oecd.org/en/countries/brazil.html"
+   },
+   {
+    "title": "Brazilian government – Return to CELAC",
+    "url": "https://www.gov.br/secom/pt-br/assuntos/campanhas/obrasilvoltou/respeito-e-dialogo/brasil-retorna-a-comunidade-dos-estados-latino-americanos-e-caribenhos"
+   },
+   {
+    "title": "Brazilian presidential decree 11475 – UNASUR re-entry",
+    "url": "https://planalto.gov.br/ccivil_03/_ato2023-2026/2023/decreto/d11475.htm"
+   },
+   {
+    "title": "NAM – Member and observer states",
+    "url": "https://www.nam.go.ug/sites/default/files/2024-01/XIX%20NAM%20Summit%202024%20-%20Protocol%2C%20Administrative%2C%20Logistical%20Guidelines%20%28final%29.pdf#page=3"
+   },
+   {
+    "title": "OPEC – Brazil approves joining the Charter of Cooperation",
+    "url": "https://www.opec.org/pr-detail/516-18-february-2025.html"
+   },
+   {
+    "title": "Brazilian energy council – Resolution 5 distinguishing the charter from OPEC+",
+    "url": "https://www.gov.br/mme/pt-br/assuntos/conselhos-e-comites/cnpe/resolucoes-do-cnpe/2025/Resoluo5CNPEpublicada.pdf#page=1"
+   }
+  ]
+ },
+ "brunei": {
+  "country": "Brunei",
+  "checked": "2026-12-28",
+  "system": "Hereditary absolute monarchy",
+  "inPractice": "The Sultan exercises executive power, appoints the legislature and governs under a repeatedly renewed state of emergency.",
+  "leaders": [
+   {
+    "role": "Sultan and Yang Di-Pertuan",
+    "name": "Hassanal Bolkiah",
+    "since": "1967-10-05"
+   }
+  ],
+  "ruling": "Sultan and appointed cabinet, without a ruling party",
+  "groups": [
+   {
+    "name": "Association of Southeast Asian Nations",
+    "short": "ASEAN",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Commonwealth of Nations",
+    "short": "Commonwealth",
+    "status": "member",
+    "note": "Official sources disagree on the joining day."
+   },
+   {
+    "name": "Organisation of Islamic Cooperation",
+    "short": "OIC",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Asia-Pacific Economic Cooperation",
+    "short": "APEC",
+    "status": "member",
+    "note": "Founding participant."
+   },
+   {
+    "name": "Comprehensive and Progressive Agreement for Trans-Pacific Partnership",
+    "short": "CPTPP",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "OPEC and non-OPEC Declaration of Cooperation",
+    "short": "OPEC+",
+    "status": "partner",
+    "note": "Participating producer outside OPEC itself."
+   }
+  ],
+  "ties": [
+   {
+    "with": "United Kingdom",
+    "strength": "strong",
+    "treaty": true,
+    "reason": "A bilateral garrison treaty supports a permanent British military base in Brunei, with the arrangements renewed in December 2024."
+   },
+   {
+    "with": "Singapore",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "The two armies conduct longstanding joint infantry and engineering exercises, including their renewed training programme in September 2026."
+   },
+   {
+    "with": "China",
+    "strength": "some",
+    "treaty": false,
+    "reason": "Chinese company Zhejiang Hengyi and Brunei's government jointly own a major refinery and petrochemical complex, with further expansion announced in 2026."
+   }
+  ],
+  "election": {
+   "date": null,
+   "type": "No meaningful national election",
+   "result": "The Sultan appoints the Legislative Council. Brunei has held no direct legislative election since 1962.",
+   "previous": null,
+   "trend": null,
+   "whyNoTrend": "Citizens cannot elect the national government or legislature.",
+   "observers": "Freedom House gives Brunei zero out of four for both national executive and legislative election rights."
+  },
+  "next": {
+   "date": "2028-05",
+   "what": "Current emergency proclamation reaches its constitutional two-year limit unless replaced or revoked earlier. No national election scheduled."
+  },
+  "sources": [
+   {
+    "title": "Brunei Prime Minister's Office – Sultan's official biography",
+    "url": "https://www.pmo.gov.bn/prime-minister/"
+   },
+   {
+    "title": "CIDOB – Brunei's head of state and government",
+    "url": "https://www.cidob.org/sites/default/files/2026-12/Dirigentes_15_12_26.pdf#page=4"
+   },
+   {
+    "title": "Constitution of Brunei Darussalam",
+    "url": "https://www.agc.gov.bn/wp-content/uploads/2026/07/CONST.-I-2022-ED-CONSTITUTION-OF-BRUNEI-DARUSSALAM.pdf"
+   },
+   {
+    "title": "Government Gazette – Proclamation of Emergency",
+    "url": "https://www.agc.gov.bn/wp-content/uploads/2026/11/S-16-2026-PROCLAMATION-OF-EMERGENCY.pdf#page=2"
+   },
+   {
+    "title": "Freedom House – Brunei political system",
+    "url": "https://freedomhouse.org/country/brunei/freedom-world/2026"
+   },
+   {
+    "title": "Freedom House – Legislative appointments and last direct election",
+    "url": "https://freedomhouse.org/country/brunei/freedom-world/2023"
+   },
+   {
+    "title": "Brunei Constitution – Article 83, two-year limit",
+    "url": "https://www.agc.gov.bn/wp-content/uploads/2026/07/CONST.-I-2022-ED-CONSTITUTION-OF-BRUNEI-DARUSSALAM.pdf#page=53"
+   },
+   {
+    "title": "UK Treaty Series – Arrangements for British forces in Brunei",
+    "url": "https://treaties.fcdo.gov.uk/data/Library2/pdf/1984-TS0031.pdf#page=2"
+   },
+   {
+    "title": "UK government – Renewal of Brunei Garrison Agreement",
+    "url": "https://www.gov.uk/government/news/pm-meeting-with-his-majesty-the-sultan-of-brunei-19-december-2024"
+   },
+   {
+    "title": "Royal Brunei Land Force – Joint exercises with Singapore",
+    "url": "https://land.mindef.gov.bn/rblf-and-singapore-army-commence-exercises-maju-bersama-29-2026-and-rintis-bersama-26-2026/"
+   },
+   {
+    "title": "China–Brunei Joint Steering Committee – Refinery investment",
+    "url": "https://www.mfa.gov.cn/eng/zy/gb/202405/t20240531_11367403.html"
+   },
+   {
+    "title": "Brunei Finance Ministry – Hengyi investment and expansion",
+    "url": "https://www.mof.gov.bn/2026/02/12/pr_12022026_hengyi/"
+   },
+   {
+    "title": "Brunei Information Department – International memberships",
+    "url": "https://www.information.gov.bn/Publication%20listsPDF/Annual_Report_BruneiDarussalam_2005-2009%28Part_One%29.pdf#page=80"
+   },
+   {
+    "title": "Commonwealth – Brunei joins",
+    "url": "https://thecommonwealth.org/history"
+   },
+   {
+    "title": "OIC – Member states",
+    "url": "https://www.oic-oci.org/en/members"
+   },
+   {
+    "title": "NAM – Member states",
+    "url": "https://www.nam.go.ug/sites/default/files/2024-01/XIX%20NAM%20Summit%202024%20-%20Protocol%2C%20Administrative%2C%20Logistical%20Guidelines%20%28final%29.pdf#page=3"
+   },
+   {
+    "title": "CPTPP Commission – Brunei's entry into force",
+    "url": "https://www.canada.ca/en/global-affairs/news/2023/07/comprehensive-and-progressive-agreement-for-trans-pacific-partnership-cptpp---joint-ministerial-statement-on-the-occasion-of-the-seventh-commission.html"
+   },
+   {
+    "title": "OPEC – Founding participants in the Declaration of Cooperation",
+    "url": "https://www.opec.org/pr-detail/66-10-dec-2022.html"
+   }
+  ]
+ },
+ "bulgaria": {
+  "country": "Bulgaria",
+  "checked": "2026-12-28",
+  "system": "Parliamentary republic",
+  "inPractice": null,
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Iliana Iotova",
+    "since": "2026-01-23"
+   },
+   {
+    "role": "Prime Minister",
+    "name": "Rumen Radev",
+    "since": "2026-05-08"
+   }
+  ],
+  "ruling": "Progressive Bulgaria coalition, with an absolute parliamentary majority",
+  "groups": [
+   {
+    "name": "European Union",
+    "short": "EU",
+    "status": "member",
+    "note": "Also in the euro area since 1 January 2026."
+   },
+   {
+    "name": "North Atlantic Treaty Organization",
+    "short": "NATO",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Council of Europe",
+    "short": "CoE",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Organization for Security and Co-operation in Europe",
+    "short": "OSCE",
+    "status": "member",
+    "note": "Founding participating state through the predecessor CSCE."
+   },
+   {
+    "name": "Organisation for Economic Co-operation and Development",
+    "short": "OECD",
+    "status": "candidate",
+    "note": "Accession negotiations underway."
+   },
+   {
+    "name": "Organization of the Black Sea Economic Cooperation",
+    "short": "BSEC",
+    "status": "member",
+    "note": "Founding participant. Charter entered into force in 1999."
+   },
+   {
+    "name": "International Organisation of La Francophonie",
+    "short": "OIF",
+    "status": "member",
+    "note": null
+   }
+  ],
+  "ties": [
+   {
+    "with": "United States",
+    "strength": "strong",
+    "treaty": true,
+    "reason": "A bilateral defence cooperation treaty supports US military deployments and training at Bulgaria's Novo Selo facility."
+   },
+   {
+    "with": "Russia",
+    "strength": "some",
+    "treaty": false,
+    "reason": "The governing party is seen as friendlier to Russia than its rivals, and President Iotova opposes military aid to Ukraine. Neither questions EU or NATO membership."
+   },
+   {
+    "with": "Turkey",
+    "strength": "some",
+    "treaty": false,
+    "reason": "Bulgaria uses Turkish gas infrastructure. The two governments negotiated revised gas transport arrangements in 2026."
+   }
+  ],
+  "election": {
+   "date": "2026-11-01",
+   "type": "Presidential runoff",
+   "result": "Incumbent Iliana Iotova won 57.57%, defeating Andrey Gurov on 39.48%. Neither candidate received 2.95% of ballots.",
+   "previous": "In 2021, Rumen Radev and running mate Iotova won the runoff with 66.72%.",
+   "trend": "Presidential continuity, but the winning ticket's share fell 9.15 percentage points. In April, Radev's party won 131 of 240 seats in parliament.",
+   "whyNoTrend": null,
+   "observers": null
+  },
+  "next": {
+   "date": "2027-01-22",
+   "what": "Iotova begins her elected five-year presidential term."
+  },
+  "sources": [
+   {
+    "title": "Iotova wins Bulgaria's presidency, EUalive",
+    "url": "https://eualive.net/bulgarias-iotova-wins-presidency-as-russia-friendly-camp-strengthens-grip-on-power/"
+   },
+   {
+    "title": "Results confirm Radev majority with 131 MPs, Novinite",
+    "url": "https://www.novinite.com/view_news.php?id=238122"
+   },
+   {
+    "title": "European Union – Bulgaria country profile",
+    "url": "https://european-union.europa.eu/principles-countries-history/eu-countries/bulgaria_en"
+   },
+   {
+    "title": "Council of Ministers – Rumen Radev and presidential succession",
+    "url": "https://gov.bg/en/Cabinet/Prime-Minister/Rumen-Radev"
+   },
+   {
+    "title": "Central Election Commission – 2026 national runoff results",
+    "url": "https://results.cik.bg/pvr202610/tur2/rezultati/"
+   },
+   {
+    "title": "Central Election Commission – 2021 national runoff results",
+    "url": "https://results.cik.bg/pvrns2021/tur2/rezultati/"
+   },
+   {
+    "title": "Bulgarian National Radio – Election result and new presidential term",
+    "url": "https://bnrnews.bg/en/post/562833/kiril-valchev-resigns-as-director-general-of-bta"
+   },
+   {
+    "title": "OSCE/ODIHR – Presidential election assessment mission",
+    "url": "https://odihr.osce.org/node/668865"
+   },
+   {
+    "title": "US State Department – Bulgaria defence cooperation agreement",
+    "url": "https://2021-2025.state.gov/06-612"
+   },
+   {
+    "title": "US Army – Training deployment in Bulgaria",
+    "url": "https://www.army.mil/article/290888/1st_infantry_division_concludes_nine_month_training_cycle_in_bulgaria"
+   },
+   {
+    "title": "Bulgarian government – Radev and Erdoğan discuss connectivity and gas",
+    "url": "https://www.gov.bg/en/Press-center/News/Prime-Minister-Rumen-Radev-and-T%C3%BCrkiye%E2%80%99s-President-Recep-Tayyip-Erdo%C4%9Fan-highlight-connectivity-as-key-priority-in-bilateral-relations"
+   },
+   {
+    "title": "NATO – Seven new members join",
+    "url": "https://www.nato.int/en/news-and-events/articles/news/2004/03/29/seven-new-members-join-nato"
+   },
+   {
+    "title": "Council of Europe – Bulgaria",
+    "url": "https://www.coe.int/en/web/portal/bulgaria"
+   },
+   {
+    "title": "OSCE – Bulgaria",
+    "url": "https://www.osce.org/country/bulgaria"
+   },
+   {
+    "title": "OECD – Bulgaria accession process",
+    "url": "https://www.oecd.org/en/countries/bulgaria.html"
+   },
+   {
+    "title": "BSEC Charter",
+    "url": "https://www.bsec-organization.org/UploadedDocuments/StatutoryDocumentsAgreements/CHARTERFourthEdition.pdf"
+   },
+   {
+    "title": "OIF – Bulgaria",
+    "url": "https://www.francophonie.org/node/938"
+   }
+  ]
+ },
+ "burkina-faso": {
+  "country": "Burkina Faso",
+  "checked": "2026-12-28",
+  "system": "Republic under a military transition charter",
+  "inPractice": "Military leaders control government under the Revolution Charter. Political parties were dissolved in January 2026.",
+  "leaders": [
+   {
+    "role": "President of Faso",
+    "name": "Ibrahim Traoré",
+    "since": "2022-10-21"
+   },
+   {
+    "role": "Prime Minister",
+    "name": "Rimtalba Jean Emmanuel Ouédraogo",
+    "since": "2024-12-07"
+   }
+  ],
+  "ruling": "Military leadership under Traoré, without a ruling political party",
+  "groups": [
+   {
+    "name": "African Union",
+    "short": "AU",
+    "status": "suspended",
+    "note": "Participation suspended following the military takeover."
+   },
+   {
+    "name": "Alliance of Sahel States",
+    "short": "AES",
+    "status": "member",
+    "note": "Defence alliance with Mali and Niger, confederation since 6 July 2024."
+   },
+   {
+    "name": "Economic Community of West African States",
+    "short": "ECOWAS",
+    "status": "left",
+    "note": "Withdrew alongside Mali and Niger."
+   },
+   {
+    "name": "West African Economic and Monetary Union",
+    "short": "WAEMU",
+    "status": "member",
+    "note": "Retains membership despite leaving ECOWAS."
+   },
+   {
+    "name": "Organisation of Islamic Cooperation",
+    "short": "OIC",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "International Organisation of La Francophonie",
+    "short": "OIF",
+    "status": "withdrawn",
+    "note": "Withdrawal announced jointly with Mali and Niger."
+   },
+   {
+    "name": "International Criminal Court",
+    "short": "ICC",
+    "status": "member",
+    "note": "Rome Statute withdrawal takes effect on 24 June 2027."
+   }
+  ],
+  "ties": [
+   {
+    "with": "Russia",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "Russia supplies military equipment and instructors to train Burkina Faso's armed forces and security personnel."
+   }
+  ],
+  "election": {
+   "date": "2020-11-22",
+   "type": "Presidential and parliamentary elections",
+   "result": "Roch Marc Christian Kaboré won 57.74%. His People's Movement for Progress secured 56 of 127 parliamentary seats.",
+   "previous": "In 2015, Kaboré won 53.46% and his party secured 55 of 127 seats.",
+   "trend": "The incumbent gained 4.28 percentage points and one seat. Subsequent military coups overturned civilian government.",
+   "whyNoTrend": null,
+   "observers": "African Union observers judged the elections satisfactory despite serious security, humanitarian and public health problems."
+  },
+  "next": {
+   "date": "2027-06-24",
+   "what": "Withdrawal from the ICC takes effect. The military transition is scheduled to end in July 2029, without a confirmed election date."
+  },
+  "sources": [
+   {
+    "title": "Burkina Faso government – Presidential biography",
+    "url": "https://gouvernement.gov.bf/executif/president/"
+   },
+   {
+    "title": "Prime Minister's Office – Ouédraogo biography",
+    "url": "https://primature.gov.bf/le-camarade-rimtalba-jean-emmanuel-ouedraogo/"
+   },
+   {
+    "title": "IPU – Revolution Charter and People's Legislative Assembly",
+    "url": "https://data.ipu.org/fr/parliament/BF/BF-LC05/election/BF-LC01-E20260327/"
+   },
+   {
+    "title": "Reuters – Military government dissolves political parties",
+    "url": "https://www.internazionale.it/ultime-notizie-reuters/2026/01/29/burkina-faso-military-government-dissolves-political-parties"
+   },
+   {
+    "title": "African Union – Final election observation report",
+    "url": "https://www.au.int/sites/default/files/documents/40255-doc-rapport_de_la_mission_dobservation_electorale_de_lunion_africaine_pour_les_elections_generales_du_22_novembre_2020_au_burkina_faso.pdf"
+   },
+   {
+    "title": "Burkina24 – Constitutional Council confirms presidential result",
+    "url": "https://burkina24.com/2015/12/15/presidentielle-2015-le-conseil-constitutionnel-confirme-la-victoire-de-roch-marc-christian-kabore/"
+   },
+   {
+    "title": "IPU – 2015 parliamentary election and subsequent coups",
+    "url": "https://data.ipu.org/fr/parliament/BF/BF-LC04/election/BF-LC01-E20151129/"
+   },
+   {
+    "title": "UN – Effective date of Rome Statute withdrawal",
+    "url": "https://treaties.un.org/doc/Publication/CN/2026/CN.263.2026-Eng.pdf"
+   },
+   {
+    "title": "Africanews and AP – Russian military assistance",
+    "url": "https://www.africanews.com/2024/06/06/russias-top-diplomat-promises-more-military-support-for-burkina-faso/"
+   },
+   {
+    "title": "Al Jazeera – Sahel military cooperation and Russian ties",
+    "url": "https://www.aljazeera.com/news/2025/12/24/sahel-summit-what-is-the-biggest-challenge-facing-the-region"
+   },
+   {
+    "title": "AU Peace and Security Council – Suspension decision",
+    "url": "https://www.peaceau.org/en/article/communique-of-the-1062nd-meeting-of-the-psc-held-on-31-january-2022-on-the-situation-in-burkina-faso"
+   },
+   {
+    "title": "African Union – Member states",
+    "url": "https://au.int/en/AU_Member_States"
+   },
+   {
+    "title": "Presidency – Creation of the Sahel defence alliance",
+    "url": "https://www.presidencedufaso.bf/lutte-contre-le-terrorisme-les-chefs-detat-du-burkina-faso-du-mali-et-du-niger-creent-lalliance-des-etats-du-sahel/"
+   },
+   {
+    "title": "Presidency – Creation of the AES confederation",
+    "url": "https://www.presidencedufaso.bf/consolidation-de-laes-les-chefs-detat-adoptent-le-traite-portant-creation-de-la-confederation/"
+   },
+   {
+    "title": "ECOWAS – Withdrawal takes effect",
+    "url": "https://www.ecowas.int/communique-de-presse-2/?lang=fr"
+   },
+   {
+    "title": "UEMOA – Membership and purpose",
+    "url": "https://www.e-docucenter.uemoa.int/fr/11-presentation-de-luemoa"
+   },
+   {
+    "title": "West African central bank – Founding treaty",
+    "url": "https://www.bceao.int/fr/content/dates-cles"
+   },
+   {
+    "title": "OIC – Member states",
+    "url": "https://www.oic-oci.org/en/members"
+   },
+   {
+    "title": "NAM chairmanship – Member countries",
+    "url": "https://www.nam.go.ug/"
+   },
+   {
+    "title": "Orbis – NAM membership chronology",
+    "url": "https://learnorbis.com/world/alliances/non-aligned-movement"
+   },
+   {
+    "title": "OIF – 2025 financial statements, withdrawal effective dates",
+    "url": "https://www.francophonie.org/sites/default/files/2026-11/etats_financiers_2025.pdf#page=11"
+   },
+   {
+    "title": "AES foreign ministers – Withdrawal announcement",
+    "url": "https://burkina24.com/2025/03/18/les-pays-membres-de-la-confederation-aes-se-retirent-de-lorganisation-internationale-de-la-francophonie-oif/"
+   }
+  ]
+ },
+ "burundi": {
+  "country": "Burundi",
+  "checked": "2026-12-28",
+  "system": "Presidential republic",
+  "inPractice": "The ruling CNDD-FDD dominates government and parliament. Human Rights Watch reports systematic restrictions on opposition activity.",
+  "leaders": [
+   {
+    "role": "President",
+    "name": "Évariste Ndayishimiye",
+    "since": "2020-06-18"
+   },
+   {
+    "role": "Prime Minister",
+    "name": "Nestor Ntahontuye",
+    "since": "2025-08-05"
+   }
+  ],
+  "ruling": "National Council for the Defence of Democracy (CNDD-FDD)",
+  "groups": [
+   {
+    "name": "African Union",
+    "short": "AU",
+    "status": "member",
+    "note": "Founding member of the predecessor Organisation of African Unity."
+   },
+   {
+    "name": "East African Community",
+    "short": "EAC",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Economic Community of Central African States",
+    "short": "ECCAS",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "Common Market for Eastern and Southern Africa",
+    "short": "COMESA",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "International Conference on the Great Lakes Region",
+    "short": "ICGLR",
+    "status": "member",
+    "note": "Regional security and cooperation pact."
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "International Organisation of La Francophonie",
+    "short": "OIF",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "International Criminal Court",
+    "short": "ICC",
+    "status": "withdrawn",
+    "note": "Withdrawal from the Rome Statute took effect."
+   }
+  ],
+  "ties": [
+   {
+    "with": "Democratic Republic of the Congo",
+    "strength": "strong",
+    "treaty": true,
+    "reason": "A bilateral military cooperation agreement supports Burundian troop deployments alongside Congolese forces fighting rebels in South Kivu."
+   },
+   {
+    "with": "China",
+    "strength": "some",
+    "treaty": false,
+    "reason": "China agreed to provide 200 million yuan in development grants for Burundi's 2027 projects."
+   }
+  ],
+  "election": {
+   "date": "2025-06-05",
+   "type": "National Assembly election",
+   "result": "CNDD-FDD won all 100 elected seats with about 96.5% of the vote.",
+   "previous": "After the 2020 election, the party held 86 seats, including appointed ones.",
+   "trend": "The ruling party tightened its hold, leaving no elected opposition members.",
+   "whyNoTrend": null,
+   "observers": "Opposition parties called the vote rigged. Human Rights Watch found no genuine opposition competition."
+  },
+  "next": {
+   "date": "2027-05-03",
+   "what": "Presidential election. Seven candidates approved, including Ndayishimiye. A runoff is scheduled for 1 June 2027 if required."
+  },
+  "sources": [
+   {
+    "title": "2025 Burundian parliamentary election, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2025_Burundian_parliamentary_election"
+   },
+   {
+    "title": "French Foreign Ministry – Burundi political system",
+    "url": "https://www.diplomatie.gouv.fr/fr/information-par-pays/burundi/presentation-du-burundi"
+   },
+   {
+    "title": "Burundi Presidency – Presidential biography",
+    "url": "https://presidence.gov.bi/biographie-du-president/"
+   },
+   {
+    "title": "Burundi Senate – Prime Minister's swearing-in",
+    "url": "https://senat.bi/en/swearing-in-of-the-prime-minister/"
+   },
+   {
+    "title": "Prime Minister's Office – Head of government responsibilities",
+    "url": "https://primature.gov.bi/le-premier-ministre/"
+   },
+   {
+    "title": "Human Rights Watch – World Report 2026, Burundi",
+    "url": "https://www.hrw.org/world-report/2026/country-chapters/burundi"
+   },
+   {
+    "title": "IPU – Burundi Senate election results and restructuring",
+    "url": "https://data.ipu.org/parliament/BI/BI-UC01/election/BI-UC01-E20250723/"
+   },
+   {
+    "title": "Burundi CENI – Final Senate results",
+    "url": "https://www.ceniburundi.bi/la-cour-constitutionnelle-proclame-les-resultats-definitifs-des-elections-des-senateurs"
+   },
+   {
+    "title": "Burundi CENI – Final presidential candidates and election calendar",
+    "url": "https://www.ceniburundi.bi/wp-content/uploads/2026/12/Point-de-presse-CENI-decembre-2026-proclammation-candidat.pdf"
+   },
+   {
+    "title": "Deutsche Welle via ARIB – Burundian military deployments in Congo",
+    "url": "https://www.arib.info/index.php?Itemid=1&id=24255&option=com_content&task=view"
+   },
+   {
+    "title": "Burundi Foreign Ministry – Chinese development grants",
+    "url": "https://www.mae.gov.bi/2026/12/22/cooperation-burundi-chine-signature-daccords-de-don-pour-la-cooperation-au-developpement/"
+   },
+   {
+    "title": "African Union – Member states and admission dates",
+    "url": "https://au.int/en/AU_Member_States"
+   },
+   {
+    "title": "EAC – Republic of Burundi",
+    "url": "https://www.eac.int/eac-partner-states/burundi/"
+   },
+   {
+    "title": "African Union – ECCAS history and membership",
+    "url": "https://au.int/en/recs/eccas"
+   },
+   {
+    "title": "UN Treaty Collection – COMESA treaty participation",
+    "url": "https://treaties.un.org/Pages/showDetails.aspx?clang=_en&objid=08000002800ae565"
+   },
+   {
+    "title": "ICGLR – Pact on security, stability and development",
+    "url": "https://icglr.org/wp-content/uploads/2020/07/Pact-English.pdf?x10169=&x55657="
+   },
+   {
+    "title": "NAM chairmanship – Member countries",
+    "url": "https://www.nam.go.ug/"
+   },
+   {
+    "title": "NAM – Cairo summit participating countries",
+    "url": "https://www.nam.go.ug/sites/default/files/2023-06/NAM%202nd%20Summit%20Final%20Document%20Cairo%20Declaration%201964.pdf#page=4"
+   },
+   {
+    "title": "OIF – Burundi",
+    "url": "https://www.francophonie.org/node/940"
+   },
+   {
+    "title": "United Nations – Burundi withdrawal notification",
+    "url": "https://treaties.un.org/doc/publication/cn/2016/cn.805.2016-eng.pdf"
+   }
+  ]
+ },
+ "cabo-verde": {
+  "country": "Cabo Verde",
+  "checked": "2026-12-28",
+  "system": "Semi-presidential republic",
+  "inPractice": null,
+  "leaders": [
+   {
+    "role": "President",
+    "name": "José Maria Pereira Neves",
+    "since": "2021-11-09"
+   },
+   {
+    "role": "Prime Minister",
+    "name": "Francisco Carvalho",
+    "since": "2026-06-19"
+   }
+  ],
+  "ruling": "African Party for the Independence of Cabo Verde (PAICV)",
+  "groups": [
+   {
+    "name": "African Union",
+    "short": "AU",
+    "status": "member",
+    "note": "Membership dates from the predecessor Organisation of African Unity."
+   },
+   {
+    "name": "Economic Community of West African States",
+    "short": "ECOWAS",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Community of Portuguese Language Countries",
+    "short": "CPLP",
+    "status": "member",
+    "note": "Founding member."
+   },
+   {
+    "name": "International Organisation of La Francophonie",
+    "short": "OIF",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": null
+   }
+  ],
+  "ties": [
+   {
+    "with": "European Union",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "The EU launched a €60 million package to strengthen Cabo Verde's maritime defence under their special partnership."
+   },
+   {
+    "with": "Portugal",
+    "strength": "strong",
+    "treaty": true,
+    "reason": "A bilateral maritime surveillance treaty supports Portuguese military deployments and joint patrols in Cabo Verde's waters."
+   }
+  ],
+  "election": {
+   "date": "2026-11-15",
+   "type": "Presidential election",
+   "result": "José Maria Neves won a second term in the first round with 63.96% of valid votes.",
+   "previous": "Neves won the 2021 presidential election in the first round with 51.75%.",
+   "trend": "The incumbent strengthened, gaining 12.21 percentage points. In May, the PAICV ousted the governing party, winning 37 of 72 seats in parliament.",
+   "whyNoTrend": null,
+   "observers": "ECOWAS observers described voting as peaceful, orderly and transparent, meeting national and international standards."
+  },
+  "next": {
+   "date": "2031",
+   "what": "National Assembly election expected at the end of the current five-year legislature."
+  },
+  "sources": [
+   {
+    "title": "PAICV secures clear parliamentary win, Africanews",
+    "url": "https://www.africanews.com/amp/2026/05/29/ruling-bloc-ousted-as-opposition-paicv-secures-clear-parliamentary-win/"
+   },
+   {
+    "title": "International IDEA – Cabo Verde political system",
+    "url": "https://www.idea.int/democracytracker/country/cabo-verde"
+   },
+   {
+    "title": "Cabo Verde Armed Forces – Presidential office",
+    "url": "https://fa.gov.cv/presidente-da-republica/"
+   },
+   {
+    "title": "Lusa – Carvalho government takes office with 37 of 72 seats",
+    "url": "https://expressodasilhas.cv/politica/2026/06/19/presidente-da-republica-da-hoje-posse-ao-novo-governo/103260"
+   },
+   {
+    "title": "Expresso das Ilhas – Carvalho at Neves's second inauguration",
+    "url": "https://expressodasilhas.cv/pais/2026/12/11/francisco-carvalho-destaca-sintonia-total-com-presidente-da-republica-e-mpd-pede-dialogo-e-respeito-institucional/105906"
+   },
+   {
+    "title": "National Election Commission – Official presidential result",
+    "url": "https://cne.cv/sala_de_imprensa_/cne-proclama-jose-maria-neves-presidente-da-republica-eleito-com-6396-dos-votos/"
+   },
+   {
+    "title": "Inforpress – Election commission's final 2021 result",
+    "url": "https://expressodasilhas.cv/politica/2021/10/23/cne-proclama-jose-maria-neves-vencedor-das-eleicoes/77179"
+   },
+   {
+    "title": "ECOWAS – Presidential election observation findings",
+    "url": "https://www.ecowas.int/cabo-verde-presidential-election-ecowas-hails-a-peaceful-orderly-and-transparent-vote-and-commends-cabo-verdes-democratic-model/"
+   },
+   {
+    "title": "Expresso das Ilhas – Government programme for the 2026–2031 legislature",
+    "url": "https://expressodasilhas.cv/politica/2026/07/17/governo-pede-confianca-para-um-novo-ciclo-em-cabo-verde/103687"
+   },
+   {
+    "title": "Lusa – Next legislative election expected in 2031",
+    "url": "https://srv1.expressodasilhas.cv/politica/2026/09/17/paulo-veiga-quer-recolocar-mpd-como-maior-partido-autarquico-de-cabo-verde/104660"
+   },
+   {
+    "title": "EU External Action Service – Maritime capabilities assistance",
+    "url": "https://www.eeas.europa.eu/eeas/eu-and-cabo-verde-strengthen-cooperation-maritime-capabilities_en"
+   },
+   {
+    "title": "Portuguese Armed Forces – Maritime surveillance deployment",
+    "url": "https://www.emgfa.gov.pt/pt/comunicacao/noticias/Paginas/emgfa_for%C3%A7a-nacional-destacada_inicia_missao-de-vigilancia_em_cabo-verde.aspx"
+   },
+   {
+    "title": "African Union – Member states and admission dates",
+    "url": "https://au.int/en/AU_Member_States"
+   },
+   {
+    "title": "ECOWAS – Creation and membership history",
+    "url": "https://www.ecowas.int/creation-history/"
+   },
+   {
+    "title": "CPLP – Founding members and history",
+    "url": "https://www.cplp.org/media/bpdjca4r/cplp-revista-n1.pdf#page=2"
+   },
+   {
+    "title": "OIF – Cabo Verde",
+    "url": "https://www.francophonie.org/node/941"
+   },
+   {
+    "title": "NAM chairmanship – Member countries",
+    "url": "https://www.nam.go.ug/"
+   },
+   {
+    "title": "Orbis – NAM membership chronology",
+    "url": "https://learnorbis.com/world/alliances/non-aligned-movement"
+   },
+   {
+    "title": "Cabo Verde government – Clarification on NATO cooperation",
+    "url": "https://www.governo.cv/governo-esclarece-posicao-sobre-parceria-com-a-nato/"
+   },
+   {
+    "title": "NATO – Member countries",
+    "url": "https://www.nato.int/en/about-us/organization/nato-member-countries"
+   }
+  ]
+ },
+ "cambodia": {
+  "country": "Cambodia",
+  "checked": "2026-12-28",
+  "system": "Parliamentary constitutional monarchy",
+  "inPractice": "The Cambodian People's Party dominates parliament and restricts opposition activity. Former prime minister Hun Sen remains party leader and Senate president.",
+  "leaders": [
+   {
+    "role": "King",
+    "name": "Norodom Sihamoni",
+    "since": "2004-10-29"
+   },
+   {
+    "role": "Prime Minister",
+    "name": "Hun Manet",
+    "since": "2023-08-22"
+   }
+  ],
+  "ruling": "Cambodian People's Party (CPP)",
+  "groups": [
+   {
+    "name": "Association of Southeast Asian Nations",
+    "short": "ASEAN",
+    "status": "member",
+    "note": null
+   },
+   {
+    "name": "Non-Aligned Movement",
+    "short": "NAM",
+    "status": "member",
+    "note": "Founding participant."
+   },
+   {
+    "name": "Shanghai Cooperation Organisation",
+    "short": "SCO",
+    "status": "partner",
+    "note": "Dialogue partner. Full membership has not been granted."
+   },
+   {
+    "name": "International Organisation of La Francophonie",
+    "short": "OIF",
+    "status": "member",
+    "note": "Previously an observer from 1991."
+   }
+  ],
+  "ties": [
+   {
+    "with": "China",
+    "strength": "strong",
+    "treaty": false,
+    "reason": "China helped develop Ream naval base, opened a joint military training centre there and conducts regular exercises with Cambodia."
+   }
+  ],
+  "election": {
+   "date": "2023-07-23",
+   "type": "National Assembly election",
+   "result": "The CPP won 120 of 125 seats and FUNCINPEC won 5.",
+   "previous": "In 2018, the CPP won all 125 seats.",
+   "trend": "The CPP lost five seats but kept overwhelming control.",
+   "whyNoTrend": null,
+   "observers": "The main opposition, the Candlelight Party, was kept off the ballot. The EU, UK and US criticised the vote as not free or fair, or as held in a restricted environment."
+  },
+  "next": {
+   "date": "2027-06-06",
+   "what": "Nationwide commune council elections. The next National Assembly election is scheduled for 2028."
+  },
+  "sources": [
+   {
+    "title": "2023 Cambodian general election, Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/2023_Cambodian_general_election"
+   },
+   {
+    "title": "Constitution of Cambodia",
+    "url": "https://www.eccc.gov.kh/sites/default/files/C070-1993-Constitution%20of%20Cambodia-En.pdf"
+   },
+   {
+    "title": "Cambodian state news agency – King's accession and coronation",
+    "url": "https://www.vps.akp.gov.kh/post/detail/384962"
+   },
+   {
+    "title": "Cambodian state news agency – Hun Manet's third anniversary in office",
+    "url": "https://www.vps.akp.gov.kh/post/detail/379028"
+   },
+   {
+    "title": "Cambodian state news agency – CPP leadership and political parties",
+    "url": "https://www.akp.gov.kh/post/detail/370856"
+   },
+   {
+    "title": "Human Rights Watch – Restrictions on opposition representation",
+    "url": "https://www.hrw.org/news/2026/09/04/cambodia-legal-revisions-reinforce-one-party-rule"
+   },
+   {
+    "title": "Human Rights Watch – Senate elections and Hun Sen's appointment",
+    "url": "https://www.hrw.org/news/2024/04/03/cambodia-threats-bribes-tainted-senate-elections"
+   },
+   {
+    "title": "National Election Committee – Senate election",
+    "url": "https://www.nec.gov.kh/english/content/preliminary-result-election-members-senate-5th-legislature-2024-25-february-2024"
+   },
+   {
+    "title": "Radio Free Asia – 2018 Senate election results",
+    "url": "https://www.rfa.org/english/news/cambodia/senate-02262018164009.html"
+   },
+   {
+    "title": "National Election Committee – 2027 and 2028 election timetable",
+    "url": "https://www.nec.gov.kh/english/content/press-release-his-excellency-hang-puthea-received-courtesy-call-executive-director-asian-network"
+   },
+   {
+    "title": "Cambodian state news agency – Ream joint logistics and training centre",
+    "url": "https://www.akp.gov.kh/post/detail/333548"
+   },
+   {
+    "title": "Cambodian state news agency – Golden Dragon joint military exercise",
+    "url": "https://www.vps.akp.gov.kh/post/detail/387847"
+   },
+   {
+    "title": "CSIS – Satellite evidence of Chinese naval presence at Ream",
+    "url": "https://amti.csis.org/first-among-piers-chinese-ships-settle-in-at-cambodias-ream/"
+   },
+   {
+    "title": "Cambodian state news agency – ASEAN membership history",
+    "url": "https://www.akp.gov.kh/post/detail/357586"
+   },
+   {
+    "title": "NAM – Founding summit participants",
+    "url": "https://www.nam.go.ug/history"
+   },
+   {
+    "title": "NAM chairmanship – Member countries",
+    "url": "https://www.nam.go.ug/"
+   },
+   {
+    "title": "SCO – Secretary-General meets Cambodian ambassador",
+    "url": "https://eng.sectsco.org/20260707/2418502.html"
+   },
+   {
+    "title": "OIF – Cambodia",
+    "url": "https://www.francophonie.org/node/942"
+   },
+   {
+    "title": "Cambodian government – Constitution, Article 53",
+    "url": "https://pressocm.gov.kh/en/archives/9539"
+   }
+  ]
  }
 }
