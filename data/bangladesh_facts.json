@@ -1,0 +1,632 @@
+{
+ "country": "Bangladesh",
+ "slug": "bangladesh",
+ "iso_a2": "BD",
+ "iso_a3": "BGD",
+ "prepared": "2026-12-17",
+ "facts": {
+  "capital": {
+   "source": "Wikipedia, Bangladesh",
+   "source_url": "https://en.wikipedia.org/wiki/Bangladesh",
+   "value": "Dhaka"
+  },
+  "population": {
+   "value": 175686899,
+   "year": 2025,
+   "source": "World Bank SP.POP.TOTL",
+   "source_url": "https://api.worldbank.org/v2/country/BGD/indicator/SP.POP.TOTL?format=json"
+  },
+  "area_km2": {
+   "source": "Wikipedia, Bangladesh",
+   "source_url": "https://en.wikipedia.org/wiki/Bangladesh",
+   "value": 148460,
+   "label": "148,460 km²"
+  },
+  "provinces": {
+   "source": "Wikipedia, Divisions of Bangladesh",
+   "source_url": "https://en.wikipedia.org/wiki/Divisions_of_Bangladesh",
+   "count": 8,
+   "label": "8 divisions"
+  },
+  "region": {
+   "source": "Wikipedia, Bangladesh",
+   "source_url": "https://en.wikipedia.org/wiki/Bangladesh",
+   "value": "South Asia"
+  },
+  "highest_point": {
+   "source": "Wikipedia, Saka Haphong",
+   "source_url": "https://en.wikipedia.org/wiki/Saka_Haphong",
+   "name": "Saka Haphong",
+   "elevation_m": 1063,
+   "lat": 21.78861,
+   "lon": 92.60861,
+   "alternative": {
+    "source": "Wikipedia, Keokradong",
+    "source_url": "https://en.wikipedia.org/wiki/Keokradong",
+    "note": "Keokradong, formerly cited as the highest peak, is listed at 986 m."
+   }
+  },
+  "official_languages": {
+   "source": "Wikipedia, Bangladesh",
+   "source_url": "https://en.wikipedia.org/wiki/Bangladesh",
+   "value": [
+    "Bengali"
+   ],
+   "details": {
+    "country": "Bangladesh",
+    "official_languages": [
+     "Bengali"
+    ],
+    "official_languages_source": "https://en.wikipedia.org/wiki/Bangladesh",
+    "strip_note": "Bengali (Bangla) is written from left to right.",
+    "sources": "Wikipedia and Wiktionary",
+    "samples": [
+     {
+      "language": "Bengali",
+      "script": "Bengali script",
+      "dir": "ltr",
+      "lang": "bn",
+      "country_name": "বাংলাদেশ",
+      "welcome": "স্বাগতম",
+      "welcome_transliteration": "Shagotom",
+      "country_name_source": "https://en.wikipedia.org/wiki/Bangladesh",
+      "welcome_source": "https://en.wiktionary.org/wiki/স্বাগতম"
+     }
+    ]
+   }
+  }
+ },
+ "main_exports": {
+  "top_destinations": [
+   {
+    "name": "United States",
+    "value_usd": "8.69B"
+   },
+   {
+    "name": "Germany",
+    "value_usd": "8.57B"
+   },
+   {
+    "name": "France",
+    "value_usd": "4.29B"
+   }
+  ],
+  "year": 2024,
+  "source": "OEC Bangladesh annual exports",
+  "source_short": "OEC",
+  "source_url": "https://oec.world/en/profile/country/bgd",
+  "items": [
+   {
+    "name": "Knit T-shirts",
+    "value_usd": "8.55B"
+   },
+   {
+    "name": "Non-knit men’s suits",
+    "value_usd": "8.32B"
+   },
+   {
+    "name": "Knit sweaters",
+    "value_usd": "7.32B"
+   },
+   {
+    "name": "Non-knit women’s suits",
+    "value_usd": "6.22B"
+   },
+   {
+    "name": "Knit women’s suits",
+    "value_usd": "3.34B"
+   }
+  ]
+ },
+ "major_cities": {
+  "source": "Natural Earth 10m populated places, pop_max",
+  "source_url": "https://www.naturalearthdata.com/",
+  "cities": [
+   {
+    "name": "Dhaka",
+    "province": "Dhaka",
+    "lat": 23.725,
+    "lon": 90.4066,
+    "pop_max": 12797394,
+    "role": "Capital"
+   },
+   {
+    "name": "Chattogram",
+    "province": "Chattogram",
+    "lat": 22.3319,
+    "lon": 91.798,
+    "pop_max": 4529000,
+    "role": "Division capital"
+   },
+   {
+    "name": "Khulna",
+    "province": "Khulna",
+    "lat": 22.8419,
+    "lon": 89.5581,
+    "pop_max": 1553000,
+    "role": "Division capital"
+   },
+   {
+    "name": "Rajshahi",
+    "province": "Rajshahi",
+    "lat": 24.3769,
+    "lon": 88.6031,
+    "pop_max": 810000,
+    "role": "Division capital"
+   },
+   {
+    "name": "Sylhet",
+    "province": "Sylhet",
+    "lat": 24.9036,
+    "lon": 91.8736,
+    "pop_max": 237000,
+    "role": "Division capital"
+   }
+  ]
+ },
+ "important_sites": {
+  "sites": [
+   {
+    "source": "Wikipedia, Sundarbans West Wildlife Sanctuary",
+    "source_url": "https://en.wikipedia.org/wiki/Sundarbans_West_Wildlife_Sanctuary",
+    "name": "Sundarbans",
+    "kind": "Mangrove forest",
+    "province": "Khulna",
+    "lat": 21.789,
+    "lon": 89.193,
+    "blurb": "Tidal channels divide the mangrove islands of the southwestern delta. The marker identifies the western wildlife sanctuary."
+   },
+   {
+    "source": "Wikipedia, Somapura Mahavihara",
+    "source_url": "https://en.wikipedia.org/wiki/Somapura_Mahavihara",
+    "name": "Somapura Mahavihara",
+    "kind": "Buddhist monastery",
+    "province": "Rajshahi",
+    "lat": 25.03111,
+    "lon": 88.97694,
+    "blurb": "At Paharpur, rows of monastic cells surround a courtyard with a large central shrine."
+   },
+   {
+    "source": "Wikipedia, Sixty Dome Mosque",
+    "source_url": "https://en.wikipedia.org/wiki/Sixty_Dome_Mosque",
+    "name": "Sixty Dome Mosque",
+    "kind": "Mosque",
+    "province": "Khulna",
+    "lat": 22.67444,
+    "lon": 89.74194,
+    "blurb": "Stone pillars support the many small domes of this brick mosque in Bagerhat."
+   },
+   {
+    "source": "Wikipedia, Ahsan Manzil",
+    "source_url": "https://en.wikipedia.org/wiki/Ahsan_Manzil",
+    "name": "Ahsan Manzil",
+    "kind": "Palace",
+    "province": "Dhaka",
+    "lat": 23.7085972,
+    "lon": 90.4060583,
+    "blurb": "The pink palace on the Buriganga once housed the Nawabs of Dhaka. It now serves as a museum."
+   },
+   {
+    "source": "Wikipedia, Kaptai Lake",
+    "source_url": "https://en.wikipedia.org/wiki/Kaptai_Lake",
+    "name": "Kaptai Lake",
+    "kind": "Reservoir",
+    "province": "Chattogram",
+    "lat": 22.49583,
+    "lon": 92.22917,
+    "blurb": "The Kaptai Dam on the Karnaphuli River created this reservoir in the Chittagong Hill Tracts."
+   },
+   {
+    "source": "Wikipedia, Cox%27s Bazar",
+    "source_url": "https://en.wikipedia.org/wiki/Cox%27s_Bazar",
+    "name": "Cox’s Bazar",
+    "kind": "Beach",
+    "province": "Chattogram",
+    "lat": 21.42722,
+    "lon": 92.005,
+    "blurb": "A long sandy beach stretches south from the town along the Bay of Bengal."
+   }
+  ]
+ },
+ "flag": {
+  "files": {
+   "current": {
+    "file": "bangladesh_flag.png",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Bangladesh.svg",
+    "license": "Public domain"
+   }
+  }
+ },
+ "sheet": {
+  "subtitle": "Fourteenth alphabetically among UN member states",
+  "admin_plural": "Divisions",
+  "admin_singular": "Division",
+  "viewport": [
+   84.25,
+   96.45,
+   26.9,
+   20.45
+  ],
+  "sources": "Natural Earth 1:10m · geoBoundaries (divisions) · Rivers © OpenStreetMap contributors (ODbL) · World Bank 2025 · OEC 2024 · Wikipedia · Wikimedia Commons. Keokradong (986 m) was formerly cited as the highest peak.",
+  "neighbour_labels": {
+   "India": [
+    87,
+    24
+   ],
+   "Myanmar": [
+    94.4,
+    21.8
+   ]
+  },
+  "site_tweaks": {
+   "Ahsan Manzil": [
+    -12,
+    12
+   ],
+   "Kaptai Lake": [
+    20,
+    8
+   ]
+  },
+  "peak_label_tweak": [
+   20,
+   28,
+   "start"
+  ],
+  "city_tweaks": {
+   "Dhaka": [
+    12,
+    15,
+    "start"
+   ],
+   "Chattogram": [
+    -8,
+    25,
+    "end"
+   ],
+   "Rajshahi": [
+    -10,
+    -6,
+    "end"
+   ],
+   "Khulna": [
+    -10,
+    -5,
+    "end"
+   ]
+  },
+  "label_tweaks": {
+   "Dhaka": [
+    15,
+    -34,
+    "middle",
+    false
+   ],
+   "Rajshahi": [
+    -30,
+    -27,
+    "middle",
+    false
+   ],
+   "Mymensingh": [
+    10,
+    -17,
+    "middle",
+    false
+   ],
+   "Khulna": [
+    0,
+    16,
+    "middle",
+    false
+   ],
+   "Barishal": [
+    9,
+    2,
+    "middle",
+    false
+   ]
+  },
+  "river_label_frac": {
+   "Jamuna": 0.35,
+   "Meghna": 0.29,
+   "Padma": 0.42
+  },
+  "river_label_offsets": {
+   "Padma": [15, 13],
+   "Karnaphuli": [24, -12]
+  }
+ },
+ "photo_sources": [
+  {
+   "commons_title": "File:Drone view from Kamal Atatürk Avenue.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Drone_view_from_Kamal_Atat%C3%BCrk_Avenue.jpg",
+   "author": "Sifat777",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-06-25 14:21:13",
+   "commons_description": "CBD of Dhaka",
+   "width": 1280,
+   "height": 734,
+   "id": "p0",
+   "group": "city:Dhaka",
+   "caption": "Dhaka from Kamal Atatürk Avenue",
+   "file": "p0.jpg",
+   "thumb": "p0_thumb.jpg",
+   "credit_line": "Sifat777 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Chittagong city skyline.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Chittagong_city_skyline.jpg",
+   "author": "Taohid Rahman",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2018-06-05",
+   "commons_description": "A view of the city around the 5 star hotel Radisson blu Chittagong bay view.",
+   "width": 1280,
+   "height": 960,
+   "id": "p1",
+   "group": "city:Chattogram",
+   "caption": "Chattogram skyline",
+   "file": "p1.jpg",
+   "thumb": "p1_thumb.jpg",
+   "credit_line": "Taohid Rahman · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Khan Jahan Ali Bridge (28079071092).jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Khan_Jahan_Ali_Bridge_(28079071092).jpg",
+   "author": "David Stanley from Nanaimo, Canada",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "12 February 2016, 16:25 (according to Exif data)",
+   "commons_description": "Khan Jahan Ali Bridge",
+   "width": 1024,
+   "height": 768,
+   "id": "p2",
+   "group": "city:Khulna",
+   "caption": "Khan Jahan Ali Bridge, Khulna",
+   "file": "p2.jpg",
+   "thumb": "p2_thumb.jpg",
+   "credit_line": "David Stanley from Nanaimo, Canada · CC BY 2.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Rajshahi city (3).jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Rajshahi_city_(3).jpg",
+   "author": "RockyMasum",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-02-24 17:11:26",
+   "commons_description": "Rajshahi city, Bangladesh",
+   "width": 1280,
+   "height": 720,
+   "id": "p3",
+   "group": "city:Rajshahi",
+   "caption": "Rajshahi",
+   "file": "p3.jpg",
+   "thumb": "p3_thumb.jpg",
+   "credit_line": "RockyMasum · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Sylhet city 02.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Sylhet_city_02.jpg",
+   "author": "Masum-al-Hasan Rocky",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2023-01-02 12:46:45",
+   "commons_description": "Sylhet City, Bangladesh. View from modina market area.",
+   "width": 1280,
+   "height": 720,
+   "id": "p4",
+   "group": "city:Sylhet",
+   "caption": "Sylhet",
+   "file": "p4.jpg",
+   "thumb": "p4_thumb.jpg",
+   "credit_line": "Masum-al-Hasan Rocky · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Sundarbans river.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Sundarbans_river.jpg",
+   "author": "Saikattanu",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-07-15 11:09:11",
+   "commons_description": "This is a photo of a natural heritage site in Bangladesh identified by the ID:",
+   "width": 1280,
+   "height": 775,
+   "id": "p5",
+   "group": "site",
+   "caption": "Sundarbans",
+   "file": "p5.jpg",
+   "thumb": "p5_thumb.jpg",
+   "credit_line": "Saikattanu · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Aerial view of Somapura Mahavihara.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Aerial_view_of_Somapura_Mahavihara.jpg",
+   "author": "Md. Ahsanul Haque Nayem",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2021-03-01 13:34:50",
+   "commons_description": "Somapura Mahavihara, Naogaon, Bangladesh. It was designated as a UNESCO World Heritage Site in 1985.",
+   "width": 1280,
+   "height": 862,
+   "id": "p6",
+   "group": "site",
+   "caption": "Somapura Mahavihara",
+   "file": "p6.jpg",
+   "thumb": "p6_thumb.jpg",
+   "credit_line": "Md. Ahsanul Haque Nayem · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Sixty Dome Mosque,Bagerhat.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Sixty_Dome_Mosque,Bagerhat.jpg",
+   "author": "মোয়ায মাহমুদ",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-09-11 10:40:55",
+   "commons_description": "This is a photo of a monument in Bangladesh identified by the ID",
+   "width": 1280,
+   "height": 679,
+   "id": "p7",
+   "group": "site",
+   "caption": "Sixty Dome Mosque",
+   "file": "p7.jpg",
+   "thumb": "p7_thumb.jpg",
+   "credit_line": "মোয়ায মাহমুদ · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Ahsan Manzil-Front View.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Ahsan_Manzil-Front_View.jpg",
+   "author": "Mahbub Hossain Shaheed (mahosha)",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "Taken on 22 December 2012, 23:45:56",
+   "commons_description": "Ahsan Manjil- Front View",
+   "width": 1280,
+   "height": 855,
+   "id": "p8",
+   "group": "site",
+   "caption": "Ahsan Manzil",
+   "file": "p8.jpg",
+   "thumb": "p8_thumb.jpg",
+   "credit_line": "Mahbub Hossain Shaheed (mahosha) · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Kaptai Lake in Karnafuly, Rangamati.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Kaptai_Lake_in_Karnafuly,_Rangamati.jpg",
+   "author": "Josephite 25",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2026-04-11 16:22:28",
+   "commons_description": "Kaptai Lake view in Karnafuly, Rangamati",
+   "width": 1280,
+   "height": 960,
+   "id": "p9",
+   "group": "site",
+   "caption": "Kaptai Lake",
+   "file": "p9.jpg",
+   "thumb": "p9_thumb.jpg",
+   "credit_line": "Josephite 25 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:A dusk at Cox's Bazar sea beach.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:A_dusk_at_Cox%27s_Bazar_sea_beach.jpg",
+   "author": "Syedhasibulhasan",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2013-09-14 17:59:58",
+   "commons_description": "Cox's Bazar of Bangladesh is one of the longest sea beaches in the world",
+   "width": 1280,
+   "height": 853,
+   "id": "p10",
+   "group": "site",
+   "caption": "Cox’s Bazar",
+   "file": "p10.jpg",
+   "thumb": "p10_thumb.jpg",
+   "credit_line": "Syedhasibulhasan · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Ratargul Swamp Forrest Sylhet 2.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Ratargul_Swamp_Forrest_Sylhet_2.jpg",
+   "author": "Mar11",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2017-05-05 13:28:25",
+   "commons_description": "Ratargul Swamp Forrest",
+   "width": 1280,
+   "height": 719,
+   "id": "p11",
+   "group": "beauty",
+   "caption": "Ratargul swamp forest",
+   "file": "p11.jpg",
+   "thumb": "p11_thumb.jpg",
+   "credit_line": "Mar11 · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Tea Garden in Malini chora Sylhet Bangladesh (3).JPG",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Tea_Garden_in_Malini_chora_Sylhet_Bangladesh_(3).JPG",
+   "author": "Shahnoor Habib Munmun",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "",
+   "commons_description": "Tea Garden in Malini chora Sylhet Bangladesh",
+   "width": 1280,
+   "height": 960,
+   "id": "p12",
+   "group": "beauty",
+   "caption": "Tea gardens in Sylhet",
+   "file": "p12.jpg",
+   "thumb": "p12_thumb.jpg",
+   "credit_line": "Shahnoor Habib Munmun · CC BY 3.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Goodmorning Keokaradang (6830453822).jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Goodmorning_Keokaradang_(6830453822).jpg",
+   "author": "Faisal Akram from Dhaka, Bangladesh",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2011-12-18 06:24",
+   "commons_description": "6:24 AM :: niche paharer vaaj e tokhono onek gula jaygay kuasha jome jome chilo. mone hoitasilo choto belar jemon ghum vainga geleo shokal bela baba aisha taina tula na porjonto motka maira poira thaktam, sheirom shurjer alo aisha gaye na pora porjonto inara uthben na boila thik korsen",
+   "width": 1280,
+   "height": 853,
+   "id": "p13",
+   "group": "beauty",
+   "caption": "Morning at Keokradong",
+   "file": "p13.jpg",
+   "thumb": "p13_thumb.jpg",
+   "credit_line": "Faisal Akram from Dhaka, Bangladesh · CC BY-SA 2.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Wooden boats, Kaptai Lake (01).jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Wooden_boats,_Kaptai_Lake_(01).jpg",
+   "author": "Moheen Reeyad",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "Taken on 28 February 2020, 10:40:56",
+   "commons_description": "Wooden boat, Kaptai Lake, Chattogram.",
+   "width": 1280,
+   "height": 960,
+   "id": "p14",
+   "group": "beauty",
+   "caption": "Boats on Kaptai Lake",
+   "file": "p14.jpg",
+   "thumb": "p14_thumb.jpg",
+   "credit_line": "Moheen Reeyad · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:ঢাকা এলিভেটেড এক্সপ্রেসওয়ে মহাখালী অংশে ২০২৪.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:%E0%A6%A2%E0%A6%BE%E0%A6%95%E0%A6%BE_%E0%A6%8F%E0%A6%B2%E0%A6%BF%E0%A6%AD%E0%A7%87%E0%A6%9F%E0%A7%87%E0%A6%A1_%E0%A6%8F%E0%A6%95%E0%A7%8D%E0%A6%B8%E0%A6%AA%E0%A7%8D%E0%A6%B0%E0%A7%87%E0%A6%B8%E0%A6%93%E0%A6%AF%E0%A6%BC%E0%A7%87_%E0%A6%AE%E0%A6%B9%E0%A6%BE%E0%A6%96%E0%A6%BE%E0%A6%B2%E0%A7%80_%E0%A6%85%E0%A6%82%E0%A6%B6%E0%A7%87_%E0%A7%A8%E0%A7%A6%E0%A7%A8%E0%A7%AA.jpg",
+   "author": "Md Joni Hossain",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2024-08-05 18:22:48",
+   "commons_description": "ঢাকা এলিভেটেড এক্সপ্রেসওয়ে মহাখালী অংশে ২০২৪",
+   "width": 1280,
+   "height": 960,
+   "id": "p28",
+   "group": "sign",
+   "caption": "Bengali and English signs on the Dhaka Elevated Expressway",
+   "file": "p28.jpg",
+   "thumb": "p28_thumb.jpg",
+   "credit_line": "Md Joni Hossain · CC BY-SA 4.0 · Wikimedia Commons"
+  }
+ ],
+ "geography": [
+  "https://www.naturalearthdata.com/",
+  "https://www.geoboundaries.org/data/snapshots/1c423398df24ddf6e730b116567d2181c9782778d0459c3f3b76ca2f9f12b6bc/gbOpen/BGD/ADM1/geoBoundaries-BGD-ADM1_simplified.geojson",
+  "https://cloudless.eox.at/",
+  "https://en.wikipedia.org/wiki/Sundarbans",
+  "https://en.wikipedia.org/wiki/Bengali_alphabet",
+  "https://www.openstreetmap.org/copyright",
+  "https://www.openstreetmap.org/relation/11130102",
+  "https://www.openstreetmap.org/relation/11774029",
+  "https://www.openstreetmap.org/relation/21452868",
+  "https://www.openstreetmap.org/way/30668856",
+  "https://www.openstreetmap.org/way/528438966",
+  "https://www.openstreetmap.org/way/653920402",
+  "https://www.openstreetmap.org/way/653920403",
+  "https://www.openstreetmap.org/way/910356830",
+  "https://www.openstreetmap.org/way/910356831",
+  "https://www.openstreetmap.org/way/630320743"
+ ]
+}

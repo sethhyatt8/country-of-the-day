@@ -1,0 +1,22 @@
+{
+ "country": "Bangladesh",
+ "official_languages": [
+  "Bengali"
+ ],
+ "official_languages_source": "https://en.wikipedia.org/wiki/Bangladesh",
+ "strip_note": "Bengali (Bangla) is written from left to right.",
+ "sources": "Wikipedia and Wiktionary",
+ "samples": [
+  {
+   "language": "Bengali",
+   "script": "Bengali script",
+   "dir": "ltr",
+   "lang": "bn",
+   "country_name": "বাংলাদেশ",
+   "welcome": "স্বাগতম",
+   "welcome_transliteration": "Shagotom",
+   "country_name_source": "https://en.wikipedia.org/wiki/Bangladesh",
+   "welcome_source": "https://en.wiktionary.org/wiki/স্বাগতম"
+  }
+ ]
+}
