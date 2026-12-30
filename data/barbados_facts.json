@@ -1,0 +1,597 @@
+{
+  "country": "Barbados",
+  "slug": "barbados",
+  "iso_a2": "BB",
+  "iso_a3": "BRB",
+  "prepared": "2026-12-17",
+  "facts": {
+    "capital": {
+      "source": "Wikipedia, Barbados",
+      "source_url": "https://en.wikipedia.org/wiki/Barbados",
+      "value": "Bridgetown"
+    },
+    "area_km2": {
+      "source": "Wikipedia, Barbados",
+      "source_url": "https://en.wikipedia.org/wiki/Barbados",
+      "value": 430,
+      "label": "430 km\u00b2"
+    },
+    "provinces": {
+      "source": "Wikipedia, Barbados",
+      "source_url": "https://en.wikipedia.org/wiki/Barbados",
+      "count": 11,
+      "label": "11 parishes"
+    },
+    "region": {
+      "source": "Wikipedia, Barbados",
+      "source_url": "https://en.wikipedia.org/wiki/Barbados",
+      "value": "Lesser Antilles \u00b7 Caribbean"
+    },
+    "highest_point": {
+      "source": "Wikipedia, Mount Hillaby",
+      "source_url": "https://en.wikipedia.org/wiki/Mount_Hillaby",
+      "lat": 13.2105,
+      "lon": -59.5818,
+      "name": "Mount Hillaby",
+      "elevation_m": 340,
+      "elevation_source": "https://en.wikipedia.org/wiki/Barbados#Geography"
+    },
+    "official_languages": {
+      "source": "Wikipedia, Barbados",
+      "source_url": "https://en.wikipedia.org/wiki/Barbados",
+      "value": [
+        "English"
+      ],
+      "details": {
+        "country": "Barbados",
+        "official_languages": [
+          "English"
+        ],
+        "official_languages_source": "https://en.wikipedia.org/wiki/Barbados",
+        "strip_note": "English is official. Bajan, an English-based creole, is widely spoken.",
+        "sources": "English (country name), English Wiktionary (welcome)",
+        "samples": [
+          {
+            "language": "English",
+            "script": "Latin script, left to right",
+            "dir": "ltr",
+            "lang": "en",
+            "country_name": "Barbados",
+            "country_name_source": "https://en.wikipedia.org/wiki/Barbados",
+            "welcome": "Welcome",
+            "welcome_transliteration": "welcome",
+            "welcome_source": "English Wiktionary, welcome: https://en.wiktionary.org/wiki/welcome"
+          }
+        ],
+        "bajan_source": "https://en.wikipedia.org/wiki/Bajan_Creole"
+      }
+    },
+    "population": {
+      "value": 282623,
+      "year": 2025,
+      "source": "World Bank SP.POP.TOTL",
+      "source_url": "https://api.worldbank.org/v2/country/BRB/indicator/SP.POP.TOTL?format=json"
+    }
+  },
+  "main_exports": {
+    "year": 2024,
+    "source": "OEC BACI HS92",
+    "source_short": "OEC",
+    "source_url": "https://api-v2.oec.world/tesseract/data.jsonrecords?cube=trade_i_baci_a_92&measures=Trade+Value&Year=2024&Exporter+Country=nabrb&drilldowns=HS4",
+    "destination_url": "https://api-v2.oec.world/tesseract/data.jsonrecords?cube=trade_i_baci_a_92&measures=Trade+Value&Year=2024&Exporter+Country=nabrb&drilldowns=Importer+Country",
+    "items": [
+      {
+        "name": "Hard liquor",
+        "value_usd": "84.6M"
+      },
+      {
+        "name": "Refined petroleum",
+        "value_usd": "36.9M"
+      },
+      {
+        "name": "Packaged medicines",
+        "value_usd": "27.9M"
+      },
+      {
+        "name": "Passenger & cargo ships",
+        "value_usd": "20.5M"
+      },
+      {
+        "name": "Scrap iron",
+        "value_usd": "14.9M"
+      }
+    ],
+    "top_destinations": [
+      {
+        "name": "United States",
+        "value_usd": "104M"
+      },
+      {
+        "name": "Jamaica",
+        "value_usd": "34.1M"
+      },
+      {
+        "name": "Trinidad and Tobago",
+        "value_usd": "30.2M"
+      }
+    ]
+  },
+  "major_cities": {
+    "source": "Wikipedia town articles",
+    "cities": [
+      {
+        "source": "Wikipedia, Bridgetown",
+        "source_url": "https://en.wikipedia.org/wiki/Bridgetown",
+        "lat": 13.09694444,
+        "lon": -59.61305556,
+        "name": "Bridgetown",
+        "role": "Capital",
+        "province": "Saint Michael",
+        "pop_max": 110000,
+        "year": 2014
+      },
+      {
+        "source": "Wikipedia, Speightstown",
+        "source_url": "https://en.wikipedia.org/wiki/Speightstown",
+        "lat": 13.25444444,
+        "lon": -59.64083333,
+        "name": "Speightstown",
+        "role": "Town",
+        "province": "Saint Peter",
+        "pop_max": 3634,
+        "year": 2013
+      },
+      {
+        "source": "Wikipedia, Holetown",
+        "source_url": "https://en.wikipedia.org/wiki/Holetown",
+        "lat": 13.18666667,
+        "lon": -59.63805556,
+        "name": "Holetown",
+        "role": "Town",
+        "province": "Saint James",
+        "pop_max": 1595,
+        "year": 2012
+      },
+      {
+        "source": "Wikipedia, Oistins",
+        "source_url": "https://en.wikipedia.org/wiki/Oistins",
+        "lat": 13.06444444,
+        "lon": -59.54444444,
+        "name": "Oistins",
+        "role": "Town",
+        "province": "Christ Church",
+        "pop_max": 2285,
+        "year": 2013
+      }
+    ]
+  },
+  "important_sites": {
+    "sites": [
+      {
+        "source": "Wikipedia, Animal Flower Cave",
+        "source_url": "https://en.wikipedia.org/wiki/Animal_Flower_Cave",
+        "lat": 13.3346,
+        "lon": -59.6131,
+        "name": "Animal Flower Cave",
+        "province": "Saint Lucy",
+        "kind": "Sea cave",
+        "blurb": "The cave opens beneath the cliffs of North Point."
+      },
+      {
+        "source": "Wikipedia, St Nicholas Abbey",
+        "source_url": "https://en.wikipedia.org/wiki/St_Nicholas_Abbey",
+        "lat": 13.2775386,
+        "lon": -59.5920475,
+        "name": "St Nicholas Abbey",
+        "province": "Saint Peter",
+        "kind": "Historic house",
+        "blurb": "This Jacobean plantation house now houses a museum and rum distillery."
+      },
+      {
+        "source": "Wikipedia, Harrison's Cave",
+        "source_url": "https://en.wikipedia.org/wiki/Harrison's_Cave",
+        "lat": 13.18517,
+        "lon": -59.57453,
+        "name": "Harrison's Cave",
+        "province": "Saint Thomas",
+        "kind": "Cave",
+        "blurb": "Visitors can see limestone formations inside this cave in central Barbados."
+      },
+      {
+        "source": "Wikipedia, Bathsheba, Barbados",
+        "source_url": "https://en.wikipedia.org/wiki/Bathsheba,_Barbados",
+        "lat": 13.21416667,
+        "lon": -59.52361111,
+        "name": "Bathsheba",
+        "province": "Saint Joseph",
+        "kind": "Fishing village",
+        "blurb": "This fishing village faces the Atlantic on the east coast of Barbados."
+      },
+      {
+        "source": "Wikipedia, Codrington College",
+        "source_url": "https://en.wikipedia.org/wiki/Codrington_College",
+        "lat": 13.175212,
+        "lon": -59.475314,
+        "name": "Codrington College",
+        "province": "Saint John",
+        "kind": "College",
+        "blurb": "This Anglican theological college is affiliated with the University of the West Indies."
+      },
+      {
+        "source": "Wikipedia, George Washington House (Barbados)",
+        "source_url": "https://en.wikipedia.org/wiki/George_Washington_House_(Barbados)",
+        "lat": 13.08194444,
+        "lon": -59.60666667,
+        "name": "George Washington House",
+        "province": "Saint Michael",
+        "kind": "Historic house",
+        "blurb": "George Washington stayed here during his visit to Barbados in 1751."
+      }
+    ]
+  },
+  "flag": {
+    "files": {
+      "current": {
+        "file": "barbados_flag.png",
+        "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Barbados.svg"
+      }
+    }
+  },
+  "sheet": {
+    "subtitle": "Fifteenth alphabetically among UN member states",
+    "admin_plural": "Parishes",
+    "admin_singular": "",
+    "viewport": [
+      -59.86,
+      -59.22,
+      13.376,
+      13.018
+    ],
+    "neighbour_labels": {},
+    "site_leaders": true,
+    "sources": "Natural Earth 1:10m (parishes) \u00b7 World Bank 2025 \u00b7 OEC 2024 \u00b7 Wikipedia (town estimates 2012-14, geography and language) \u00b7 Wikimedia Commons (photos and flag).",
+    "map_note": "Brown dashes mark parish boundaries. Barbados has no major permanent rivers. Click a town for satellite views or a diamond for a site photo.",
+    "city_tweaks": {
+      "Bridgetown": [
+        -12,
+        4,
+        "end"
+      ],
+      "Speightstown": [
+        -12,
+        4,
+        "end"
+      ],
+      "Holetown": [
+        -12,
+        4,
+        "end"
+      ],
+      "Oistins": [
+        -12,
+        4,
+        "end"
+      ]
+    },
+    "label_tweaks": {
+      "Saint Joseph": [
+        138,
+        -12,
+        "start",
+        true
+      ],
+      "Saint Andrew": [
+        128,
+        0,
+        "start",
+        true
+      ],
+      "Saint Peter": [
+        -97,
+        -9,
+        "end",
+        true
+      ],
+      "Saint Lucy": [
+        -76,
+        -18,
+        "end",
+        true
+      ],
+      "Saint James": [
+        -100,
+        -21,
+        "end",
+        true
+      ],
+      "Saint Michael": [
+        -85,
+        -5,
+        "end",
+        true
+      ],
+      "Saint Thomas": [
+        -85,
+        46,
+        "end",
+        true
+      ],
+      "Saint John": [
+        112,
+        -8,
+        "start",
+        true
+      ],
+      "Saint George": [
+        158,
+        16,
+        "start",
+        true
+      ],
+      "Saint Philip": [
+        85,
+        20,
+        "start",
+        true
+      ],
+      "Christ Church": [
+        99,
+        17,
+        "start",
+        true
+      ]
+    },
+    "peak_label_tweak": [
+      0,
+      -14,
+      "end"
+    ]
+  },
+  "photo_sources": [
+    {
+      "commons_title": "File:ANIMAL FLOWER CAVE - BARBADOS.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:ANIMAL_FLOWER_CAVE_-_BARBADOS.jpg",
+      "author": "JERRYE AND ROY KLOTZ MD",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2005-05-03 01:21:52",
+      "commons_description": "THIS IS BARBADOS' ONLY SEA CAVE AND SHOWS STUNNING VIEWS OF THE COAST FROM INSIDE THE CAVE",
+      "width": 1920,
+      "height": 1251,
+      "id": "0",
+      "group": "site",
+      "caption": "Animal Flower Cave",
+      "file": "0.jpg",
+      "thumb": "0_thumb.jpg",
+      "credit_line": "JERRYE AND ROY KLOTZ MD / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:StNicholasAbbey.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:StNicholasAbbey.jpg",
+      "author": "Pontificalibus",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "date": "2012-01-18",
+      "commons_description": "St Nicholas Abbey, a Jacobean plantation house in Barbados",
+      "width": 1920,
+      "height": 1440,
+      "id": "1",
+      "group": "site",
+      "caption": "St Nicholas Abbey",
+      "file": "1.jpg",
+      "thumb": "1_thumb.jpg",
+      "credit_line": "Pontificalibus / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:Harrisoncave1.JPG",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Harrisoncave1.JPG",
+      "author": "NeilEvans at English Wikipedia",
+      "license": "Public domain",
+      "license_url": "",
+      "date": "7 February 2007 (original upload date)",
+      "commons_description": "The limestone formations in Harrison's Cave, Barbados.",
+      "width": 650,
+      "height": 488,
+      "id": "2",
+      "group": "site",
+      "caption": "Harrison's Cave",
+      "file": "2.jpg",
+      "thumb": "2_thumb.jpg",
+      "credit_line": "NeilEvans at English Wikipedia / Public domain / Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:Bathsheba, Barbados 08.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Bathsheba,_Barbados_08.jpg",
+      "author": "Postdlf",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "date": "2008-02-05",
+      "commons_description": "Bathsheba, Saint Joseph, Barbados.",
+      "width": 1920,
+      "height": 1440,
+      "id": "3",
+      "group": "site",
+      "caption": "Bathsheba",
+      "file": "3.jpg",
+      "thumb": "3_thumb.jpg",
+      "credit_line": "Postdlf / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:Codrington College.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Codrington_College.jpg",
+      "author": "Jay",
+      "license": "CC BY 2.0",
+      "license_url": "https://creativecommons.org/licenses/by/2.0",
+      "width": 1068,
+      "height": 712,
+      "id": "4",
+      "group": "site",
+      "caption": "Codrington College",
+      "file": "4.jpg",
+      "thumb": "4_thumb.jpg",
+      "credit_line": "Jay / CC BY 2.0 / Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:GEORGE WASHINGTON HOUSE - BARBADOS.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:GEORGE_WASHINGTON_HOUSE_-_BARBADOS.jpg",
+      "author": "JERRYE AND ROY KLOTZ MD",
+      "license": "CC BY-SA 3.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+      "width": 1920,
+      "height": 1257,
+      "id": "5",
+      "group": "site",
+      "caption": "George Washington House",
+      "file": "5.jpg",
+      "thumb": "5_thumb.jpg",
+      "credit_line": "JERRYE AND ROY KLOTZ MD / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:Bridgetown aerial.JPG",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Bridgetown_aerial.JPG",
+      "author": "P.Lechien",
+      "license": "CC0",
+      "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "width": 1920,
+      "height": 2571,
+      "id": "6",
+      "group": "city:Bridgetown",
+      "caption": "Bridgetown from above",
+      "file": "6.jpg",
+      "thumb": "6_thumb.jpg",
+      "credit_line": "P.Lechien / CC0 / Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:Speightstownbds.JPG",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Speightstownbds.JPG",
+      "author": "Gregory O. Thompson,",
+      "license": "Public domain",
+      "license_url": "",
+      "width": 284,
+      "height": 213,
+      "id": "7",
+      "group": "city:Speightstown",
+      "caption": "Speightstown",
+      "file": "7.jpg",
+      "thumb": "7_thumb.jpg",
+      "credit_line": "Gregory O. Thompson, / Public domain / Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:Holetown, Saint James, Barbados-001.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Holetown,_Saint_James,_Barbados-001.jpg",
+      "author": "CaribDigita",
+      "license": "Public domain",
+      "license_url": "",
+      "width": 640,
+      "height": 480,
+      "id": "8",
+      "group": "city:Holetown",
+      "caption": "Highway 1 in Holetown",
+      "file": "8.jpg",
+      "thumb": "8_thumb.jpg",
+      "credit_line": "CaribDigita / Public domain / Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:Miami Beach, Barbados.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Miami_Beach,_Barbados.jpg",
+      "author": "The original uploader was ROxBo at English Wikipedia.",
+      "license": "Public domain",
+      "license_url": "",
+      "width": 1920,
+      "height": 1440,
+      "id": "9",
+      "group": "city:Oistins",
+      "caption": "Miami Beach at Oistins",
+      "file": "9.jpg",
+      "thumb": "9_thumb.jpg",
+      "credit_line": "The original uploader was ROxBo at English Wikipedia. / Public domain / Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:Barbados-morgan-lewis-mill.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Barbados-morgan-lewis-mill.jpg",
+      "author": "TaroSingh",
+      "license": "CC BY-SA 4.0",
+      "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+      "width": 1920,
+      "height": 2147,
+      "id": "10",
+      "group": "beauty",
+      "caption": "Morgan Lewis Sugar Mill",
+      "file": "10.jpg",
+      "thumb": "10_thumb.jpg",
+      "credit_line": "TaroSingh / CC BY-SA 4.0 / Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:Saint Peter, Barbados 005.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Saint_Peter,_Barbados_005.jpg",
+      "author": "Postdlf",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "width": 1920,
+      "height": 1440,
+      "id": "12",
+      "group": "sign",
+      "caption": "Road signs in Saint Peter",
+      "file": "12.jpg",
+      "thumb": "12_thumb.jpg",
+      "credit_line": "Postdlf / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:Bathsheba, Barbados 01.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Bathsheba,_Barbados_01.jpg",
+      "author": "Postdlf",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "date": "2008-02-05",
+      "commons_description": "Vegetation behind Sea-U Guest House in Bathsheba, Saint Joseph, Barbados.  View of Atlantic Ocean through plants.",
+      "width": 1920,
+      "height": 2560,
+      "id": "15",
+      "group": "beauty",
+      "caption": "Bathsheba greenery",
+      "file": "15.jpg",
+      "thumb": "15_thumb.jpg",
+      "credit_line": "Postdlf / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:Bathsheba, Barbados 05.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Bathsheba,_Barbados_05.jpg",
+      "author": "Postdlf",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "date": "2008-02-05",
+      "commons_description": "Hill above Bathsheba, Saint Joseph, Barbados.  View of Atlantic Ocean beyond.",
+      "width": 1920,
+      "height": 2560,
+      "id": "16",
+      "group": "beauty",
+      "caption": "Atlantic view above Bathsheba",
+      "file": "16.jpg",
+      "thumb": "16_thumb.jpg",
+      "credit_line": "Postdlf / CC BY-SA 3.0 / Wikimedia Commons"
+    },
+    {
+      "commons_title": "File:Bathsheba, Barbados 03.jpg",
+      "commons_page": "https://commons.wikimedia.org/wiki/File:Bathsheba,_Barbados_03.jpg",
+      "author": "Postdlf",
+      "license": "CC BY-SA 3.0",
+      "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+      "date": "2008-02-05",
+      "commons_description": "Vegetation behind Sea-U Guest House in Bathsheba, Saint Joseph, Barbados.",
+      "width": 1920,
+      "height": 1440,
+      "id": "17",
+      "group": "beauty",
+      "caption": "Tropical plants in Bathsheba",
+      "file": "17.jpg",
+      "thumb": "17_thumb.jpg",
+      "credit_line": "Postdlf / CC BY-SA 3.0 / Wikimedia Commons"
+    }
+  ],
+  "geography": [
+    "https://www.naturalearthdata.com/",
+    "https://en.wikipedia.org/wiki/Geography_of_Barbados",
+    "https://en.wikipedia.org/wiki/Parishes_of_Barbados",
+    "https://cloudless.eox.at/"
+  ]
+}

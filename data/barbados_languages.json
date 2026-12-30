@@ -1,0 +1,23 @@
+{
+  "country": "Barbados",
+  "official_languages": [
+    "English"
+  ],
+  "official_languages_source": "https://en.wikipedia.org/wiki/Barbados",
+  "strip_note": "English is official. Bajan, an English-based creole, is widely spoken.",
+  "sources": "English (country name), English Wiktionary (welcome)",
+  "samples": [
+    {
+      "language": "English",
+      "script": "Latin script, left to right",
+      "dir": "ltr",
+      "lang": "en",
+      "country_name": "Barbados",
+      "country_name_source": "https://en.wikipedia.org/wiki/Barbados",
+      "welcome": "Welcome",
+      "welcome_transliteration": "welcome",
+      "welcome_source": "English Wiktionary, welcome: https://en.wiktionary.org/wiki/welcome"
+    }
+  ],
+  "bajan_source": "https://en.wikipedia.org/wiki/Bajan_Creole"
+}

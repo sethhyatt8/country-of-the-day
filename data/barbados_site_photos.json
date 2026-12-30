@@ -1,0 +1,127 @@
+{
+  "note": "Wikimedia Commons",
+  "sites": [
+    {
+      "site_no": 1,
+      "site_name": "Animal Flower Cave",
+      "photo": {
+        "commons_title": "File:ANIMAL FLOWER CAVE - BARBADOS.jpg",
+        "commons_page": "https://commons.wikimedia.org/wiki/File:ANIMAL_FLOWER_CAVE_-_BARBADOS.jpg",
+        "author": "JERRYE AND ROY KLOTZ MD",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "date": "2005-05-03 01:21:52",
+        "commons_description": "THIS IS BARBADOS' ONLY SEA CAVE AND SHOWS STUNNING VIEWS OF THE COAST FROM INSIDE THE CAVE",
+        "width": 1920,
+        "height": 1251,
+        "id": "0",
+        "group": "site",
+        "caption": "Animal Flower Cave",
+        "file": "0.jpg",
+        "thumb": "0_thumb.jpg",
+        "credit_line": "JERRYE AND ROY KLOTZ MD / CC BY-SA 3.0 / Wikimedia Commons"
+      }
+    },
+    {
+      "site_no": 2,
+      "site_name": "St Nicholas Abbey",
+      "photo": {
+        "commons_title": "File:StNicholasAbbey.jpg",
+        "commons_page": "https://commons.wikimedia.org/wiki/File:StNicholasAbbey.jpg",
+        "author": "Pontificalibus",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "date": "2012-01-18",
+        "commons_description": "St Nicholas Abbey, a Jacobean plantation house in Barbados",
+        "width": 1920,
+        "height": 1440,
+        "id": "1",
+        "group": "site",
+        "caption": "St Nicholas Abbey",
+        "file": "1.jpg",
+        "thumb": "1_thumb.jpg",
+        "credit_line": "Pontificalibus / CC BY-SA 3.0 / Wikimedia Commons"
+      }
+    },
+    {
+      "site_no": 3,
+      "site_name": "Harrison's Cave",
+      "photo": {
+        "commons_title": "File:Harrisoncave1.JPG",
+        "commons_page": "https://commons.wikimedia.org/wiki/File:Harrisoncave1.JPG",
+        "author": "NeilEvans at English Wikipedia",
+        "license": "Public domain",
+        "license_url": "",
+        "date": "7 February 2007 (original upload date)",
+        "commons_description": "The limestone formations in Harrison's Cave, Barbados.",
+        "width": 650,
+        "height": 488,
+        "id": "2",
+        "group": "site",
+        "caption": "Harrison's Cave",
+        "file": "2.jpg",
+        "thumb": "2_thumb.jpg",
+        "credit_line": "NeilEvans at English Wikipedia / Public domain / Wikimedia Commons"
+      }
+    },
+    {
+      "site_no": 4,
+      "site_name": "Bathsheba",
+      "photo": {
+        "commons_title": "File:Bathsheba, Barbados 08.jpg",
+        "commons_page": "https://commons.wikimedia.org/wiki/File:Bathsheba,_Barbados_08.jpg",
+        "author": "Postdlf",
+        "license": "CC BY-SA 3.0",
+        "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+        "date": "2008-02-05",
+        "commons_description": "Bathsheba, Saint Joseph, Barbados.",
+        "width": 1920,
+        "height": 1440,
+        "id": "3",
+        "group": "site",
+        "caption": "Bathsheba",
+        "file": "3.jpg",
+        "thumb": "3_thumb.jpg",
+        "credit_line": "Postdlf / CC BY-SA 3.0 / Wikimedia Commons"
+      }
+    },
+    {
+      "site_no": 5,
+      "site_name": "Codrington College",
+      "photo": {
+        "commons_title": "File:Codrington College.jpg",
+        "commons_page": "https://commons.wikimedia.org/wiki/File:Codrington_College.jpg",
+        "author": "Jay",
+        "license": "CC BY 2.0",
+        "license_url": "https://creativecommons.org/licenses/by/2.0",
+        "width": 1068,
+        "height": 712,
+        "id": "4",
+        "group": "site",
+        "caption": "Codrington College",
+        "file": "4.jpg",
+        "thumb": "4_thumb.jpg",
+        "credit_line": "Jay / CC BY 2.0 / Wikimedia Commons"
+      }
+    },
+    {
+      "site_no": 6,
+      "site_name": "George Washington House",
+      "photo": {
+        "commons_title": "File:GEORGE WASHINGTON HOUSE - BARBADOS.jpg",
+        "commons_page": "https://commons.wikimedia.org/wiki/File:GEORGE_WASHINGTON_HOUSE_-_BARBADOS.jpg",
+        "author": "JERRYE AND ROY KLOTZ MD",
+        "license": "CC BY-SA 3.0",
+        "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+        "width": 1920,
+        "height": 1257,
+        "id": "5",
+        "group": "site",
+        "caption": "George Washington House",
+        "file": "5.jpg",
+        "thumb": "5_thumb.jpg",
+        "credit_line": "JERRYE AND ROY KLOTZ MD / CC BY-SA 3.0 / Wikimedia Commons"
+      }
+    }
+  ]
+}
