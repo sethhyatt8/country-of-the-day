@@ -1,0 +1,34 @@
+{
+ "country": "Belarus",
+ "official_languages": [
+  "Belarusian",
+  "Russian"
+ ],
+ "official_languages_source": "https://en.wikipedia.org/wiki/Belarus",
+ "strip_note": "Both official languages use Cyrillic. The country name is the same in both.",
+ "sources": "Wikipedia and Wiktionary",
+ "samples": [
+  {
+   "language": "Belarusian",
+   "script": "Cyrillic, left to right",
+   "dir": "ltr",
+   "lang": "be",
+   "country_name": "Беларусь",
+   "welcome": "Вітаем!",
+   "welcome_transliteration": "Vitajem!",
+   "country_name_source": "https://en.wikipedia.org/wiki/Belarus",
+   "welcome_source": "https://en.wiktionary.org/wiki/welcome"
+  },
+  {
+   "language": "Russian",
+   "script": "Cyrillic, left to right",
+   "dir": "ltr",
+   "lang": "ru",
+   "country_name": "Беларусь",
+   "welcome": "Добро пожаловать!",
+   "welcome_transliteration": "Dobro požalovatʹ!",
+   "country_name_source": "https://en.wikipedia.org/wiki/Belarus",
+   "welcome_source": "https://en.wiktionary.org/wiki/welcome"
+  }
+ ]
+}

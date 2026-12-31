@@ -1,0 +1,131 @@
+{
+ "note": "Wikimedia Commons",
+ "sites": [
+  {
+   "site_no": 1,
+   "site_name": "Mir Castle",
+   "photo": {
+    "commons_title": "File:Комплекс Мирского замка.JPG",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:%D0%9A%D0%BE%D0%BC%D0%BF%D0%BB%D0%B5%D0%BA%D1%81_%D0%9C%D0%B8%D1%80%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B7%D0%B0%D0%BC%D0%BA%D0%B0.JPG",
+    "author": "Вадзім Новикаў",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2011-08-02 16:11:25",
+    "commons_description": "This is a photo of Belarusian heritage monument.  Reference number:",
+    "width": 1280,
+    "height": 849,
+    "id": "photo6",
+    "group": "site",
+    "caption": "Mir Castle",
+    "file": "photo6.jpg",
+    "thumb": "photo6_thumb.jpg",
+    "credit_line": "Вадзім Новикаў · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 2,
+   "site_name": "Nesvizh Castle",
+   "photo": {
+    "commons_title": "File:Нясвіжскі палац.JPG",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:%D0%9D%D1%8F%D1%81%D0%B2%D1%96%D0%B6%D1%81%D0%BA%D1%96_%D0%BF%D0%B0%D0%BB%D0%B0%D1%86.JPG",
+    "author": "Shate",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2011-08-26",
+    "commons_description": "This is a photo of Belarusian heritage monument.  Reference number:",
+    "width": 500,
+    "height": 333,
+    "id": "photo7",
+    "group": "site",
+    "caption": "Nesvizh Castle",
+    "file": "photo7.jpg",
+    "thumb": "photo7_thumb.jpg",
+    "credit_line": "Shate · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 3,
+   "site_name": "Lida Castle",
+   "photo": {
+    "commons_title": "File:Ліда. Лідскі замак. 2015 (15).jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:%D0%9B%D1%96%D0%B4%D0%B0._%D0%9B%D1%96%D0%B4%D1%81%D0%BA%D1%96_%D0%B7%D0%B0%D0%BC%D0%B0%D0%BA._2015_(15).jpg",
+    "author": "alexBel — Мацеша Аляксей (https://fgb.by/viewtopic.php?p=46703#46703)",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2015",
+    "commons_description": "Ліда. Лідскі замак. 2015",
+    "width": 500,
+    "height": 334,
+    "id": "photo8",
+    "group": "site",
+    "caption": "Lida Castle",
+    "file": "photo8.jpg",
+    "thumb": "photo8_thumb.jpg",
+    "credit_line": "alexBel — Мацеша Аляксей (https://fgb.by/viewtopic.php?p=46703#46703) · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 4,
+   "site_name": "Brest Fortress",
+   "photo": {
+    "commons_title": "File:Brest Brest Fortress Kholm Gate 9209 2150.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Brest_Brest_Fortress_Kholm_Gate_9209_2150.jpg",
+    "author": "Alexxx1979",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2014-09-07 12:09:07",
+    "commons_description": "Brest. Brest Fortress. Kholm Gate",
+    "width": 1280,
+    "height": 854,
+    "id": "photo9",
+    "group": "site",
+    "caption": "Brest Fortress",
+    "file": "photo9.jpg",
+    "thumb": "photo9_thumb.jpg",
+    "credit_line": "Alexxx1979 · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 5,
+   "site_name": "St Sophia Cathedral",
+   "photo": {
+    "commons_title": "File:Полацк. Сафійскі сабор.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D0%BB%D0%B0%D1%86%D0%BA._%D0%A1%D0%B0%D1%84%D1%96%D0%B9%D1%81%D0%BA%D1%96_%D1%81%D0%B0%D0%B1%D0%BE%D1%80.jpg",
+    "author": "Александр Липилин",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2014-04-27 20:17:22",
+    "commons_description": "Полацк. Сафійскі сабор",
+    "width": 714,
+    "height": 534,
+    "id": "photo10",
+    "group": "site",
+    "caption": "St Sophia Cathedral",
+    "file": "photo10.jpg",
+    "thumb": "photo10_thumb.jpg",
+    "credit_line": "Александр Липилин · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 6,
+   "site_name": "Lake Narach",
+   "photo": {
+    "commons_title": "File:Narač - 4.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Nara%C4%8D_-_4.jpg",
+    "author": "Zedlik",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2009-07-05",
+    "commons_description": "Lake Narach (Narač), Belarus.",
+    "width": 1280,
+    "height": 853,
+    "id": "photo11",
+    "group": "site",
+    "caption": "Lake Narach",
+    "file": "photo11.jpg",
+    "thumb": "photo11_thumb.jpg",
+    "credit_line": "Zedlik · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  }
+ ]
+}
