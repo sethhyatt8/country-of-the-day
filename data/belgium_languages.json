@@ -1,0 +1,46 @@
+{
+ "country": "Belgium",
+ "official_languages": [
+  "Dutch",
+  "French",
+  "German"
+ ],
+ "official_languages_source": "https://en.wikipedia.org/wiki/Belgium",
+ "strip_note": "All three languages use the Latin alphabet.",
+ "sources": "Wikipedia and Wiktionary",
+ "samples": [
+  {
+   "language": "Dutch",
+   "script": "Latin, left to right",
+   "dir": "ltr",
+   "lang": "nl",
+   "country_name": "België",
+   "welcome": "Welkom!",
+   "welcome_transliteration": "",
+   "country_name_source": "https://en.wikipedia.org/wiki/Belgium",
+   "welcome_source": "https://en.wiktionary.org/wiki/welkom"
+  },
+  {
+   "language": "French",
+   "script": "Latin, left to right",
+   "dir": "ltr",
+   "lang": "fr",
+   "country_name": "Belgique",
+   "welcome": "Bienvenue!",
+   "welcome_transliteration": "",
+   "country_name_source": "https://en.wikipedia.org/wiki/Belgium",
+   "welcome_source": "https://en.wiktionary.org/wiki/bienvenue"
+  },
+  {
+   "language": "German",
+   "script": "Latin, left to right",
+   "dir": "ltr",
+   "lang": "de",
+   "country_name": "Belgien",
+   "welcome": "Willkommen!",
+   "welcome_transliteration": "",
+   "country_name_source": "https://en.wikipedia.org/wiki/Belgium",
+   "welcome_source": "https://en.wiktionary.org/wiki/willkommen"
+  }
+ ]
+}

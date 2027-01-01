@@ -1,0 +1,119 @@
+{
+ "note": "Wikimedia Commons",
+ "sites": [
+  {
+   "site_no": 1,
+   "site_name": "Atomium",
+   "photo": {
+    "commons_title": "File:The Atomium during civil twilight (DSCF1135).jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:The_Atomium_during_civil_twilight_(DSCF1135).jpg",
+    "author": "Trougnouf (Benoit Brummer)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "date": "2018-10-01 19:36:38",
+    "commons_description": "The Atomium during civil twilight (North side)",
+    "id": "p6",
+    "group": "site",
+    "caption": "Atomium",
+    "file": "p6.jpg",
+    "thumb": "p6_thumb.jpg",
+    "credit_line": "Trougnouf (Benoit Brummer) · CC BY 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 2,
+   "site_name": "Gravensteen",
+   "photo": {
+    "commons_title": "File:Gravensteen, Ghent (DSCF0191).jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Gravensteen,_Ghent_(DSCF0191).jpg",
+    "author": "Trougnouf (Benoit Brummer)",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "date": "2018-09-13 19:46:37",
+    "commons_description": "Gravensteen (\"Castle of the Counts\") during golden hour in Ghent",
+    "id": "p7",
+    "group": "site",
+    "caption": "Gravensteen",
+    "file": "p7.jpg",
+    "thumb": "p7_thumb.jpg",
+    "credit_line": "Trougnouf (Benoit Brummer) · CC BY 4.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 3,
+   "site_name": "Belfry of Bruges",
+   "photo": {
+    "commons_title": "File:Brugge Belfort HDR.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Brugge_Belfort_HDR.jpg",
+    "author": "Adiel lo",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2009-09-06",
+    "commons_description": "HDR image of the Belfort in Bruges, Belgium",
+    "id": "p8",
+    "group": "site",
+    "caption": "Belfry of Bruges",
+    "file": "p8.jpg",
+    "thumb": "p8_thumb.jpg",
+    "credit_line": "Adiel lo · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 4,
+   "site_name": "Bouillon Castle",
+   "photo": {
+    "commons_title": "File:La ville de Bouillon et son château-fort.JPG",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:La_ville_de_Bouillon_et_son_ch%C3%A2teau-fort.JPG",
+    "author": "Momostardust",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2014-09-09 13:02:10",
+    "commons_description": "This is a photo of a monument in Wallonia, number:",
+    "id": "p9",
+    "group": "site",
+    "caption": "Bouillon Castle",
+    "file": "p9.jpg",
+    "thumb": "p9_thumb.jpg",
+    "credit_line": "Momostardust · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 5,
+   "site_name": "Dinant Citadel",
+   "photo": {
+    "commons_title": "File:0 Dinant - La citadelle (1).JPG",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:0_Dinant_-_La_citadelle_(1).JPG",
+    "author": "Jean-Pol GRANDMONT",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "date": "2013-08-19 16:43:33",
+    "commons_description": "This is a photo of a monument in Wallonia, number:",
+    "id": "p10",
+    "group": "site",
+    "caption": "Dinant Citadel",
+    "file": "p10.jpg",
+    "thumb": "p10_thumb.jpg",
+    "credit_line": "Jean-Pol GRANDMONT · CC BY-SA 3.0 · Wikimedia Commons"
+   }
+  },
+  {
+   "site_no": 6,
+   "site_name": "Lion’s Mound",
+   "photo": {
+    "commons_title": "File:Domaine du champ de bataille de Waterloo 13 02.jpg",
+    "commons_page": "https://commons.wikimedia.org/wiki/File:Domaine_du_champ_de_bataille_de_Waterloo_13_02.jpg",
+    "author": "FrDr",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "date": "2025-04-30 11:44:14",
+    "commons_description": "Domaine du Champ de Bataille de Waterloo",
+    "id": "p11",
+    "group": "site",
+    "caption": "Lion’s Mound",
+    "file": "p11.jpg",
+    "thumb": "p11_thumb.jpg",
+    "credit_line": "FrDr · CC BY-SA 4.0 · Wikimedia Commons"
+   }
+  }
+ ]
+}

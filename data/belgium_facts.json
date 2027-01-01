@@ -1,0 +1,628 @@
+{
+ "country": "Belgium",
+ "slug": "belgium",
+ "iso_a2": "BE",
+ "iso_a3": "BEL",
+ "prepared": "2026-12-18",
+ "facts": {
+  "capital": {
+   "source": "Wikipedia, Belgium",
+   "source_url": "https://en.wikipedia.org/wiki/Belgium",
+   "value": "Brussels"
+  },
+  "population": {
+   "value": 11919402,
+   "year": 2025,
+   "source": "World Bank SP.POP.TOTL",
+   "source_url": "https://api.worldbank.org/v2/country/BE/indicator/SP.POP.TOTL?format=json"
+  },
+  "area_km2": {
+   "source": "Wikipedia, Geography of Belgium",
+   "source_url": "https://en.wikipedia.org/wiki/Geography_of_Belgium",
+   "value": 30689,
+   "label": "30,689 km²"
+  },
+  "provinces": {
+   "source": "Wikipedia, Geography of Belgium",
+   "source_url": "https://en.wikipedia.org/wiki/Geography_of_Belgium",
+   "count": 3,
+   "label": "3 regions"
+  },
+  "region": {
+   "source": "Wikipedia, Belgium",
+   "source_url": "https://en.wikipedia.org/wiki/Belgium",
+   "value": "Western Europe"
+  },
+  "highest_point": {
+   "source": "Wikipedia, Signal de Botrange",
+   "source_url": "https://en.wikipedia.org/wiki/Signal_de_Botrange",
+   "name": "Signal de Botrange",
+   "lat": 50.50167,
+   "lon": 6.09278,
+   "elevation_m": 694
+  },
+  "official_languages": {
+   "source": "Wikipedia, Belgium",
+   "source_url": "https://en.wikipedia.org/wiki/Belgium",
+   "value": [
+    "Dutch",
+    "French",
+    "German"
+   ],
+   "details": {
+    "country": "Belgium",
+    "official_languages": [
+     "Dutch",
+     "French",
+     "German"
+    ],
+    "official_languages_source": "https://en.wikipedia.org/wiki/Belgium",
+    "strip_note": "All three languages use the Latin alphabet.",
+    "sources": "Wikipedia and Wiktionary",
+    "samples": [
+     {
+      "language": "Dutch",
+      "script": "Latin, left to right",
+      "dir": "ltr",
+      "lang": "nl",
+      "country_name": "België",
+      "welcome": "Welkom!",
+      "welcome_transliteration": "",
+      "country_name_source": "https://en.wikipedia.org/wiki/Belgium",
+      "welcome_source": "https://en.wiktionary.org/wiki/welkom"
+     },
+     {
+      "language": "French",
+      "script": "Latin, left to right",
+      "dir": "ltr",
+      "lang": "fr",
+      "country_name": "Belgique",
+      "welcome": "Bienvenue!",
+      "welcome_transliteration": "",
+      "country_name_source": "https://en.wikipedia.org/wiki/Belgium",
+      "welcome_source": "https://en.wiktionary.org/wiki/bienvenue"
+     },
+     {
+      "language": "German",
+      "script": "Latin, left to right",
+      "dir": "ltr",
+      "lang": "de",
+      "country_name": "Belgien",
+      "welcome": "Willkommen!",
+      "welcome_transliteration": "",
+      "country_name_source": "https://en.wikipedia.org/wiki/Belgium",
+      "welcome_source": "https://en.wiktionary.org/wiki/willkommen"
+     }
+    ]
+   }
+  }
+ },
+ "main_exports": {
+  "top_destinations": [
+   {
+    "name": "Netherlands",
+    "value_usd": "59.3B"
+   },
+   {
+    "name": "France",
+    "value_usd": "59B"
+   },
+   {
+    "name": "Germany",
+    "value_usd": "54.4B"
+   }
+  ],
+  "year": 2024,
+  "source": "OEC Belgium yearly exports",
+  "source_short": "OEC",
+  "source_url": "https://oec.world/en/profile/country/bel",
+  "items": [
+   {
+    "name": "Refined petroleum",
+    "value_usd": "33.5B"
+   },
+   {
+    "name": "Vaccines, blood, antisera, toxins & cultures",
+    "value_usd": "25.6B"
+   },
+   {
+    "name": "Packaged medicaments",
+    "value_usd": "23.7B"
+   },
+   {
+    "name": "Petroleum gas",
+    "value_usd": "23.5B"
+   },
+   {
+    "name": "Cars",
+    "value_usd": "21.1B"
+   }
+  ]
+ },
+ "major_cities": {
+  "source": "Natural Earth 10m populated places, pop_max estimates",
+  "source_url": "https://www.naturalearthdata.com/",
+  "cities": [
+   {
+    "name": "Brussels",
+    "lat": 50.8353,
+    "lon": 4.3314,
+    "province": "Brussels-Capital",
+    "pop_max": 1743000,
+    "role": "Capital"
+   },
+   {
+    "name": "Antwerp",
+    "lat": 51.2223,
+    "lon": 4.4131,
+    "province": "Flanders",
+    "pop_max": 920000,
+    "role": "City"
+   },
+   {
+    "name": "Liege",
+    "lat": 50.63,
+    "lon": 5.58,
+    "province": "Wallonia",
+    "pop_max": 749110,
+    "role": "City"
+   },
+   {
+    "name": "Ghent",
+    "lat": 51.03,
+    "lon": 3.7,
+    "province": "Flanders",
+    "pop_max": 444336,
+    "role": "City"
+   },
+   {
+    "name": "Charleroi",
+    "lat": 50.4204,
+    "lon": 4.45,
+    "province": "Wallonia",
+    "pop_max": 345367,
+    "role": "City"
+   },
+   {
+    "name": "Bruges",
+    "lat": 51.2204,
+    "lon": 3.23,
+    "province": "Flanders",
+    "pop_max": 146469,
+    "role": "City"
+   }
+  ]
+ },
+ "important_sites": {
+  "sites": [
+   {
+    "source": "Wikipedia, Atomium",
+    "source_url": "https://en.wikipedia.org/wiki/Atomium",
+    "name": "Atomium",
+    "lat": 50.89472,
+    "lon": 4.34111,
+    "province": "Brussels-Capital",
+    "kind": "Exhibition landmark",
+    "blurb": "Built for the 1958 Brussels World’s Fair, its nine spheres represent an iron crystal."
+   },
+   {
+    "source": "Wikipedia, Gravensteen",
+    "source_url": "https://en.wikipedia.org/wiki/Gravensteen",
+    "name": "Gravensteen",
+    "lat": 51.057222,
+    "lon": 3.720556,
+    "province": "Flanders",
+    "kind": "Castle",
+    "blurb": "The Counts of Flanders once lived in this medieval castle in Ghent."
+   },
+   {
+    "source": "Wikipedia, Belfry of Bruges",
+    "source_url": "https://en.wikipedia.org/wiki/Belfry_of_Bruges",
+    "name": "Belfry of Bruges",
+    "lat": 51.20833,
+    "lon": 3.22472,
+    "province": "Flanders",
+    "kind": "Bell tower",
+    "blurb": "The medieval belfry rises above the market square in Bruges."
+   },
+   {
+    "source": "Wikipedia, Bouillon Castle",
+    "source_url": "https://en.wikipedia.org/wiki/Bouillon_Castle",
+    "name": "Bouillon Castle",
+    "lat": 49.7927,
+    "lon": 5.0653,
+    "province": "Wallonia",
+    "kind": "Fortress",
+    "blurb": "This castle overlooks a bend of the Semois River in Bouillon."
+   },
+   {
+    "source": "Wikipedia, Citadel of Dinant",
+    "source_url": "https://en.wikipedia.org/wiki/Citadel_of_Dinant",
+    "name": "Dinant Citadel",
+    "lat": 50.2618,
+    "lon": 4.913,
+    "province": "Wallonia",
+    "kind": "Fortress",
+    "blurb": "The citadel stands on a cliff above Dinant and the Meuse River."
+   },
+   {
+    "source": "Wikipedia, Lion's Mound",
+    "source_url": "https://en.wikipedia.org/wiki/Lion's_Mound",
+    "name": "Lion’s Mound",
+    "lat": 50.67833,
+    "lon": 4.40472,
+    "province": "Wallonia",
+    "kind": "Battlefield monument",
+    "blurb": "A bronze lion crowns this artificial hill on the Waterloo battlefield."
+   }
+  ]
+ },
+ "flag": {
+  "files": {
+   "current": {
+    "file": "belgium_flag.png",
+    "source_url": "https://commons.wikimedia.org/wiki/File:Flag_of_Belgium.svg",
+    "license": "Public domain",
+    "author": "Dbenbenn and others"
+   }
+  }
+ },
+ "sheet": {
+  "subtitle": "Seventeenth alphabetically among UN member states",
+  "admin_plural": "Regions",
+  "admin_singular": "Region",
+  "viewport": [
+   2,
+   7,
+   51.85,
+   49.15
+  ],
+  "sources": "Natural Earth 1:10m (regions from provinces, cities, rivers) · World Bank 2025 · OEC 2024 · Wikipedia, Wiktionary and Wikimedia Commons.",
+  "river_display": {
+   "Schelde": "Scheldt",
+   "Maas": "Meuse"
+  },
+  "river_no_label": [
+   "Marne",
+   "Seine",
+   "Lek",
+   "Waal",
+   "IJssel",
+   "Nederrijn",
+   "Rhine",
+   "Mosel"
+  ],
+  "site_leaders": true,
+  "city_tweaks": {
+   "Ghent": [
+    10,
+    9,
+    "start"
+   ],
+   "Brussels": [
+    12,
+    5,
+    "start"
+   ]
+  },
+  "site_tweaks": {
+   "Atomium": [
+    -13,
+    -13
+   ],
+   "Gravensteen": [
+    6,
+    -18
+   ],
+   "Belfry of Bruges": [
+    10,
+    17
+   ]
+  },
+  "neighbour_labels": {
+   "France": [
+    3.3,
+    49.85
+   ],
+   "Germany": [
+    6.6,
+    50.7
+   ],
+   "Netherlands": [
+    5.6,
+    51.6
+   ],
+   "Luxembourg": [
+    6.15,
+    49.7
+   ]
+  },
+  "label_tweaks": {
+   "Brussels-Capital": [
+    -58,
+    38,
+    "middle",
+    true
+   ],
+   "Flanders": [
+    82,
+    -3,
+    "middle",
+    false
+   ],
+   "Wallonia": [
+    52,
+    18,
+    "middle",
+    false
+   ]
+  },
+  "peak_label_tweak": [
+   0,
+   22,
+   "middle"
+  ]
+ },
+ "photo_sources": [
+  {
+   "commons_title": "File:Brussels skyline (27572994603).jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Brussels_skyline_(27572994603).jpg",
+   "author": "Thomas Quine",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "date": "19 July 2015, 03:04 (according to Exif data)",
+   "commons_description": "Bruxelles, 2015, Brussels, Belgium",
+   "id": "p0",
+   "group": "city:Brussels",
+   "caption": "Brussels",
+   "file": "p0.jpg",
+   "thumb": "p0_thumb.jpg",
+   "credit_line": "Thomas Quine · CC BY 2.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Skyline antwerp with Big 3.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Skyline_antwerp_with_Big_3.jpg",
+   "author": "Kschotanus",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "date": "2012-02-12",
+   "commons_description": "Skyline of Antwerp, seen from the MAS (Museum aan de Stroom), with the Big 3. (ltr: Boerentoren, Oudaan and Cathedral)",
+   "id": "p1",
+   "group": "city:Antwerp",
+   "caption": "Antwerp",
+   "file": "p1.jpg",
+   "thumb": "p1_thumb.jpg",
+   "credit_line": "Kschotanus · CC BY 3.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Panorama Liege North.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Panorama_Liege_North.jpg",
+   "author": "A.Savin",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-09-25",
+   "commons_description": "View of Liège, Belgium. This panoramic image is stitched of 5 single shots using PTGui.",
+   "id": "p2",
+   "group": "city:Liege",
+   "caption": "Liege",
+   "file": "p2.jpg",
+   "thumb": "p2_thumb.jpg",
+   "credit_line": "A.Savin · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Gent skyline from Kuiperskaai, Sep 2022.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Gent_skyline_from_Kuiperskaai,_Sep_2022.jpg",
+   "author": "Dominic Nelson",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2022-09-30 12:33:07",
+   "commons_description": "Skyline of Gent city centre as seen from Kuiperskaai. The landscaping on the left is part of the grounds of De Krook public library.",
+   "id": "p3",
+   "group": "city:Ghent",
+   "caption": "Ghent",
+   "file": "p3.jpg",
+   "thumb": "p3_thumb.jpg",
+   "credit_line": "Dominic Nelson · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Charleroi - Hôtel de ville vu de la place Charles II - 2019-06-01.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Charleroi_-_H%C3%B4tel_de_ville_vu_de_la_place_Charles_II_-_2019-06-01.jpg",
+   "author": "Jmh2o",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2019-06-01 10:42:57",
+   "commons_description": "Town hall and belfry of Charleroi - vue from the Charles II Square.",
+   "id": "p4",
+   "group": "city:Charleroi",
+   "caption": "Charleroi",
+   "file": "p4.jpg",
+   "thumb": "p4_thumb.jpg",
+   "credit_line": "Jmh2o · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Brügge Blick vom Belfried 4.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Br%C3%BCgge_Blick_vom_Belfried_4.jpg",
+   "author": "Zairon",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2016-04-21 11:26:33",
+   "commons_description": "View from the Belfry to Bruges, Bruges, Province of West Flanders, Flanders, Belgium",
+   "id": "p5",
+   "group": "city:Bruges",
+   "caption": "Bruges",
+   "file": "p5.jpg",
+   "thumb": "p5_thumb.jpg",
+   "credit_line": "Zairon · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:The Atomium during civil twilight (DSCF1135).jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:The_Atomium_during_civil_twilight_(DSCF1135).jpg",
+   "author": "Trougnouf (Benoit Brummer)",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2018-10-01 19:36:38",
+   "commons_description": "The Atomium during civil twilight (North side)",
+   "id": "p6",
+   "group": "site",
+   "caption": "Atomium",
+   "file": "p6.jpg",
+   "thumb": "p6_thumb.jpg",
+   "credit_line": "Trougnouf (Benoit Brummer) · CC BY 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Gravensteen, Ghent (DSCF0191).jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Gravensteen,_Ghent_(DSCF0191).jpg",
+   "author": "Trougnouf (Benoit Brummer)",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2018-09-13 19:46:37",
+   "commons_description": "Gravensteen (\"Castle of the Counts\") during golden hour in Ghent",
+   "id": "p7",
+   "group": "site",
+   "caption": "Gravensteen",
+   "file": "p7.jpg",
+   "thumb": "p7_thumb.jpg",
+   "credit_line": "Trougnouf (Benoit Brummer) · CC BY 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Brugge Belfort HDR.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Brugge_Belfort_HDR.jpg",
+   "author": "Adiel lo",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2009-09-06",
+   "commons_description": "HDR image of the Belfort in Bruges, Belgium",
+   "id": "p8",
+   "group": "site",
+   "caption": "Belfry of Bruges",
+   "file": "p8.jpg",
+   "thumb": "p8_thumb.jpg",
+   "credit_line": "Adiel lo · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:La ville de Bouillon et son château-fort.JPG",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:La_ville_de_Bouillon_et_son_ch%C3%A2teau-fort.JPG",
+   "author": "Momostardust",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2014-09-09 13:02:10",
+   "commons_description": "This is a photo of a monument in Wallonia, number:",
+   "id": "p9",
+   "group": "site",
+   "caption": "Bouillon Castle",
+   "file": "p9.jpg",
+   "thumb": "p9_thumb.jpg",
+   "credit_line": "Momostardust · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:0 Dinant - La citadelle (1).JPG",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:0_Dinant_-_La_citadelle_(1).JPG",
+   "author": "Jean-Pol GRANDMONT",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2013-08-19 16:43:33",
+   "commons_description": "This is a photo of a monument in Wallonia, number:",
+   "id": "p10",
+   "group": "site",
+   "caption": "Dinant Citadel",
+   "file": "p10.jpg",
+   "thumb": "p10_thumb.jpg",
+   "credit_line": "Jean-Pol GRANDMONT · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Domaine du champ de bataille de Waterloo 13 02.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Domaine_du_champ_de_bataille_de_Waterloo_13_02.jpg",
+   "author": "FrDr",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "date": "2025-04-30 11:44:14",
+   "commons_description": "Domaine du Champ de Bataille de Waterloo",
+   "id": "p11",
+   "group": "site",
+   "caption": "Lion’s Mound",
+   "file": "p11.jpg",
+   "thumb": "p11_thumb.jpg",
+   "credit_line": "FrDr · CC BY-SA 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Hallerbos20070421.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Hallerbos20070421.jpg",
+   "author": "David Edgar",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2007-04-21",
+   "commons_description": "Bluebell carpet in the Hallerbos",
+   "id": "p12",
+   "group": "beauty",
+   "caption": "Hallerbos",
+   "file": "p12.jpg",
+   "thumb": "p12_thumb.jpg",
+   "credit_line": "David Edgar · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Grand Place Bruselas 2.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Grand_Place_Bruselas_2.jpg",
+   "author": "Francisco Conde Sánchez",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "date": "2010-08-13",
+   "commons_description": "The largest begonia carpet in the world at an event that takes place in August every two years.",
+   "id": "p13",
+   "group": "beauty",
+   "caption": "Grand Place, Brussels",
+   "file": "p13.jpg",
+   "thumb": "p13_thumb.jpg",
+   "credit_line": "Francisco Conde Sánchez · CC BY-SA 3.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Fagne Tirifaye with the Hill river in Waimes, Belgium (DSCF3682).jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Fagne_Tirifaye_with_the_Hill_river_in_Waimes,_Belgium_(DSCF3682).jpg",
+   "author": "Trougnouf",
+   "license": "CC BY 4.0",
+   "license_url": "https://creativecommons.org/licenses/by/4.0",
+   "date": "2018-01-30 13:07:30",
+   "commons_description": "Fagne Tirifaye with the Hill river in Waimes, Belgium (DSCF3682)",
+   "id": "p14",
+   "group": "beauty",
+   "caption": "High Fens",
+   "file": "p14.jpg",
+   "thumb": "p14_thumb.jpg",
+   "credit_line": "Trougnouf · CC BY 4.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Dinant reflected.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Dinant_reflected.jpg",
+   "author": "https://www.flickr.com/photos/jiuguangw/",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "2013-07-15 20:05:31",
+   "commons_description": "Dinant reflected",
+   "id": "p15",
+   "group": "beauty",
+   "caption": "Dinant on the Meuse",
+   "file": "p15.jpg",
+   "thumb": "p15_thumb.jpg",
+   "credit_line": "https://www.flickr.com/photos/jiuguangw/ · CC BY-SA 2.0 · Wikimedia Commons"
+  },
+  {
+   "commons_title": "File:Bilingual street sign Brussels.jpg",
+   "commons_page": "https://commons.wikimedia.org/wiki/File:Bilingual_street_sign_Brussels.jpg",
+   "author": "tillwe",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "date": "",
+   "commons_description": "",
+   "id": "p16",
+   "group": "sign",
+   "caption": "Dutch and French street sign, Brussels",
+   "file": "p16.jpg",
+   "thumb": "p16_thumb.jpg",
+   "credit_line": "tillwe · CC BY-SA 2.0 · Wikimedia Commons"
+  }
+ ],
+ "geography": [
+  "https://www.naturalearthdata.com/",
+  "https://cloudless.eox.at/",
+  "https://en.wikipedia.org/wiki/Geography_of_Belgium"
+ ]
+}
